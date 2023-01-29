@@ -15,7 +15,10 @@ vi /etc/sysconfig/network
 ```diff
 vi docteur
 test de fabrication
-```
+```  
+
+==   
+
 ** docteur  
 ** ok c'est mal 
 
