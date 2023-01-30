@@ -14,7 +14,7 @@
 
 
 
-| Point de montage | Capacite |Type| Systeme | groupe | etiquette | nom
+| Point de montage | Capacité |Type| Système | groupe | étiquette | nom
 | --- | --- | --- |--- | ---- | --- | --- |
 | /boot/efi | 250M| Standard| efi system| | boot-efi|  
 | /boot | 600M | Standard | Ext4 | | boot|  
