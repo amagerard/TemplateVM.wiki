@@ -33,7 +33,21 @@ Pour terminer avec "/home", modifier la stratégie de taille de vgl0 pour la plu
 Cliquer sur « Fait » pour terminer.\
 L'utilisateur n’est pas un administrateur.
 
+Vérification des partitions. \
+Vous devez obtenir ce qui est affiché ci-dessous.
+ 
+`pvdisplay` \
+ --- Physical volume --- \
+  PV Name               /dev/sda4 \
+  VG Name               vgl0 \
+  PV Size               <35.17 GiB / not usable 4.00 MiB \
+  Allocatable           yes  
+ 
+`vgdisplay vgl0` \
+ Alloc PE / Size       5120 / 20.00 GiB \
+ Free  PE / Size      3882 / 15.16 GiB 
 
+Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.
 
 
 
