@@ -4,12 +4,12 @@
  Version du SE invité : Red HAT 9 entreprise 64b \
  Paramètre boot : EFI \
  Nom: TemplateVM \
- Disque dynamique de 40Giga \
- Ram : 4Giga
+ Disque dynamique de 40G \
+ Ram : 4G
 
 
  Choisir partionnement personnalisé. \
- Commencer le partitionnement du haut vers le bas du tableau \
+ Commencer le partitionnement du haut vers le bas du tableau. \
  Modifier le nom du groupe de volumes logiques pour vgl0. 
 
 
@@ -26,8 +26,6 @@
 | /var/log | 2G | LVM | EXT4 | vgl0 | varlog | varlog 
 | /home | 2G | LVM | EXT4 | vgl0 | home | home 
 
-| Point de montage | capacité | Type | Système | Groupe | Etiquette | Nom
-| --- | --- | --- | --- | --- | --- | --- |
 
 
 
