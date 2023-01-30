@@ -27,7 +27,11 @@
 | /home | 2G | LVM | EXT4 | vgl0 | home | home 
 
 
-
+Choisir pour le type LVM :LVM (**IMPORTANT**). \
+Modifier le groupe volume almalinux en vgl0 - statégie de taille automatique.\
+Pour terminer avec "/home", modifier la stratégie de taille de vgl0 pour la plus grande que possible.\
+Cliquer sur « Fait » pour terminer.\
+L'utilisateur n’est pas un administrateur.
 
 
 
