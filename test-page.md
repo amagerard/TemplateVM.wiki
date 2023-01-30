@@ -12,18 +12,22 @@
  Commencer le partitionnement du haut vers le bas du tableau \
  Modifier le nom du groupe de volumes logiques pour vgl0. 
 
-|---|---|---|---|---|---| \
-|Point de montage|Capacité|Type|Système|groupe |etiquette|nom \
-|/boot/efi|250M|Standard|efi system||boot-efi| \
-|/boot|600M|Standard|Ext4||boot| \
-|swap|4G|Standard|swap||swap| \
-|/|10G|LVM|EXT4|vgl0|root|root \
-|/usr/local|2G|LVM|EXT4|vgl0|usrlocal|usrlocal \
-|/opt|2G|LVM|EXT4|vgl0|opt|opt \
-|/var|2G|LVM|EXT4|vgl0|var|var \
-|/var/log|2G|LVM|EXT4|vgl0|varlog|varlog \
-|/home|2G|LVM|EXT4|vgl0|home|home \
 
+
+| Point de montage | Capacite |Type| Systeme | groupe | etiquette | nom
+| --- | --- | --- |--- | ---- | --- | --- |
+| /boot/efi | 250M| Standard| efi system| | boot-efi|  
+| /boot | 600M | Standard | Ext4 | | boot|  
+| swap | 4G | Standard | swap| | swap |  
+| / | 10G | LVM | EXT4 | vgl0 | root | root 
+| /usr/local | 2G | LVM | EXT4 | vgl0 | usrlocal | usrlocal
+| /opt | 2G | LVM | EXT4 | vgl0 | opt | opt 
+| /var | 2G | LVM | EXT4 | vgl0 | var| var 
+| /var/log | 2G | LVM | EXT4 | vgl0 | varlog | varlog 
+| /home | 2G | LVM | EXT4 | vgl0 | home | home 
+
+| Point de montage | capacité | Type | Système | Groupe | Etiquette | Nom
+| --- | --- | --- | --- | --- | --- | --- |
 
 
 
