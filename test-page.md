@@ -54,9 +54,9 @@ Installation :
 dnf config-manager --set-enabled crb  
 dnf install epel-release  
 dnf update  
-dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry  \
+dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry  
 Astuce :  
-Avec « vi »  si vous devez modifier une ligne, faites une copie de cette ligne et mettre un « # » devant. La commande est « YY » et « P ».  
+Avec « vi »  si vous devez modifier une ligne, faites une copie de cette ligne et mettre   un « # » devant. La commande est « YY » et « P ».  
 Supprimer les messages de la console.  
 dmesg –D   pas de messages sur la console  
 dmesg –E  messages sur la consoles  
@@ -66,13 +66,6 @@ Ajouter la ligne
 kernel.printk = 2 4 1 7  
 Activer de suit  
 sysctl -p  
-  
-Autoriser  l‘accès SSH uniquement à votre username  
-vi  /etc/ssh/sshd_config  
-PermitRootLogin  no  
-AllowUsers username   
-systemctl restart sshd   
-
 
 
 
