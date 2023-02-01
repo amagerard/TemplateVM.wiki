@@ -51,3 +51,49 @@ vgdisplay vgl0
 ```
 
 Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.
+## 2.  Configuration almalinux9.
+### 2.1 Installation des paquets par défaut.
+Il n'y a pas de sudo. Vous êtes root.
+`dnf config-manager --set-enabled crb`
+`dnf install epel-release`
+`dnf update`
+`dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry`
+### 2.2 Supprimer les messages de la console.  
+`dmesg –D`   pas de messages sur la console.  
+`dmesg –E`  messages sur la console.  
+Supprimer au démarrage les messages sur la console.  
+```
+Astuce :  
+Avec « vi »  si vous devez modifier une ligne, faites une copie de cette ligne et mettre un « # » devant. La commande est pour copie « YY » et coller « P ».  
+```
+`vi /etc/sysctl.conf`  
+Ajouter la ligne  
+```css
+kernel.printk = 2 4 1 7  
+```
+Activer de suite sinon `reboot`.  
+`sysctl -p`  
+  
+### 2.3 Autoriser  l‘accès SSH uniquement à votre username.  
+`vi  /etc/ssh/sshd_config`  
+```css
+PermitRootLogin  no  
+AllowUsers username   
+```
+`systemctl restart sshd`  
+  
+### 2.4 Configuration du Client NTP.  
+#### 2.4.1 Changer  de serveur ntp.  
+`vi  /etc/chrony.conf`  
+Changer la ligne « pool 2.almalinux.pool.ntp.org iburst » par:
+```css
+pool    fr.pool.ntp.org     iburst 
+```
+Ajouter à la fin , la ligne :  
+```css
+#listen only host 
+ allow 127.0.0.0/8  
+```
+`systemctl restart  chronyd`  
+
+
