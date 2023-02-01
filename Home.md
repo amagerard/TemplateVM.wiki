@@ -53,7 +53,7 @@ vgdisplay vgl0
 Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.
 ## 2.  Configuration almalinux9.
 ### 2.1 Installation des paquets par défaut.
-Il n'y a pas de sudo. Vous êtes root.
+Il n'y a pas de sudo. Vous êtes root.  
 `dnf config-manager --set-enabled crb`
 `dnf install epel-release`
 `dnf update`
