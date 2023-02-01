@@ -53,10 +53,10 @@ Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.
 ## 2.  Configuration almalinux9.
 ### 2.1 Installation des paquets par défaut.
 Il n'y a pas de sudo. Vous êtes root.  
-`dnf config-manager --set-enabled crb`
-`dnf install epel-release`
-`dnf update`
-`dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry`
+`dnf config-manager --set-enabled crb`  
+`dnf install epel-release`  
+`dnf update`  
+`dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry`  
 ### 2.2 Supprimer les messages de la console.  
 `dmesg –D`   pas de messages sur la console.  
 `dmesg –E`  messages sur la console.  
