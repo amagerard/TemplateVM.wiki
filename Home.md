@@ -20,8 +20,9 @@ Ram : 4G.
 - Modifier le groupe volume almalinux en vgl0 - statégie de taille automatique.  
 - Pour terminer avec "/home", modifier la stratégie de taille de vgl0 pour la plus  grande que possible.  
 - Cliquer sur « Fait » pour terminer.  
+
 | Point de montage|Capacité|Type|Système|groupe |etiquette|nom|  
-| --- | --- | --- | --- | --- | --- | --- |  
+|---|---|---|---|---|---|---|  
 |/boot/efi|250M|standard|efi system||boot-efi||  
 |/boot|600M|standard|Ext4||boot||  
 |swap|4G|standard|swap||swap||  
