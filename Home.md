@@ -1,6 +1,6 @@
 Welcome to the TemplateVM wiki!
 
-[Test page](TemplateVM/wiki/test-page)
+[Test page](test-page)
 
 
 
