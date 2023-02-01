@@ -64,7 +64,8 @@ Il n'y a pas de sudo. Vous êtes root.
 Supprimer au démarrage les messages sur la console.  
 ```
 Astuce :  
-Avec « vi »  si vous devez modifier une ligne, faites une copie de cette ligne et mettre un « # » devant. La commande est pour copie « YY » et coller « P ».  
+Avec « vi »  si vous devez modifier une ligne, faites une copie de cette ligne et mettre un « # » devant.  
+La commande est pour copie « YY » et coller « P ».  
 ```
 `vi /etc/sysctl.conf`  
 Ajouter la ligne  
