@@ -1,6 +1,7 @@
 Welcome to the TemplateVM wiki!
 
-[Test page](test-page)
+[Test page](test-page)  
+[Configuration reseau](test-page#reseau)
 
 
 
