@@ -15,7 +15,7 @@
 #### 1-2  partitionnement du disque  
 - Choisir partionnement personnalisé.  
 - Commencer le partitionnement du haut vers le bas du tableau.  
-- Choisir pour le type LVM :LVM (IMPORTANT).  
+- Choisir pour le type LVM :LVM (**IMPORTANT**).  
 - Modifier le groupe volume almalinux en vgl0 - statégie de taille automatique.  
 - Pour terminer avec "/home", modifier la stratégie de taille de vgl0 pour la plus  grande que possible.  
 - Cliquer sur « Fait » pour terminer.  
@@ -32,7 +32,7 @@
 |/var/log|2G|LVM|EXT4|vgl0|varlog|varlog
 |/home|2G|LVM|EXT4|vgl0|home|home
 
-## <a name="ufwparefeu" /> 2. Configuration réseau 
+## <a name="reseau" /> 2. Configuration réseau 
 
 `vi /etc/sysconfig/network-scripts/ifcfg-eth0`  
 ```css
