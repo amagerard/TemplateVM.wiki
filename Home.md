@@ -1,6 +1,8 @@
 Welcome to the TemplateVM wiki!
 
-[Test page](./testpage)
+[Test page](TemplateVM/wiki/test-page)
+
+
 
 ```ruby 
 dnf install wiki
