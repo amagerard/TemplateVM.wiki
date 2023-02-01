@@ -1,4 +1,3 @@
-
 [Almalinux ](/Almalinux/)
 # <a name="procedure"> </a>  Procédure de configuration du serveur  
 
@@ -19,7 +18,7 @@ Ram : 4G.
 - Choisir pour le type LVM :LVM (**IMPORTANT**).  
 - Modifier le groupe volume almalinux en vgl0 - statégie de taille automatique.  
 - Pour terminer avec "/home", modifier la stratégie de taille de vgl0 pour la plus  grande que possible.  
-- Cliquer sur « Fait » pour terminer.  
+- Cliquer sur « Fait » pour terminer. 
 
 | Point de montage|Capacité|Type|Système|groupe |etiquette|nom|  
 |---|---|---|---|---|---|---|  
@@ -29,15 +28,16 @@ Ram : 4G.
 |/|10G|LVM|EXT4|vgl0|root|root|  
 |/usr/local|2G|LVM|EXT4|vgl0|usrlocal|usrlocal|  
 |/opt|2G|LVM|EXT4|vgl0|opt|opt|  
-|/var|2G|LVM|EXT4|vgl0|var|var|  
-|/var/log|2G|LVM|EXT4|vgl0|varlog|varlog|  
+/var|2G|LVM|EXT4|vgl0|var|var|  
+|/var/log|2G|LVM|EXT4|vgl0|varlog|varlog|   
 |/home|2G|LVM|EXT4|vgl0|home|home|  
-### 1-3 Créer un   utilisateur.  
+
+### 1.3 Créer un   utilisateur.  
 L'utilisateur n’est pas un administrateur.  
-###  1-4 Premier démarrage  
+###  1.4 Premier démarrage  
  Vous devez obtenir ce qui est affiché ci-dessous.  
 Si ce n 'est pas bon, il faudra recommencer l'installation.  
-```erlang
+```erlang  
 pvdisplay  
  --- Physical volume ---  
   PV Name               /dev/sda4  
@@ -49,8 +49,7 @@ vgdisplay vgl0
  Alloc PE / Size       5120 / 20.00 GiB  
  Free  PE / Size      3882 / 15.16 GiB  
 ```
-
-Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.
+Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.  
 ## 2.  Configuration almalinux9.
 ### 2.1 Installation des paquets par défaut.
 Il n'y a pas de sudo. Vous êtes root.  
@@ -67,34 +66,29 @@ Astuce :
 Avec « vi »  si vous devez modifier une ligne, faites une copie de cette ligne et mettre un « # » devant.  
 La commande est pour copie « YY » et coller « P ».  
 ```
-`vi /etc/sysctl.conf`  
-Ajouter la ligne  
+`vi /etc/sysctl.conf`   
 ```css
+#ajouter la ligne 
 kernel.printk = 2 4 1 7  
-```
+``` 
 Activer de suite sinon `reboot`.  
 `sysctl -p`  
-  
-### 2.3 Autoriser  l‘accès SSH uniquement à votre username.  
+### 2.3 Autoriser l‘accès SSH.  
 `vi  /etc/ssh/sshd_config`  
 ```css
-PermitRootLogin  no  
-AllowUsers username   
-```
-`systemctl restart sshd`  
-  
+#interdire root  
+PermitRootLogin no  
+#autoriser uniquement que pour vous
+AllowUsers username    
+```  
+`systemctl restart sshd` 
 ### 2.4 Configuration du Client NTP.  
-#### 2.4.1 Changer  de serveur ntp.  
-`vi  /etc/chrony.conf`  
-Changer la ligne « pool 2.almalinux.pool.ntp.org iburst » par:
+`vi /etc/chrony.conf`
 ```css
-pool    fr.pool.ntp.org     iburst 
-```
-Ajouter à la fin , la ligne :  
-```css
-#listen only host 
- allow 127.0.0.0/8  
-```
-`systemctl restart  chronyd`  
-
-
+#Changer la ligne pool  2.almalinux.pool.ntp.org    iburst  par:
+pool   fr.pool.ntp.org    iburst  
+#ajouter à la fin: 
+#listen only host 
+allow 127.0.0.0/8
+```  
+`systemctl restart  chronyd` 
