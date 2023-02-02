@@ -37,7 +37,7 @@ L'utilisateur n’est pas un administrateur.
 ###  1.4 Premier démarrage  
  Vous devez obtenir ce qui est affiché ci-dessous.  
 Si ce n 'est pas bon, il faudra recommencer l'installation.  
-```erlang  
+```vim 
 pvdisplay  
  --- Physical volume ---  
   PV Name               /dev/sda4  
@@ -67,7 +67,7 @@ Avec « vi »  si vous devez modifier une ligne, faites une copie de cette lig
 La commande est pour copie « YY » et coller « P ».  
 ```
 `vi /etc/sysctl.conf`   
-```css
+```vim
 #ajouter la ligne 
 kernel.printk = 2 4 1 7  
 ``` 
@@ -75,7 +75,7 @@ Activer de suite sinon `reboot`.
 `sysctl -p`  
 ### 2.3 Autoriser l‘accès SSH.  
 `vi  /etc/ssh/sshd_config`  
-```css
+```vim
 #interdire root  
 PermitRootLogin no  
 #autoriser uniquement que pour vous
@@ -84,7 +84,7 @@ AllowUsers username
 `systemctl restart sshd` 
 ### 2.4 Configuration du Client NTP.  
 `vi /etc/chrony.conf`
-```css
+```vim
 #Changer la ligne pool  2.almalinux.pool.ntp.org    iburst  par:
 pool   fr.pool.ntp.org    iburst  
 #ajouter à la fin: 
