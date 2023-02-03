@@ -35,7 +35,7 @@ Attention il n ‘y a pas de règle en IN  pour bloquer le ping.
 `vi /etc/ufw/before.rules`  
 Localiser les codes "ok icmp pour la section INPUT".  
 "-A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT"  
-et ajouter à la ligne suivante.  
+et ajouter après cette ligne.  
 `-A ufw-before-input -p icmp --icmp-type echo-request -j DROP`  
 Nous avons  2 lignes:  
 ```vim  
