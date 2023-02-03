@@ -107,7 +107,7 @@ dans le fichier " /etc/ssl/openssl.cnf" CA.crt par CA-ecc.crt et CA.key par CA-e
 ## 6.3 Création certificat autosigné.  
 Je vous propose comme exemple "srv1" pour le nom de votre machine.  
 ### 6.3.1 Type RSA.  
-Prérequis :7.2.1 fait.  
+Prérequis :6.2.1 fait.  
 Créer la clé privé de srv1.  
 `openssl genrsa  -out /etc/ssl/private/srv1.key 4096`  
 Créer la demande csr de srv1.  
