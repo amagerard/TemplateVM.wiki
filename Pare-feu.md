@@ -30,7 +30,7 @@
 -A ufw-before-output -p icmp --icmp-type parameter-problem -j ACCEPT  
 -A ufw-before-output -p icmp --icmp-type echo-request -j ACCEPT  
 ```  
-### 3.3.2 Ajouter les règles icmp en IN.  
+### 3.3.2 Ajouter la règle icmp en IN.  
 Attention il n ‘y a pas de règle en IN  pour bloquer le ping.  
 `vi /etc/ufw/before.rules`  
 Localiser les codes "ok icmp pour la section INPUT".  
