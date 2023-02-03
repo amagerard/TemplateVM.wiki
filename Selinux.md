@@ -57,7 +57,7 @@ Passage à selinux  "enforcing"
 Vérifier la présence de  setroubleshoot qui vous avertira des erreurs  de selinux et  vous   proposera une ou des  solutions.  
 `rpm -qa | grep setroubleshoot`  
 `dnf install setroubleshoot`   
-redémmarrer le serveur.  
+redémarrer le serveur.  
 `reboot`  
  
 Après démarrage, ouvrir 2  terminaux linux   en root.    
