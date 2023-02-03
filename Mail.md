@@ -40,7 +40,7 @@ Vérifier votre mot de passe de messagerie.
 ###  7.2.3 Configuration pour votre provider de messagerie.  
 Modifier  le fichier:  
 `vi /etc/msmtprc`  
-```  
+```erlang  
 #modifier ou ajouter  
 defaults  
 port 587  
@@ -52,10 +52,10 @@ from <votre adresse mail>
 auth on  
 user <votre identifiant de messagerie> C’est parfois le même  que  l’adresse mail  
 passwordeval  "gpg2  --batch --passphrase-file /root/.dove/file.txt --quiet --for-your-eyes-only  --no-tty --decrypt /root/.dove/msmtp-password.gpg"  
-account default : <votre provider>  
-  
+account default : <votre provider> 
+# 
 #Mettre un # devant les lignes des autres comptes  
-```  
+``` 
 Mettre les restrictions sur /root/.dove.  
 `chmod -R  600 /root/.dove`  
 Mettre les restrictions sur /etc/msmtprc.  
