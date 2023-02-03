@@ -90,7 +90,7 @@ Mot de passe de la passphrase `<obligatoire>`.
 Reprendre la même procédure pour exporter la clé dans le `/home/<username>/.ssh/authorized_keys` sur la machine distante.  
   
 ## 8.7 Rejet de la connexion.  
-La connexion peut être rejetée car il faut vider votre  `/home/<username>/.ssh/known_hosts`.  
+La connexion peut être rejetée et la solution est de vider le contenu `/home/<username>/.ssh/known_hosts`.  
 `> /home/<username>/.ssh/known_hosts`  
   
 ## 8.8 Accès ssh à partir d'une machine windows.  
