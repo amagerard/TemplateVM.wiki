@@ -1,4 +1,4 @@
-### [Almalinux](/wiki/Almalinux)  
+### [Almalinux](./Almalinux)  
 
 
 ### Almalinux/TemplateVM  
