@@ -100,7 +100,7 @@ Le CA-ecc.csr n'est plus utile.
 `rm /etc/ssl/certs/CA-ecc.csr`  
   
 #### 6.2.2.2 Configuration pour les futures demandes CSR.  
-C'est la même procédure que le 7.2.1.2.  
+C'est la même procédure que le 6.2.1.2.  
 Si déjà fait, remplacer:  
 dans le fichier " /etc/ssl/openssl.cnf" CA.crt par CA-ecc.crt et CA.key par CA-ecc.key  
   
