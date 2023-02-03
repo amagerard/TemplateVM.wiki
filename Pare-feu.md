@@ -152,7 +152,7 @@ Logging: on (medium)
 Les fichiers des règles créés par ufw  sont localisés dans /var/lib/ufw.  
 user.rules  
 user6.rules  
-Ces fichiers peuvent ếtre exportés  dans une autre machines alamlinux9 sous conditions  
+Ces fichiers peuvent ếtre exportés  dans une autre machines almalinux9 sous condition  
 que les dossiers /etc/ufw soient  identiques.  
   
   
