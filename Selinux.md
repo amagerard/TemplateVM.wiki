@@ -26,20 +26,22 @@ Toujours `SELINUX=enforcing` (**IMPORTANT**).
 ```  
 Le passage à SELINUX=enforcing après une longue période en statut SELINUX=disabled  
 "pourrait crasher" au démarrage  les ouvertures de session de votre machine.  
-```  
+```
+Je vous propose cette solution.  
+selinux toujours "enforcing" mais "permissive" au démarrage.   
+
+`vi /etc/crontab`  
+```vim  
+# ajout à la fin  
+# passage selinux permissive  
+@reboot root setenforce 0    
 ```  
 Le statut de selinux par défaut est "enforcing"  
 Je désactive  au démarrage selinux  comme si je faisais setenforce 0.    
 Selinux  a le statut « Permissive ».  
 Je passe à selinux "enforcing" quand j'ai terminé et validé mes installations.    
 ```  
-Je vous propose cette solution.  
-selinux toujours "enforcing" mais "permissive" au démarrage.   
-`vi /etc/crontab`  
-```vim  
-# ajout à la fin  
-# passage selinux permissive  
-@reboot root setenforce 0  
+
 ```  
 ## 4.2 Activation selinux.  
 J'ai terminé et validé toutes mes installations.  
