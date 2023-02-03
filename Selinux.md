@@ -29,7 +29,7 @@ Le passage à SELINUX=enforcing après une longue période en statut SELINUX=dis
 ```  
 ```  
 Le statut de selinux par défaut est "enforcing"  
-Je désactive  au démarrage selinux  comme si je faisais setenforce=0.    
+Je désactive  au démarrage selinux  comme si je faisais setenforce 0.    
 Selinux  a le statut « Permissive ».  
 Je passe à selinux "enforcing" quand j'ai terminé et validé mes installations.    
 ```  
