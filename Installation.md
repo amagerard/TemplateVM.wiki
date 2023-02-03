@@ -55,9 +55,8 @@ pvdisplay
 vgdisplay vgl0  
  Alloc PE / Size       5120 / 20.00 GiB  
  Free  PE / Size      3882 / 15.16 GiB  
-  
-Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.  
 ```  
+Vous n'avez que 15G de disponible pour augmenter vos volumes logiques.   
 ## 1.5  Configuration almalinux9.  
 ### 1.5.1 Installation des paquets par défaut.  
 Il n'y a pas de sudo. Vous êtes root.  
