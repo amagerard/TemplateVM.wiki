@@ -1,4 +1,6 @@
-### [Almalinux](/Almalinux/Almalinux)  
+### [Almalinux](/wiki/Almalinux)  
+
+
 ### Almalinux/TemplateVM  
   
 |1- Installation|[2- Réseau](/Almalinux/procedure/reseau)|[3- Pare-feu](/Almalinux/procedure/pare-feu)|[4- Selinux](/Almalinux/procedure/selinux)|  
