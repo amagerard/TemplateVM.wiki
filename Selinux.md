@@ -24,7 +24,7 @@ Je vous déconseille la désactivation permanente de selinux.
 `SELINUX=disabled`  
 Toujours `SELINUX=enforcing` (**IMPORTANT**).  
 ```  
-Le passage à SELINUX=enforcing après une longue période en statut SELINUX=disabled  
+Le passage en   SELINUX=enforcing après une longue période avec  le statut SELINUX=disabled  
 "pourrait crasher" au démarrage  les ouvertures de session de votre machine.  
 ```
 Je vous propose cette solution.  
