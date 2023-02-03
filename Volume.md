@@ -1,5 +1,5 @@
 
-### [Almalinux](./Almalinux)  
+### [Almalinux](./home)  
 
 
 ### Almalinux/TemplateVM  
