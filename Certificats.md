@@ -131,7 +131,7 @@ Le srv1.csr n'est plus utile.
 rm /etc/ssl/certs/srv1.csr  
 ### 6.3.2 Type ECC.  
 Créer une CA de type ECC.  
-prérequis : 7.2.2 fait.  
+prérequis : 6.2.2 fait.  
 Créer la clé privé  srv1-ecc.key.  
 `openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/srv1-ecc.key`  
 Créer  la demande CSR de srv1.  
