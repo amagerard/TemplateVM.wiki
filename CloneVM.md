@@ -11,7 +11,7 @@
  
 # 11. Clonage de TemplateVM  
 Exemple :  
-Je vais cloner TemplateVM pour créer la VM wikjs.  
+Je vais cloner TemplateVM pour créer la VM wikijs.  
 Je m'autorise l’accès ssh de l esxi.  
 `ssh root@IP de  l 'hypervisor`  
 Je tape `df` pour visualiser les datastores.  
