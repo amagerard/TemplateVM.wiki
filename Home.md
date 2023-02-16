@@ -20,4 +20,4 @@
 
 |[1- Reseau](../../Wikijs/wiki/1Reseau)|[2- NodejsRedis](../../Wikijs/wiki/2NodejsRedis)|[3- MariaDB](../../Wikijs/wiki/3MariaDB)|[4- Wikijs](../../Wikijs/wiki/4Wikijs)|[5- Apache](../../Wikijs/wiki/5Apache)|  
 |:---|:---|:---|:---|:---|    
-|[6- Selinux](../..Wikijs/wiki/6Selinux)|[7- UpdateWikijs](../../Wikijs/wiki/7UpdateWikijs)|[8- Sauvegarde](../../Wikijs/wiki/8Sauvegarde)|[9- GnomeShell](../../Wikijs/wiki/9GnomeShell)|  
+|[6- Selinux](../../Wikijs/wiki/6Selinux)|[7- UpdateWikijs](../../Wikijs/wiki/7UpdateWikijs)|[8- Sauvegarde](../../Wikijs/wiki/8Sauvegarde)|[9- GnomeShell](../../Wikijs/wiki/9GnomeShell)|  
