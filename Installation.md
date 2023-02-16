@@ -69,11 +69,6 @@ Il n'y a pas de sudo. Vous êtes root.
 `dmesg –D`   pas de messages sur la console.  
 `dmesg –E`  messages sur la console.  
 Supprimer au démarrage les messages sur la console.  
-```  
-Astuce :  
-Avec « vi »  si vous devez modifier une ligne, faites une copie de cette ligne et mettre un « # » devant.  
-La commande est pour copie « YY » et coller « P ».  
-```  
 `vi /etc/sysctl.conf`  
 ```css  
 #ajouter la ligne  
