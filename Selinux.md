@@ -40,9 +40,7 @@ Le statut de selinux par défaut est "enforcing"
 Je désactive  au démarrage selinux  comme si je faisais setenforce 0.    
 Selinux  a le statut « permissive ».  
 Je passe à selinux "enforcing" quand j'ai terminé et validé mes installations.    
-```  
 
-```  
 ## 4.2 Activation selinux.  
 J'ai terminé et validé toutes mes installations.  
 Tous les services sont actifs et aucune erreur de détectée.  
