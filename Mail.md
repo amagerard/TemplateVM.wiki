@@ -23,7 +23,13 @@ Pré-requis:
 - Serveur smtp du Provider.  
 - Port du serveur smtp.  
 - Les identifiants du compte de messagerie chez le provider.  
-  
+- Exemple:  
+adresse mail: `jean.benoit@googl.com`  
+password:` `6hj9lmbGtr  
+user: `jean.benoit@googl.com`  
+provider: `googl.com`   
+smtp: `smtp.googl.com`  
+    
 ## 7.2 configuration msmtp.  
   
 ### 7.2.1 Installer le logiciel de messagerie.  
@@ -37,7 +43,8 @@ Créer un dossier pour déposer les fichiers.
 Créer un fichier pour mettre le mot de passe de votre compte de messagerie.  
 `vi /root/.dove/msmtp-password`  
 `<mot de passe du compte de messagerie>`  
-Chiffrer le fichier /root/.dove/msmtp-password.  
+ `6hj9lmbGtr`  
+ Chiffrer le fichier /root/.dove/msmtp-password.  
 `gpg -c --cipher-algo AES256 /root/.dove/msmtp-password`  
 Bien retenir la passphrase.  
 Cette commande créé un fichier /root/.dove/msmtp-password.gpg.  
@@ -50,22 +57,22 @@ Vérifier votre mot de passe de messagerie.
 ###  7.2.3 Configuration pour votre provider de messagerie.  
 Modifier  le fichier:  
 `vi /etc/msmtprc`  
-```erlang  
+``` 
 #modifier ou ajouter  
 defaults  
 port 587  
 tls on  
 tls_starttls on  
-account <votre provider>  
-host  <smtp de votre provider>  
-from <votre adresse mail>  
+account googl.com  
+host  smtp.googl.com
+from jean.benoit@googl.com
 auth on  
-user <votre identifiant de messagerie> C’est parfois le même  que  l’adresse mail  
+user jean.benoit@googl.com   
 passwordeval  "gpg2  --batch --passphrase-file /root/.dove/file.txt --quiet --for-your-eyes-only  --no-tty --decrypt /root/.dove/msmtp-password.gpg"  
-account default : <votre provider> 
+account default : googl.com 
 # 
 #Mettre un # devant les lignes des autres comptes  
-``` 
+```  
 Mettre les restrictions sur /root/.dove.  
 `chmod -R  600 /root/.dove`  
 Mettre les restrictions sur /etc/msmtprc.  
