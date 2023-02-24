@@ -1,3 +1,7 @@
+###### The wiki will be unavailable from Monday February 27, 2023.  
+###### It should be available again on March 1st.
+###### This wiki will soon be available in English.
+
 # Bienvenue 
 
 ## [Almalinux](./home)
