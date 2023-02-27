@@ -1,1 +1,105 @@
-test
+  
+  
+### [Almalinux](./home)  
+  
+  
+### Almalinux/TemplateVM  
+  
+|1- Installation|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
+|:---|:---|:---|:---|  
+|[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
+|[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
+  
+  
+# 1. Installation Almalinux9.  
+## 1.1 Prerequisites.  
+- Good knowledge of the Redhat packages.  
+- VMware vSphere Hypervisor.  
+- Iso : Almalinux-9-latest-x86_64-minimal (nov 2022).  
+- Guest OS Version: Red HAT 9 Enterprise 64b.  
+- Boot parameter: EFI.  
+  
+Name : **TemplateVM**.  
+40G dynamic disk.  
+RAM : 4G.  
+## 1.2 Disk partition.  
+- Choose custom partitioning.  
+- Start the partitioning from top to bottom of the table.  
+- Choose for the LVM type: LVM (**IMPORTANT**).  
+- Change almalinux volume group to "vgl0" - Automatic.  
+- To end with "/home", change the size policy of vgl0 to as large as possible.  
+- Click on “Done” to finish.  
+  
+| mounting point|Capacity|Type|System|group |label|name|  
+|:---|:---|:---|:---|:---|:---|:---|  
+|/boot/efi|250M|standard|efi system||boot-efi||  
+|/boot|600M|standard|Ext4||boot||  
+|swap|4G|standard|swap||swap||  
+|/|10G|LVM|EXT4|vgl0|root|root|  
+|/usr/local|2G|LVM|EXT4|vgl0|usrlocal|usrlocal|  
+|/opt|2G|LVM|EXT4|vgl0|opt|opt|  
+/var|2G|LVM|EXT4|vgl0|var|var|  
+|/var/log|2G|LVM|EXT4|vgl0|varlog|varlog|  
+|/home|2G|LVM|EXT4|vgl0|home|home|  
+  
+## 1.3 Create User.  
+The user is not an administrator.  
+ ##  1.4 First start.  
+You should get what is shown below.  
+If it is not good, you will have to start the installation again.  
+```  
+pvdisplay  
+ --- Physical volume ---  
+  PV Name               /dev/sda4  
+  VG Name               vgl0  
+  PV Size               <35.17 GiB / not usable 4.00 MiB  
+  Allocatable           yes   
+  
+vgdisplay vgl0  
+ Alloc PE / Size       5120 / 20.00 GiB  
+ Free  PE / Size      3882 / 15.16 GiB  
+```  
+ You only have 15G available to increase your logical volumes.  
+## 1.5  Configuration almalinux9.  
+### 1.5.1 Installation of default packages.  
+There is no sudo. You are root.  
+`dnf config-manager --set-enabled crb`  
+`dnf install epel-release`  
+`dnf update`  
+`dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry`  
+### 1.5.2 Delete console messages.  
+`dmesg –D`   no console messages.  
+`dmesg –E`   messages on the console.  
+Suppress console messages on startup.  
+`vi /etc/sysctl.conf`  
+```  
+#Add the line  
+kernel.printk = 2 4 1 7  
+```  
+ Activate immediately `sysctl -p` otherwise  `reboot`.  
+  
+### 1.5.3 Allow SSH Access.  
+`vi  /etc/ssh/sshd_config`  
+```  
+# add or change  
+#to forbid root  
+PermitRootLogin no  
+#allow only that for you  
+AllowUsers username  
+```  
+`systemctl restart sshd`  
+### 1.5.4  Configuring the NTP Client.  
+`vi /etc/chrony.conf`  
+```  
+#Change the line pool  2.almalinux.pool.ntp.org    iburst  par:  
+pool   fr.pool.ntp.org    iburst  
+#add to the end:  
+#listen only host  
+allow 127.0.0.0/8  
+```  
+`systemctl restart  chronyd`  
+ ### 1.5.4.1 Check Time Zone.  
+`timedatectl`  
+Example: Changing Time Zone.  
+`timedatectl list-timezones`   
+`timedatectl set-timezone Australia/Sydney`  
