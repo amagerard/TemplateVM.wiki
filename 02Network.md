@@ -1,1 +1,80 @@
-test
+  
+  
+### [Almalinux](./home)  
+  
+  
+### Almalinux/TemplateVM  
+  
+|[1- Installation](./01Installation)|2- Network|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
+|:---|:---|:---|:---|  
+|[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
+|[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
+  
+  
+  
+# 2. Network setup.  
+## 2.1  Change the name of the VM.  
+Modify or create the following files.  
+`vi /etc/hosts`  
+```  
+127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
+# Line pending because we are in DHCP  
+#<votre IP>  srv1.local.domain srv1  
+```  
+`vi /etc/hostname`  
+```  
+srv1  
+```  
+`vi /etc/sysconfig/network`  
+```css  
+# Created by anaconda  
+networking=yes  
+HOSTNAME=srv1.local.domain  
+```  
+## 2.2 Rename network interface to eth0 and remove Ipv6.  
+Change the line in "/etc/default/grub"  
+`vi /etc/default/grub`  
+```  
+# add the line after « GRUB_CMDLINE_LINUX= »  
+GRUB_CMDLINE_LINUX="$GRUB_CMDLINE_LINUX net.ifnames=0 biosdevname=0 ipv6.disable=1"  
+```  
+Restart grub :  
+`grub2-mkconfig -o /boot/grub2/grub.cfg`  
+`reboot`  
+## 2.3 configure eth0.  
+Default is dhcp.  
+Create the file “/etc/sysconfig/network-scripts/ifcfg-eth0”.  
+`touch /etc/sysconfig/network-scripts/ifcfg-eth0`  
+And modify this file as follows:  
+`vi /etc/sysconfig/network-scripts/ifcfg-eth0`  
+```  
+## config ethernet card    
+NAME=eth0  
+DEVICE=eth0  
+HWADDR="00:0C:29:F7:26:15"  # Mettre votre Addr Mac  
+ONBOOT="yes"  
+#  
+### mode dhcp ###  
+BOOTPROTO="dhcp"  
+#  
+### mode static ###  
+#BOOTPROTO="none"  
+#IPADDR=192.168.1.125  
+#Prefix = cidr as netmask  
+#PREFIX=24  
+#GATEWAY=192.168.1.1  
+#  
+###  DNS ###  
+#DNS1=1.1.1.1  
+#DNS2=8.8.8.8  
+#DOMAIN="myhome.fr"  
+```  
+Restart the system (`reboot` or `init 6`)  
+Check eth0:  
+`ifconfig`  
+Test eth0:  
+`ifconfig eth0 0.0.0.0`  
+`ifconfig`  
+Restart the NetworkManager service.  
+`systemctl restart  NetworkManager`  
+`ifconfig`  
