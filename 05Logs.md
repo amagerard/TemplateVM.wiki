@@ -10,8 +10,8 @@
 |5- Logs|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
   
-  
-# 5. Configure rsyslog.  
+# 5. Logs.  
+# 5.1 Configure rsyslog.  
 `systemctl status rsyslog`  
 As an example, I suggest you create a file to keep  
 the messages from the UFW firewall.  
@@ -34,7 +34,7 @@ Run the command `telnet 8.8.8.8  53` to generate logs.
 View “ufw” logs.  
 `tail –f /var/log/ufw.log`  
   
-# 6. Archiving of logs.  
+# 5.2 Archiving of logs.  
 These files tend to take up a lot of free space on your partition.  
 I offer you as an example the rotation of logs on /var/log/ufw.log.  
 Archiving is managed by “logrotate”.  
