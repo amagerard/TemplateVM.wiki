@@ -1,1 +1,51 @@
-test
+  
+  
+### [Almalinux](./home)  
+  
+  
+### Almalinux/TemplateVM  
+|[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
+|:---|:---|:---|:---|  
+|[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
+|[9- Sudo](./09Sudo)|10- GnomeShell|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
+  
+# 10.GnomeShell.  
+## 10.1 Information.  
+It is not recommended to install gnome-shell but it is very useful  
+to configure the server especially if it is the first time.  
+## 10.2 Installation.  
+List groups.  
+`dnf group list`  
+Installing GnomeShell.  
+`dnf groupinstall "Server with GUI"`  
+Info:  
+Uninstalling  GnomeShell.  
+`dnf groupremove  "Server with GUI"`  
+## 10.3 Uninstall firewalld.  
+Installing GnomeShell  reinstalls firewalld.  
+`dnf remove firewalld`  
+## 10.4 Improve GnomeShell display.  
+### 10.4.1  Show window top buttons for GnomeShell.  
+`dnf install gnome-tweak-tool`  
+### 10.4.2 Display in French.  
+Find the icon `settings`.  
+`Region & language`  
+### 10.4.3   “Applications” and “Locations” shortcuts.  
+- Go to "software", "work" and install "extension".  
+- Go to "Accessories" and "Extension" and make the changes.  
+### 10.4.4 "Minimize" and "maximize" buttons.  
+-  Go to "Utilities" "Tweaks" "Windows Titlebars".  
+-  Activate the 2 buttons of the title bar Buttons.  
+## 10.5  Enable GUI at startup.  
+`systemctl set-default graphical.target`  
+## 10.6  Added useful software.  
+`dnf install chromium thunderbird`  
+## 10.7  Extensions for browsers.  
+- cookie auto delete  
+- I dont care about cookies  
+- Popupoff  
+- privacy badger  
+- Ublock origin  
+- S3.traducteur  
+## 10.8 Return to boot without GUI.  
+`systemctl set-default multi-user.target`  
