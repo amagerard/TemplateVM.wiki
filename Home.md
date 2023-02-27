@@ -17,7 +17,7 @@ AlmaLinux OS is 1:1 binary compatible with RHEL® and pre-Stream CentOS.
 ### Almalinux/Mail.  
 |[1- Network](../../Mail/wiki/01Network)|[2- Postfix](../../Mail/wiki/02Postfix)|[3- Dovecot](../../Mail/wiki/03Dovecot)|[4- Postfixadmin](../../Mail/wiki/04Postfixadmin)|[5- PostfixMariaDB](../../Mail/wiki/05PostfixMariaDB)|[6- DovecotMariaDB](../../Mail/wiki/06DovecotMariaDB)|  
 |:---|:---|:---|:---|:---|:---|  
-|[7- RelaySmtp](../../Mail/wiki/07RelaySmtp)|[8- Troubleshooting](../../Mail/wiki/08Troubleshooting)| [9- Selinux](../../Mail/wiki/09Selinux)|[10- GnomeShell](../../Mail/wiki/10GnomeShell)|[11- Backup](../../Mail/wiki/11Backup)||  
+|[7- RelaySmtp](../../Mail/wiki/07RelaySmtp)|[8- Troubleshoot](../../Mail/wiki/08Troubleshooting)| [9- Selinux](../../Mail/wiki/09Selinux)|[10- GnomeShell](../../Mail/wiki/10GnomeShell)|[11- Backup](../../Mail/wiki/11Backup)||  
   
 ### Almalinux/WikiJs.  
 |[1- Network](../../Wikijs/wiki/01Network)|[2- NodejsRedis](../../Wikijs/wiki/02NodejsRedis)|[3- MariaDB](../../Wikijs/wiki/03MariaDB)|[4- Wikijs](../../Wikijs/wiki/04Wikijs)|[5- Apache](../../Wikijs/wiki/05Apache)|  
