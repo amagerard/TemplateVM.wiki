@@ -8,6 +8,7 @@ AlmaLinux OS is 1:1 binary compatible with RHEL® and pre-Stream CentOS.
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
+|[13- Troubleshoot](./13Troubleshooting)||||  
   
 ### Almalinux/Powerdns.  
 |[1- Network](../../Powerdns/wiki/01Network)|[2- Pdns](../../Powerdns/wiki/02Pdns)|[3- Mariadb](../../Powerdns/wiki/03Mariadb)|[4- PowerAdmin](../../Powerdns/wiki/04Poweradmin)|  
