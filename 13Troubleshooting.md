@@ -12,6 +12,6 @@ Update iptables error.
 `dnf remove iptables-legacy`  
 Update httpd error.  
 `rm /etc/httpd/conf.d/ssl.conf`  
-After Update.    
+After update.    
 `dnf update`  
 `ufw enable` or `reboot`  
