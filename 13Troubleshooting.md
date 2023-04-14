@@ -18,3 +18,5 @@ After update.
 ## 13.2 date (2023-04-14)  
 Update selinux.  
 Selinux is permissive but maybe following an update selinux remains enforcing.  
+In reality it is a false enforcing.  
+
