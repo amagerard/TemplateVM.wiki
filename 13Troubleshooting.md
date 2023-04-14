@@ -15,3 +15,6 @@ Update httpd error.
 After update.    
 `dnf update`  
 `ufw enable` or `reboot`  
+## 13.2 date (2023-04-14)  
+Update selinux.  
+Selinux is permissive but maybe following an update selinux remains enforcing.  
