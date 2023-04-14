@@ -17,6 +17,8 @@
 ## 4.1 Disable selinux.    
 Noticed (2023/04/14).  
 Selinux is permissive but maybe following an update selinux remains enforcing.   
+In reality it is a false enforcing.  
+
   
 “Permissive” temporary deactivation  `setenforce 0`.  
 Temporary "enforcing” activation`setenforce 1` .  
