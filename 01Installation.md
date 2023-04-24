@@ -87,7 +87,7 @@ kernel.printk = 2 4 1 7
 #to forbid root  
 PermitRootLogin no  
 #allow only that for you  
-AllowUsers `<your username>`  
+AllowUsers <your username>   
 ```  
 `systemctl restart sshd`  
 ### 1.5.4  Configuring the NTP Client.  
