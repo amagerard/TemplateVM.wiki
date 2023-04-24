@@ -15,9 +15,12 @@
 # 4. SELINUX.  
   
 ## 4.1 Disable selinux.    
-Noticed (2023/04/14).  
-Selinux is permissive but maybe following an update selinux remains enforcing.   
-In reality it is a false enforcing.  
+Noticed (2023/04/24).  
+Permissive (permissive) mode can be considered a mode of debugging.  
+The Selinux rules are questioned, access errors are recorded in the logs,  
+but access will not be blocked.  
+When Selinux is disabled (Disabled), access is not limited,  
+and nothing is saved in the logs. 
 
   
 “Permissive” temporary deactivation  `setenforce 0`.  
