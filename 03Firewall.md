@@ -45,15 +45,19 @@
 ### 3.3.2 Add icmp rule in IN.  
 Be careful, there is no rule in IN to block the ping.  
 `vi /etc/ufw/before.rules`  
-Locate the "ok icmp for INPUT section" codes.  
+Locate the "ok icmp codes for INPUT".  
 "-A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT"  
 and add after this line.  
 `-A ufw-before-input -p icmp --icmp-type echo-request -j DROP`  
 We have 2 lines.  
 ```  
+# Stop ping requests to reach your virtual machine.  
 #-A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT  
--A ufw-before-input -p icmp --icmp-type echo-request -j DROP  
+-A ufw-before-input -p icmp --icmp-type echo-request -j DROP 
+ 
 # To activate the ping you have to do the opposite.  
+-A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT  
+#-A ufw-before-input -p icmp --icmp-type echo-request -j DROP  
 ```  
 ### 3.3.3 Adding services with ufw.  
 `vi /etc/ufw/applications.d/ufw-custom`  
