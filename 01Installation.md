@@ -28,7 +28,7 @@ RAM : 4G.
 - System - Installation destination - Storage destination - Choose custom.    
 - Start the partitioning from top to bottom of the table.  
 - Choose for the LVM type: LVM (**IMPORTANT**).  
-- Change almalinux volume group to "vgl0" - Automatic.  
+- Change almalinux volume group to "vgl0" -Raid Level None- Size policy  Automatic.  
 - To end with "/home", change the size policy of vgl0 to as large as possible.  
 - Click on “Done” to finish.  
   
