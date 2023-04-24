@@ -192,7 +192,7 @@ Add the line at the end.
 ## 3.8 Enable ufw logging.  
 `ufw logging [on,medium, low]`  
 See the status of the logs.  
-`ufw status verbose`  
+`ufw status verbose | grep Logging `  
 Status: active  
 Logging: on (medium)  
 ## 3.9 ufw backup.  
