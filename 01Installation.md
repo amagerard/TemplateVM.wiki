@@ -90,7 +90,8 @@ PermitRootLogin no
 AllowUsers <your username>   
 ```  
 `systemctl restart sshd`  
-  
+
+If your network has a DHCP server and your virtual machine has recovered an IP address.  
 Now.  
 - Note the IP Virtual Machine address with 'ifconfig'.  
 - restart the virtual machine.  
