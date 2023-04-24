@@ -29,7 +29,7 @@ RAM : 4G.
 - Start the partitioning from top to bottom of the table.  
 - Choose for the LVM type: LVM (**IMPORTANT**).  
 - Change almalinux volume group to "vgl0" -Raid Level None- Size policy  Automatic.  
-- To end with "/home", change the size policy of vgl0 to as large as possible.  
+- To end with "/home", change the Size policy of vgl0 to as large as possible.  
 - Click on “Done” to finish.  
   
 | mounting point|Desired Capacity|Device Type|File System|Volume Group|label|name|  
