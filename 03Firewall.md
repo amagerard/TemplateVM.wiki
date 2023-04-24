@@ -25,7 +25,7 @@
 `ufw reload` -> reload the rules.  
 `ufw disable` --> ufw stop.  
 ## 3.3  Before you start.  
-### 3.3.1 Add icmp rules in OUT after 'ok icmp code for FORWARD FORWARD'.  
+### 3.3.1 Add icmp rules in OUT after 'ok icmp code for FORWARD'.  
 `vi /etc/ufw/before.rules`  
 ```  
 # ok icmp code for FORWARD  
