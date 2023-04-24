@@ -19,6 +19,7 @@
 - Iso : Almalinux-9-latest-x86_64-minimal (nov 2022).  
 - Guest OS Version: Red HAT 9 Enterprise 64b.  
 - Boot parameter: EFI.  
+- Unlock Activate or not UEFI secure starter for this VM  .
   
 Name : **TemplateVM**.  
 40G dynamic disk.  
