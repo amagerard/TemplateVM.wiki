@@ -25,7 +25,7 @@ Name : **TemplateVM**.
 40G dynamic disk.  
 RAM : 4G.  
 ## 1.2 Disk partition.  
-- Choose custom partitioning.  
+- System - Installation destination - Storage destination - Choose custom.    
 - Start the partitioning from top to bottom of the table.  
 - Choose for the LVM type: LVM (**IMPORTANT**).  
 - Change almalinux volume group to "vgl0" - Automatic.  
