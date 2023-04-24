@@ -145,6 +145,30 @@ Authorized output from your server HTTP, HTTPs, DNS, NTP.
 `ufw allow OUT 'IMAP TLS'`  
 `ufw allow OUT 'IMAP SSL'`   
 
+Reload the rules.  
+` ufw reload`  
+  
+See the rules.  
+` ufw status verbose`  
+```  
+Status: active  
+Logging: on (low)  
+Default: deny (incoming), deny (outgoing), disabled (routed)  
+New profiles: skip  
+
+To                         Action      From  
+--                         ------      ----  
+22                         ALLOW IN    192.168.20.5               
+
+53 (DNS)                   ALLOW OUT   Anywhere  
+123                        ALLOW OUT   Anywhere   
+25/tcp (SMTP)              ALLOW OUT   Anywhere  
+80,443/tcp (WWW Full)      ALLOW OUT   Anywhere   
+465/tcp (SMTP SSL)         ALLOW OUT   Anywhere   
+587/tcp (SMTP TLS)         ALLOW OUT   Anywhere    
+143/tcp (IMAP TLS)         ALLOW OUT   Anywhere    
+993/tcp (IMAP SSL)         ALLOW OUT   Anywhere  
+```  
 information:  
 A bi-direction rule.  
 Example for 'SMTP TLS'  
