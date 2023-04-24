@@ -71,6 +71,8 @@ BOOTPROTO="dhcp"
 #DOMAIN="myhome.fr"  
 ```  
 Restart the system (`reboot` or `init 6`)  
+  
+Command to do on the server and not in ssh.  
 Check eth0:  
 `ifconfig`  
 Test eth0:  
