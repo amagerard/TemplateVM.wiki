@@ -151,6 +151,7 @@ Example for 'SMTP TLS'
 ufw allow 'SMTP TLS'  
 ufw allow OUT 'SMTP TLS'  
 Bien faire attention que les règles en OUT sont bien prises en compte.  
+``` 
 587/tcp (SMTP TLS)         ALLOW IN    Anywhere  
 587/tcp (SMTP TLS)         ALLOW OUT   Anywhere  
 ```  
