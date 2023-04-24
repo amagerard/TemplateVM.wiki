@@ -28,8 +28,8 @@ RAM : 4G.
 - System - Installation destination - Storage destination - Choose custom.    
 - Start the partitioning from top to bottom of the table.  
 - Choose for the LVM type: LVM (**IMPORTANT**).  
-- Change almalinux volume group to "vgl0" -Raid Level None- Size policy  Automatic.  
-- To end with "/home", change the Size policy of vgl0 to as large as possible.  
+- (*)Change almalinux volume group to "vgl0" -Raid Level None- Size policy  Automatic.  
+- (**)To end with "/home", change the Size policy of vgl0 to as large as possible.  
 - Click on “Done” to finish.  
   
 | mounting point|Desired Capacity|Device Type|File System|Volume Group|label|name|  
@@ -37,12 +37,12 @@ RAM : 4G.
 |/boot/efi|250M|standard|efi system||boot-efi||  
 |/boot|600M|standard|Ext4||boot||  
 |swap|4G|standard|swap||swap||  
-|/|10G|LVM|EXT4|vgl0|root|root|  
+|(*)/|10G|LVM|EXT4|vgl0|root|root|  
 |/usr/local|2G|LVM|EXT4|vgl0|usrlocal|usrlocal|  
 |/opt|2G|LVM|EXT4|vgl0|opt|opt|  
 /var|2G|LVM|EXT4|vgl0|var|var|  
 |/var/log|2G|LVM|EXT4|vgl0|varlog|varlog|  
-|/home|2G|LVM|EXT4|vgl0|home|home|  
+|(**)/home|2G|LVM|EXT4|vgl0|home|home|  
   
 ## 1.3 Create User.  
 The user is not an administrator.  
