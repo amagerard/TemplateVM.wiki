@@ -32,7 +32,7 @@ RAM : 4G.
 - (**)To end with "/home", change the Size policy of vgl0 to as large as possible.  
 - Click on “Done” to finish.  
   
-| mounting point|Desired Capacity|Device Type|File System|Volume Group|label|name|  
+| Mounting point|Desired Capacity|Device Type|File System|Volume Group|Label|Name|  
 |:---|:---|:---|:---|:---|:---|:---|  
 |/boot/efi|250M|standard|efi system||boot-efi||  
 |/boot|600M|standard|Ext4||boot||  
