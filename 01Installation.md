@@ -99,7 +99,7 @@ Now.
 ### 1.5.4  Configuring the NTP Client.  
 `vi /etc/chrony.conf`  
 ```  
-#Change the line pool  2.almalinux.pool.ntp.org    iburst:  
+#Change the line 'pool  2.almalinux.pool.ntp.org    iburst':  
 #Example from the France.  
 pool   fr.pool.ntp.org    iburst  
 #add to the end:  
