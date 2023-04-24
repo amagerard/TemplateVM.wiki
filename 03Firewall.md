@@ -135,7 +135,8 @@ Set up our default rules.
 Allow ssh from your server only to an IP pool.  
 `ufw allow from <votre subnet>/<CIDR> to any port 22`  
 Authorized output from your server HTTP, HTTPs, DNS, NTP.  
-`ufw allow OUT ‘WWW Full’`  
+```
+`ufw allow OUT 'WWW Full'`  
 `ufw allow OUT DNS`  
 `ufw allow OUT ntp`  
 `ufw allow OUT SMTP`  
