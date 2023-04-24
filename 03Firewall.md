@@ -49,6 +49,7 @@ Locate the "ok icmp codes for INPUT".
 "-A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT"  
 and add after this line.  
 `-A ufw-before-input -p icmp --icmp-type echo-request -j DROP`  
+  
 We have 2 lines.  
 ```  
 # Stop ping requests to reach your virtual machine.  
