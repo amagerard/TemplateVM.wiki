@@ -174,7 +174,7 @@ A bi-direction rule.
 Example for 'SMTP TLS'  
 ufw allow 'SMTP TLS'  
 ufw allow OUT 'SMTP TLS'  
-Be careful that the OUT rules are taken into account.    
+Be careful that the rules in OUT exist.      
 ``` 
 587/tcp (SMTP TLS)         ALLOW IN    Anywhere  
 587/tcp (SMTP TLS)         ALLOW OUT   Anywhere  
