@@ -25,9 +25,17 @@
 `ufw reload` -> reload the rules.  
 `ufw disable` --> ufw stop.  
 ## 3.3  Before you start.  
-### 3.3.1 Add icmp rules in OUT after FORWARD.  
+### 3.3.1 Add icmp rules in OUT after 'ok icmp code for FORWARD FORWARD'.  
 `vi /etc/ufw/before.rules`  
 ```  
+# ok icmp code for FORWARD  
+-A ufw-before-forward -p icmp --icmp-type destination-unreachable -j ACCEPT  
+-A ufw-before-forward -p icmp --icmp-type source-quench -j ACCEPT  
+-A ufw-before-forward -p icmp --icmp-type time-exceeded -j ACCEPT  
+-A ufw-before-forward -p icmp --icmp-type parameter-problem -j ACCEPT  
+-A ufw-before-forward -p icmp --icmp-type echo-request -j ACCEPT  
+
+# Add these  lines.  
 #ok icmp code for OUTPUT  
 -A ufw-before-output -p icmp --icmp-type destination-unreachable -j ACCEPT  
 -A ufw-before-output -p icmp --icmp-type time-exceeded -j ACCEPT  
