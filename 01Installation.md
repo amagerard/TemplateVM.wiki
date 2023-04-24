@@ -90,6 +90,10 @@ PermitRootLogin no
 AllowUsers <your username>   
 ```  
 `systemctl restart sshd`  
+NOW  
+- Note the IP Virtual Machine address with IFCONFIG.  
+- restart the virtual machine.  
+- Connect from a SSH connection to your remote computer.  
 ### 1.5.4  Configuring the NTP Client.  
 `vi /etc/chrony.conf`  
 ```  
