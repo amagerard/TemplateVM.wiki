@@ -142,7 +142,7 @@ Authorized output from your server HTTP, HTTPs, DNS, NTP.
 `ufw allow OUT SMTP`  
 `ufw allow OUT 'SMTP SSL'`  
 `ufw allow OUT 'SMTP TLS'`  
-`ufw allow OUT 'IMAP TLS'`
+`ufw allow OUT 'IMAP TLS'`  
 `ufw allow OUT `IMAP SSL'`   
 
 information:  
