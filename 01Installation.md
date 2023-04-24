@@ -16,7 +16,7 @@
 ## 1.1 Prerequisites.  
 - Good knowledge of the Redhat packages.  
 - VMware vSphere Hypervisor.  
-- Iso : AlmaLinux-9.1-update-1-x86_64-minimal.(dec 2022).  
+- Iso : AlmaLinux-9.1-update-1-x86_64-minimal (dec 2022).  
 - Guest OS Version: Red HAT 9 Enterprise 64b.  
 - Boot parameter: EFI.  
 - Unlock Activate or not UEFI secure starter for this VM  .
