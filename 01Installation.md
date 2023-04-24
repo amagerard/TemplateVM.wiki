@@ -90,7 +90,8 @@ PermitRootLogin no
 AllowUsers <your username>   
 ```  
 `systemctl restart sshd`  
-NOW  
+  
+Now.  
 - Note the IP Virtual Machine address with 'ifconfig'.  
 - restart the virtual machine.  
 - Connect from a SSH connection to your remote computer.  
