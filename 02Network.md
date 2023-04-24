@@ -72,7 +72,7 @@ BOOTPROTO="dhcp"
 ```  
 Restart the system (`reboot` or `init 6`)  
   
-Command to do on the server and not in ssh.  
+Command to do on the virtual machine and not in ssh.    
 Check eth0:  
 `ifconfig`  
 Test eth0:  
