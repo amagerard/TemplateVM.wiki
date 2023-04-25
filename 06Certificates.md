@@ -102,6 +102,23 @@ The CA-ecc.csr is no longer needed.
 This is the same procedure as 6.2.1.2.  
 If already done, replace  
 in the file " /etc/ssl/openssl.cnf" CA.crt by CA-ecc.crt and CA.key by CA-ecc.key.  
+Example :  
+`cp /etc/pki/tls/openssl.cnf /etc/pki/tls/openssl.cnf_ecc`  
+`vi /etc/pki/tls/openssl.cnf_ecc`  
+```  
+# Add or modify.    
+[ CA_default ]  
+dir             = /etc/ssl   
+database        = $dir/ca/index.txt  
+certificate     = $dir/certs/CA-ecc.crt  
+serial          = $dir/ca/serial  
+crlnumber       = $dir/ca/crlnumber  
+crl             = $dir/ca/crl.pem  
+private_key     = $dir/private/CA-ecc.key 
+default_md      = sha256  
+[ req ]  
+default_md      = sha256  
+```  
   
 ## 6.3 Server Self-signed certificate.  
 I offer you as an example “srv1” for the name of your machine.  
