@@ -42,7 +42,7 @@ I offer you as an example the rotation of logs on /var/log/ufw.log.
 Archiving is managed by “logrotate”.  
 `vi /etc/logrotate.d/rsyslog`  
 ```  
-#Ajouter la ligne  après les /var/log/....  
+#Add this line after  /var/log/....  
 /var/log/ufw.log  
 ```  
 No need to restart a service, it's a scheduled task.  
