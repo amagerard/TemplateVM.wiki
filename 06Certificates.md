@@ -69,7 +69,7 @@ Edit the /etc/ssl/openssl.cnf file.
 These are just the following lines.  
 `vi /etc/ssl/openssl.cnf`  
 ```  
-# modifier ou ajouter  
+# Add or modify.    
 [ CA_default ]  
 dir             = /etc/ssl   
 database        = $dir/ca/index.txt  
