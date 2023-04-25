@@ -103,7 +103,9 @@ This is the same procedure as 6.2.1.2.
 If already done, replace  
 in the file " /etc/ssl/openssl.cnf" CA.crt by CA-ecc.crt and CA.key by CA-ecc.key.  
 Example :  
+`cp /etc/pki/tls/openssl.cnf /etc/pki/tls/openssl.cnf_rsa`  
 `cp /etc/pki/tls/openssl.cnf /etc/pki/tls/openssl.cnf_ecc`  
+
 `vi /etc/pki/tls/openssl.cnf_ecc`  
 ```  
 # Add or modify.    
@@ -119,7 +121,12 @@ default_md      = sha256
 [ req ]  
 default_md      = sha256  
 ```  
+If you need to generate an autosigned type ECC certificate.  
+`cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf` 
   
+If you need to generate an autosigned type RSA certificate.   
+`cp /etc/pki/tls/openssl.cnf_rsa /etc/pki/tls/openssl.cnf`  
+
 ## 6.3 Server Self-signed certificate.  
 I offer you as an example “srv1” for the name of your machine.  
 ### 6.3.1 RSA type.  
