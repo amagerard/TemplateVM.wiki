@@ -158,7 +158,11 @@ The srv1.csr is no longer needed.
 `rm /etc/ssl/certs/srv1.csr`  
 ### 6.3.2 ECC type.  
 Create an ECC type CA.  
-prerequisite: 6.2.2 done.  
+prerequisite:   
+6.2.2 done.  
+Reminder 6.2.2.2.  
+`cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf` 
+  
 Generate private key.  
 `openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/srv1-ecc.key`  
 Generate Certificate Signing Request.  
