@@ -176,6 +176,10 @@ Organizational Unit Name (eg, section) []:office
 Common Name (eg, your name or your server's hostname) []:srv2.ol26modk.com  
 Email Address []:support@ol26modk.com  
 ```  
+Noticed
+The same dns name of srv1 is not possible because it has already been assigned.  
+I put srv2.ol26modk.com instead.  
+  
 Generate SSL certificate With self signed CA.  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1-ecc.crt -in /etc/ssl/certs/srv1-ecc.csr`  
 You get 3 certificates.  
