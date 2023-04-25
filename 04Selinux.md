@@ -41,7 +41,7 @@ Selinux still "enforcing" but "permissive" on startup.
 `vi /etc/crontab`  
 ```  
 # add to the end  
-# passage selinux permissive  
+# Put a # to activate Selinux Enforcing.   
 @reboot root setenforce 0  
 ```  
 The status of selinux by default is "enforcing".  
