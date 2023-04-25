@@ -52,7 +52,8 @@ The CA.csr is no longer needed.
   
 #### 6.2.1.2 Configure for future CSR requests servers.  
 ```  
-This configuration is necessary to sign your future requests for certificates of your machines from the CA which acts as certification authority.  
+This configuration is necessary to sign your future requests for certificates of your machines  
+from the CA which acts as certification authority.  
 ```  
 `cp /etc/ssl/openssl.cnf  /etc/ssl/openssl.cnf-backup`  
 `mkdir /etc/pki/tls/newcerts`  
