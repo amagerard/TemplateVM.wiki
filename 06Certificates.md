@@ -74,10 +74,10 @@ These are just the following lines.
 dir             = /etc/ssl   
 database        = $dir/ca/index.txt  
 certificate     = $dir/certs/CA.crt  
-private_key     = $dir/private/CA.key  
 serial          = $dir/ca/serial  
 crlnumber       = $dir/ca/crlnumber  
 crl             = $dir/ca/crl.pem  
+private_key     = $dir/private/CA.key 
 default_md      = sha256  
 [ req ]  
 default_md      = sha256  
