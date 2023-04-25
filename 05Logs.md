@@ -22,6 +22,7 @@ or
 View ufw log status.  
 `ufw status verbose`  
 You view messages from UFW: `journalctl –f`  
+  
 Configure rsyslog.conf.  
 Add these lines after '#### RULES ####'.  
 `vi /etc/rsyslog.conf`  
