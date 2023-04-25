@@ -144,7 +144,7 @@ Organizational Unit Name (eg, section) []:office
 Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com  
 Email Address []:support@ol26modk.com  
 ```  
-Generate SSL certificate With self signed CA.  
+Generate SSL certificate with self signed CA.  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1.crt -in /etc/ssl/certs/srv1.csr`  
 You get 3 certificates.  
 /etc/ssl/private/srv1.key  
