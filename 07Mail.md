@@ -55,7 +55,7 @@ Create a txt file to put the passphrase.
 `touch /root/.dove/file.txt`  
 Example the passphrase is 'Therighttimeistoarrive'  
 `vi /root/.dove/file.txt` 
-````  
+```    
 Therighttimeistoarrive  
 ```  
 Check your email password.  
