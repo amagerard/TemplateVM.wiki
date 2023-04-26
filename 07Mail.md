@@ -44,7 +44,6 @@ Create a folder to drop the files into.
 `mkdir /root/.dove`  
 Create a file to put the password of your email account.  
 `vi /root/.dove/msmtp-password`  
-`<Mailing account password>`  
  `6hj9lmbGtr`  
  Encrypt the /root/.dove/msmtp-password file.  
 `gpg -c --cipher-algo AES256 /root/.dove/msmtp-password`  
