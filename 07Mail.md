@@ -69,15 +69,29 @@ defaults
 port 587  
 tls on  
 tls_starttls on  
+# Define a mail account at a freemail service  
 account googl.com  
+# Host name of the SMTP server  
 host  smtp.googl.com  
+# Envelope-from address  
 from jean.benoit@googl.com  
+# Authentication  
 auth on  
 user jean.benoit@googl.com  
+# this example. Usually gpg-agent will ask once for the decryption password.  
 passwordeval  "gpg2  --batch --passphrase-file /root/.dove/file.txt --quiet --for-your-eyes-only  --no-tty --decrypt /root/.dove/msmtp-password.gpg"  
+# and just changes the envelope from address  
+#account freemail2 : freemail  
+#from joey@freemail.example  
+# Some other mail service  
+#account company  
+#host mail.company.example  
+#from smithjoe@company.example  
+#auth on  
+#user company12345  
+# Set a default account
 account default : googl.com  
-#  
-#Put a # in front of the lines of other accounts  
+  
 ```  
 Put restrictions on /root/.dove.  
 `chmod -R  600 /root/.dove`  
