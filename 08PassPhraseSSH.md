@@ -93,7 +93,7 @@ The connection may be rejected and the solution is to empty the content `/home/<
 `> /home/<username>/.ssh/known_hosts`  
   
 ## 8.8 Ssh access from a windows machine.  
-The easiest solution...  
+The easiest solution.    
   
 -  You have a private and public key.  
 -  On Windows, download PUTTYgen and Putty-installer from `https://www.putty.org/`.  
