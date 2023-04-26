@@ -86,8 +86,11 @@ Passphrase password `<obligatoire>`.
   
 ## 8.6 Create an ed25519 type key (more secure).  
 `ssh-keygen -o -a 256 -t ed25519 -C <username>@<domain>`  
-Repeat the same procedure to export the key to the `/home/<username>/.ssh/authorized_keys` the remote machine.  
-  
+id_ed25519 —> private.  
+id_ed25519.pub —> public.  
+
+Repeat the same procedure (chapter 8.3)  to export the key to the `/home/<username>/.ssh/authorized_keys` the remote machine.  
+`ssh-copy-id -i ~/.ssh/id_ed25519.pub <username>@<ipaddress remote server>`  
 ## 8.7 Rejection of Connection.  
 The connection may be rejected and the solution is to empty the content `/home/<username>/.ssh/known_hosts`.  
 `> /home/<username>/.ssh/known_hosts`  
