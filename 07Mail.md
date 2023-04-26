@@ -44,15 +44,20 @@ Create a folder to drop the files into.
 `mkdir /root/.dove`  
 Create a file to put the password of your email account.  
 `vi /root/.dove/msmtp-password`  
- `6hj9lmbGtr`  
+```  
+ 6hj9lmbGtr  
+```    
  Encrypt the /root/.dove/msmtp-password file.  
 `gpg -c --cipher-algo AES256 /root/.dove/msmtp-password`  
 Remember the passphrase.  
 This command creates a /root/.dove/msmtp-password.gpg file.  
 Create a txt file to put the passphrase.  
 `touch /root/.dove/file.txt`  
-`vi /root/.dove/file.txt`  
-`<your passphrase>`  
+Example the passphrase is 'Therighttimeistoarrive'  
+`vi /root/.dove/file.txt` 
+````  
+Therighttimeistoarrive  
+```  
 Check your email password.  
 `gpg2 --batch --passphrase-file /root/.dove/file.txt --quiet --for-your-eyes-only --no-tty --decrypt /root/.dove/msmtp-password.gpg`  
 ###  7.2.3 Configuration for your mail provider.  
