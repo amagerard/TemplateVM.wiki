@@ -98,4 +98,5 @@ Put restrictions on /root/.dove.
 Put restrictions on /etc/msmtprc.  
 `chmod 600 /etc/msmtprc`  
 ### 7.2.4 Test  
-`echo -e "Subject: Hi, I'm here " | msmtp -t  <recipient's email address>`  
+Example: you write a mail for your mother: super.mom@googl.com  
+`echo -e "Subject: Hi, I'm here " | msmtp -t  super.mom@googl.com`  
