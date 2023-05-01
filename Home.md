@@ -11,9 +11,9 @@ AlmaLinux OS is 1:1 binary compatible with RHEL® and pre-Stream CentOS.
 |[13- Troubleshoot](./13Troubleshooting)||||  
   
 ### Almalinux/Powerdns.  
-|[1- Network](../../Powerdns/wiki/01Network)|[2- Pdns](../../Powerdns/wiki/02Pdns)|[3- Mariadb](../../Powerdns/wiki/03Mariadb)|[4- PowerAdmin](../../Powerdns/wiki/04Poweradmin)|  
-|:---|:---|:---|:---|  
-|[5- PdnsRecursor](../../Powerdns/wiki/05PdnsRecursor)|[6- Selinux](../../Powerdns/wiki/06Selinux)|[7- GnomeShell](../../Powerdns/wiki/07GnomeShell)|[8-Synoptic](../../Powerdns/wiki/08Synoptic)|  
+|[1- Network](../../Powerdns/wiki/01Network)|[2- Pdns](../../Powerdns/wiki/02Pdns)|[3- Mariadb](../../Powerdns/wiki/03Mariadb)|[4- PowerAdmin](../../Powerdns/wiki/04Poweradmin)||  
+|:---|:---|:---|:---|:---|    
+|[5- PdnsRecursor](../../Powerdns/wiki/05PdnsRecursor)|[6- Selinux](../../Powerdns/wiki/06Selinux)|[7- GnomeShell](../../Powerdns/wiki/07GnomeShell)|[8-Synoptic](../../Powerdns/wiki/08Synoptic)|[9-ManageDNS](../../Powerdns/wiki/09ManageDns|   
   
 ### Almalinux/Mail.  
 |[1- Network](../../Mail/wiki/01Network)|[2- Postfix](../../Mail/wiki/02Postfix)|[3- Dovecot](../../Mail/wiki/03Dovecot)|[4- Postfixadmin](../../Mail/wiki/04Postfixadmin)|[5- PostfixMariaDB](../../Mail/wiki/05PostfixMariaDB)|[6- DovecotMariaDB](../../Mail/wiki/06DovecotMariaDB)|  
