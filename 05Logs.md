@@ -33,7 +33,10 @@ Add these lines after '#### RULES ####'.
 ```  
 Then restart rsyslog.  
 `systemctl restart rsyslog`  
-Run the command `telnet 8.8.8.8  53` to generate logs.  
+Check The logs with traceroute.  
+`dnf makecache --refresh`  
+`dnf -y install traceroute`   
+Run the command `traceroute 8.8.8.8 ` to generate logs.  
 View “ufw” logs.  
 `tail –f /var/log/ufw.log`  
   
