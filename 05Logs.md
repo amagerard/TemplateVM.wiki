@@ -33,7 +33,7 @@ Add these lines after '#### RULES ####'.
 ```  
 Then restart rsyslog.  
 `systemctl restart rsyslog`  
-Check The logs with traceroute.  
+Check the logs with traceroute.  
 `dnf makecache --refresh`  
 `dnf -y install traceroute`   
 Run the command `traceroute 8.8.8.8 ` to generate logs.  
