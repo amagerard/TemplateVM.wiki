@@ -158,7 +158,7 @@ New profiles: skip
 
 To                         Action      From  
 --                         ------      ----  
-22                         ALLOW IN    192.168.20.5               
+22                         ALLOW IN    192.168.1.0/24               
 
 53 (DNS)                   ALLOW OUT   Anywhere  
 123                        ALLOW OUT   Anywhere   
