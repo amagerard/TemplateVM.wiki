@@ -55,7 +55,8 @@ The CA.csr is no longer needed.
 This configuration is necessary to sign your future requests for certificates of your machines  
 from the CA which acts as certification authority.  
 ```  
-`cp /etc/ssl/openssl.cnf  /etc/ssl/openssl.cnf-backup`  
+`cp /etc/ssl/openssl.cnf  /etc/ssl/openssl.cnf_backup` 
+`cp /etc/ssl/openssl.cnf  /etc/ssl/openssl.cnf_rsa`  
 `mkdir /etc/pki/tls/newcerts`  
 `mkdir /etc/pki/tls/ca`  
 `ln -s /etc/pki/tls/newcerts  /etc/ssl`  
@@ -67,7 +68,7 @@ from the CA which acts as certification authority.
   
 Edit the /etc/ssl/openssl.cnf file.  
 These are just the following lines.  
-`vi /etc/ssl/openssl.cnf`  
+`vi /etc/ssl/openssl.cnf_rsa`  
 ```  
 # Add or modify.    
 [ CA_default ]  
@@ -102,8 +103,6 @@ The CA-ecc.csr is no longer needed.
 This is the same procedure as 6.2.1.2.  
 If already done, replace  
 in the file " /etc/ssl/openssl.cnf" CA.crt by CA-ecc.crt and CA.key by CA-ecc.key.  
-Example :  
-`cp /etc/pki/tls/openssl.cnf /etc/pki/tls/openssl.cnf_rsa`  
 `cp /etc/pki/tls/openssl.cnf /etc/pki/tls/openssl.cnf_ecc`  
 
 `vi /etc/pki/tls/openssl.cnf_ecc`  
