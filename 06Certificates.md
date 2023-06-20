@@ -55,7 +55,7 @@ The CA.csr is no longer needed.
 This configuration is necessary to sign your future requests for certificates of your machines  
 from the CA which acts as certification authority.  
 ```  
-`cp /etc/ssl/openssl.cnf  /etc/ssl/openssl.cnf_backup` 
+`cp /etc/ssl/openssl.cnf  /etc/ssl/openssl.cnf_backup`   
 `cp /etc/ssl/openssl.cnf  /etc/ssl/openssl.cnf_rsa`  
 `mkdir /etc/pki/tls/newcerts`  
 `mkdir /etc/pki/tls/ca`  
