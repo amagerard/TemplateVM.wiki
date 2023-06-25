@@ -16,8 +16,8 @@ After update.
 `dnf update`  
 `ufw enable` or `reboot`  
 ## 13.2 date (2023-04-14)  
-Update selinux.  
-Noticed (2023/04/24).  
+ 
+Noticed (2023/06/24).  
 Permissive (permissive) mode can be considered a mode of debugging.  
 The Selinux rules are questioned, access errors are recorded in the logs,  
 but access will not be blocked.  
