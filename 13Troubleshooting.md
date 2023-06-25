@@ -24,4 +24,9 @@ but access will not be blocked.
 When Selinux is disabled (Disabled), access is not limited,  
 and nothing is saved in the logs. 
 
+To stop seeing these messages with selinux = permissive.  
+`dnf remove troubleshoot`  
+Be careful with selinux = enforcement.  
+you need to install setroubleshoot.  
+
 
