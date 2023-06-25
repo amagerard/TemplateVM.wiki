@@ -15,14 +15,19 @@
 # 4. SELINUX.  
   
 ## 4.1 Disable selinux.    
-Noticed (2023/04/24).  
+Noticed (2023/06/24).  
 Permissive (permissive) mode can be considered a mode of debugging.  
 The Selinux rules are questioned, access errors are recorded in the logs,  
 but access will not be blocked.  
 When Selinux is disabled (Disabled), access is not limited,  
 and nothing is saved in the logs. 
 
-  
+To stop seeing these messages with selinux = permissive.  
+`dnf remove troubleshoot`  
+Be careful with selinux = enforcing.  
+you need to install setroubleshoot.  
+
+ 
 “Permissive” temporary deactivation  `setenforce 0`.  
 Temporary "enforcing” activation`setenforce 1` .  
 View status : `getenforce` ou   `sestatus`  
