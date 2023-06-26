@@ -38,7 +38,9 @@ I advise against permanently disabling selinux.
 `SELINUX=disabled`  
 Always `SELINUX=enforcing` (**IMPORTANT**).  
 ```  
-The passage in Selinux = Enforcing after a long period with the status Selinux = Disabled "could crash" at start -up the session openings of your machine.  
+The passage in Selinux = Enforcing after a long period with  
+the status Selinux = Disabled "could crash" at start -up the session openings 
+of your machine.  
 ```  
 I offer you this solution.  
 Selinux still "enforcing" but "permissive" on startup.  
