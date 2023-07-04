@@ -59,10 +59,11 @@ Delete software and PackageKit.
 
 Return for install.  
 `dnf install PackageKit` 
-`dnf unmask packagekit` 
+`dnf unmask packagekit`  
 `systemctl start packagekit`  
-`systemctl status packagekit`   
+`systemctl status packagekit`  
 `dnf install gnome-software`   
+
 
 
 
