@@ -52,7 +52,7 @@ Find the icon `settings`.
 
 ## 10.9 Stop automatic updates.  
 Delete software and packagekit.  
-`dnf remove software`  
+`dnf remove gnome-software`  
 `systemctl stop packagekit`  
 `systemctl disable packagekit`  
 `systemctl mask packagekit`  
