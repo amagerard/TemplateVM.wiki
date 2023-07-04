@@ -58,7 +58,7 @@ Delete software and PackageKit.
 `dnf remove PackageKit`  
 
 Return for install.  
-`dnf install PackageKit` 
+`dnf install PackageKit`  
 `dnf unmask packagekit`  
 `systemctl start packagekit`  
 `systemctl status packagekit`  
