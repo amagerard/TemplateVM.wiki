@@ -51,9 +51,17 @@ Find the icon `settings`.
 `systemctl set-default multi-user.target`  
 
 ## 10.9 Stop automatic updates.  
-Delete software and packagekit.  
+Delete software and PackageKit.  
 `dnf remove gnome-software`  
 `systemctl stop packagekit`  
-`systemctl disable packagekit`  
 `systemctl mask packagekit`  
-`dnf remove packagekit`  
+`dnf remove PackageKit`  
+
+Return for install.  
+`dnf install PackageKit` 
+`dnf unmask packagekit` 
+`systemctl start packagekit` 
+`systemctl status packagekit`   
+`dnf install gnome-software`   
+
+
