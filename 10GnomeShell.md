@@ -49,3 +49,11 @@ Find the icon `settings`.
 - S3.traducteur  
 ## 10.8 Return to boot without GUI.  
 `systemctl set-default multi-user.target`  
+
+## 10.9 Stop automatic updates.  
+Delete software and packagekit.  
+`dnf remove software`  
+`systemctl stop packagekit`  
+`systemctl disable packagekit`  
+`systemctl mask packagekit`  
+`dnf remove packagekit`  
