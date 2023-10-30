@@ -56,7 +56,7 @@ We have 2 lines.
 #-A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT  
 -A ufw-before-input -p icmp --icmp-type echo-request -j DROP 
  
-# To activate the ping you have to do the opposite.  
+# To activate the ping.  
 -A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT  
 #-A ufw-before-input -p icmp --icmp-type echo-request -j DROP  
 ```  
