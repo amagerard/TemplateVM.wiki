@@ -86,6 +86,10 @@ To access the remote server: ssh `<username>@<serveur distant>`.
 Passphrase password `<obligatoire>`.  
   
 ## 8.6 Create an ed25519 type key (more secure).  
+  
+Open a terminal on your machine (not from the remote server).  
+Your session <username> (no root , no sudo).  
+  
 `ssh-keygen -o -a 256 -t ed25519 -C <username>@<domain>`  
 id_ed25519 —> private.  
 id_ed25519.pub —> public.  
