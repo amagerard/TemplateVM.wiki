@@ -124,14 +124,13 @@ default_md      = sha256
 [ req ]  
 default_md      = sha256  
 ```  
+## 6.3 Server Self-signed certificate.  
+I offer you as an example “srv1” for the name of your machine.  
 If you need to generate an autosigned type ECC certificate.  
 `cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf` 
   
 If you need to generate an autosigned type RSA certificate.   
 `cp /etc/pki/tls/openssl.cnf_rsa /etc/pki/tls/openssl.cnf`  
-
-## 6.3 Server Self-signed certificate.  
-I offer you as an example “srv1” for the name of your machine.  
 ### 6.3.1 RSA type.  
 Prerequisites:  
 6.2.1 done.  
