@@ -31,15 +31,16 @@ Installing GnomeShell  reinstalls firewalld.
 ## 10.4 Improve GnomeShell display.  
 ### 10.4.1  Show window top buttons for GnomeShell.  
 `dnf install gnome-tweak-tool`  
-### 10.4.2 Display in French.  
+### 10.4.2   “Applications” and “Locations” shortcuts.  
+- Go to "software", "work" and install "extension".  
+- Go to  "Extension" and "Application Menus".   
+### 10.4.4 "Minimize" and "maximize" buttons.  
+- Go to "Applications" and "Utilities" and "Tweaks".  
+- Go to "Windows Titlebars".  
+-  Activate the 2 buttons of the title bar Buttons.  
+### 10.4.3 Display in French.  
 Find the icon `settings`.  
 `Region & language`  
-### 10.4.3   “Applications” and “Locations” shortcuts.  
-- Go to "software", "work" and install "extension".  
-- Go to "Accessories" and "Extension" and make the changes.  
-### 10.4.4 "Minimize" and "maximize" buttons.  
--  Go to "Utilities" "Tweaks" "Windows Titlebars".  
--  Activate the 2 buttons of the title bar Buttons.  
 ## 10.5  Enable GUI at startup.  
 `systemctl set-default graphical.target`  
 ## 10.6  Added useful software.  
