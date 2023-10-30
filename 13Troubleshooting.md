@@ -6,6 +6,7 @@
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
 |13- Troubleshoot||||  
 
+# 13. Troubleshooting.  
 ## 13.3  
 Noticed (2023/10/30).  
 Update TemplateVM.  
@@ -21,7 +22,7 @@ To stop seeing these messages with selinux = permissive.
 `dnf remove troubleshoot`  
 Be careful with selinux = enforcing.  
 you need to install setroubleshoot.  
-# 13. Troubleshooting.  
+
 ### 13.1 date (2023-03-02)
 Update iptables error.  
 `dnf remove iptables-legacy`  
