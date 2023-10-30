@@ -19,7 +19,7 @@ Modify or create the following files.
 ```  
 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
 # delete the line '::1         localhost localhost.localdomain localhost6 localhost6.localdomain6'   
-# line with a # because we are in dhcp    
+# add this line with a # because we are in dhcp    
 #<votre IP>  srv1.local.domain srv1  
 ```  
 `vi /etc/hostname`  
