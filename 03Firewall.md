@@ -119,6 +119,7 @@ iptables -P OUTPUT ACCEPT
 See the rules with "iptables".  
 `iptables -L -n -v`  
 ## 3.5 Cleaning up ufw default rules.  
+ufw is enable.  
 Delete all existing ufw rules.  
 `ufw status numbered`  
 `ufw delete [n]`  
