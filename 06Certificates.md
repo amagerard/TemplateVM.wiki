@@ -59,8 +59,10 @@ from the CA which acts as certification authority.
 `cp /etc/ssl/openssl.cnf  /etc/pki/tls/openssl.cnf_rsa`  
 `mkdir /etc/pki/tls/newcerts`  
 `mkdir /etc/pki/tls/ca`  
+`mkdir /etc/pki/tls/crl`  
 `ln -s /etc/pki/tls/newcerts  /etc/ssl`  
 `ln -s /etc/pki/tls/ca /etc/ssl`  
+`ln -s /etc/pki/tls/crl  /etc/ssl`  
   
 `touch /etc/ssl/ca/index.txt`  
 `touch /etc/ssl/ca/serial`  
