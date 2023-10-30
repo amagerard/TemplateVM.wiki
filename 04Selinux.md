@@ -53,6 +53,9 @@ Selinux still "enforcing" but "permissive" on startup.
 The status of selinux by default is "enforcing".  
 I disable selinux at startup as if I were doing setenforce 0.  
 Selinux has the status "permissive".  
+Permissive (permissive) mode can be considered a mode of debugging.  
+The Selinux rules are questioned, access errors are recorded in the logs,  
+but access will not be blocked.  
 I switch to selinux "enforcing" when I have finished and validated my installations.  
   
 ## 4.2 Selinux Enforcing.  
