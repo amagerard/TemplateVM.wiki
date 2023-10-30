@@ -66,6 +66,7 @@ AllowUsers <username>
 PubkeyAuthentication yes  
 AuthorizedKeysFile      .ssh/authorized_keys  
 PasswordAuthentication no  
+PermitEmptyPasswords no  
 ```  
 Configuring  /etc/sshd_config.d/50-redhat.conf.  
 `vi /etc/ssh/sshd_config.d/50-redhat.conf`  
