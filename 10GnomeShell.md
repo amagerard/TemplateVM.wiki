@@ -32,7 +32,7 @@ Installing GnomeShell  reinstalls firewalld.
 ### 10.4.1  Show window top buttons for GnomeShell.  
 `dnf install gnome-tweak-tool`  
 ### 10.4.2   “Applications” and “Locations” shortcuts.  
-- Go to "software", "work" and install "extension".  
+- Go to "software", "work" and install "Extension".  
 - Go to  "Extension" and "Application Menus".   
 ### 10.4.4 "Minimize" and "maximize" buttons.  
 - Go to "Applications" and "Utilities" and "Tweaks".  
