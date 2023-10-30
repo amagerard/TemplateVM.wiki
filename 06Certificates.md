@@ -66,9 +66,9 @@ from the CA which acts as certification authority.
 `touch /etc/ssl/ca/serial`  
 `echo '01' > /etc/ssl/ca/serial`  
   
-Edit the /etc/ssl/openssl.cnf file.  
+Edit the /etc/ssl/openssl.cnf_rsa file.  
 These are just the following lines.  
-`vi /etc/ssl/openssl.cnf_rsa`  
+`vi /etc/pki/tls/openssl.cnf_rsa`  
 ```  
 # Add or modify.    
 [ CA_default ]  
