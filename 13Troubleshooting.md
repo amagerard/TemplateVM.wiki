@@ -5,18 +5,11 @@
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
 |13- Troubleshoot||||  
-  
-# 13. Troubleshooting.  
-### 13.1 date (2023-03-02)
-Update iptables error.  
-`dnf remove iptables-legacy`  
-Update httpd error.  
-`rm /etc/httpd/conf.d/ssl.conf`  
-After update.    
-`dnf update`  
-`ufw enable` or `reboot`  
+
+## 13.3  
+Noticed (2023/10/30).  
+Update TemplateVM.  
 ## 13.2 date (2023-04-14)  
- 
 Noticed (2023/06/24).  
 Permissive (permissive) mode can be considered a mode of debugging.  
 The Selinux rules are questioned, access errors are recorded in the logs,  
@@ -28,5 +21,12 @@ To stop seeing these messages with selinux = permissive.
 `dnf remove troubleshoot`  
 Be careful with selinux = enforcing.  
 you need to install setroubleshoot.  
-
-
+# 13. Troubleshooting.  
+### 13.1 date (2023-03-02)
+Update iptables error.  
+`dnf remove iptables-legacy`  
+Update httpd error.  
+`rm /etc/httpd/conf.d/ssl.conf`  
+After update.    
+`dnf update`  
+`ufw enable` or `reboot`  
