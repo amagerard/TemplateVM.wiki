@@ -103,8 +103,11 @@ The CA-ecc.csr is no longer needed.
   
 #### 6.2.2.2 Configure for future CSR requests servers.  
 This is the same procedure as 6.2.1.2.  
+If you haven't modified openssl.cnf.  
+`cp /etc/pki/tls/openssl.cnf  /etc/pki/tls/openssl.cnf_ecc`  
+Or...   
 If you backed up openssl.cnf_backup.    
-`cp /etc/pki/tls/openssl.cnf_backup  /etc/pki/tls/openssl.cnf_ecc`  
+`cp /etc/pki/tls/openssl.cnf_backup  /etc/pki/tls/openssl.cnf_ecc`
 
 `vi /etc/pki/tls/openssl.cnf_ecc`  
 ```  
