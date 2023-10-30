@@ -34,11 +34,11 @@ Installing GnomeShell  reinstalls firewalld.
 ### 10.4.2   “Applications” and “Locations” shortcuts.  
 - Go to "software", "work" and install "Extension".  
 - Go to  "Extension" and "Application Menus".   
-### 10.4.4 "Minimize" and "maximize" buttons.  
+### 10.4.3 "Minimize" and "maximize" buttons.  
 - Go to "Applications" and "Utilities" and "Tweaks".  
 - Go to "Windows Titlebars".  
 -  Activate the 2 buttons of the title bar Buttons.  
-### 10.4.3 Display in French.  
+### 10.4.4 Display in French.  
 Find the icon `Settings`.  
 `Region & language`  
 ## 10.5  Enable GUI at startup.  
