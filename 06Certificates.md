@@ -126,6 +126,7 @@ default_md      = sha256
 ```  
 ## 6.3 Server Self-signed certificate.  
 I offer you as an example “srv1” for the name of your machine.  
+  
 If you need to generate an autosigned type ECC certificate.  
 `cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf` 
   
