@@ -72,7 +72,9 @@ Switching to selinux "enforcing".
 #@reboot root setenforce 0  
 ```  
 Check the presence of setroubleshoot which will warn you of selinux errors and will offer you one or more solutions.  
+Verify that setroubleshoot is installed.  
 `rpm -qa | grep setroubleshoot`  
+If setroubleshoot is not installed.  
 `dnf install setroubleshoot`  
 Restart the server.  
 `reboot`  
