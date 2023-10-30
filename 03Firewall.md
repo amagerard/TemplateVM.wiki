@@ -95,7 +95,7 @@ ports=123/udp
 To help you create other services.  
 https://github.com/ageis/ufw-application-profiles/tree/master/applications.d  
 ## 3.4 Cleaning up existing iptables rules.  
-Flush All Iptables Chains/Firewall rules.  
+Flush All Iptables Chains.    
 `iptables -F`  
 Delete all Iptables Chains.  
 `iptables -X`  
