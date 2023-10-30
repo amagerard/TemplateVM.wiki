@@ -39,7 +39,7 @@ Installing GnomeShell  reinstalls firewalld.
 - Go to "Windows Titlebars".  
 -  Activate the 2 buttons of the title bar Buttons.  
 ### 10.4.3 Display in French.  
-Find the icon `settings`.  
+Find the icon `Settings`.  
 `Region & language`  
 ## 10.5  Enable GUI at startup.  
 `systemctl set-default graphical.target`  
