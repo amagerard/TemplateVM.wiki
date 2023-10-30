@@ -134,7 +134,7 @@ Deny by default for all IN and OUT rules.
 `ufw disable && ufw enable && ufw status verbose`  
 Set up our default rules.  
 Allow ssh from your server only to an IP pool.  
-`ufw allow from <votre subnet> to any port 22`  
+`ufw allow from <your IP> to any port 22`  
 Authorized output from your server HTTP, HTTPs, DNS, NTP, SMPT(SSL TLS),IMAP(SSL TLS).  
 
 `ufw allow OUT 'WWW Full'`  
