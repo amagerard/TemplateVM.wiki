@@ -18,9 +18,13 @@ List groups.
 `dnf group list`  
 Installing GnomeShell.  
 `dnf groupinstall "Server with GUI"`  
+`systemctl set-default graphical.target`  
+`dnf remove firewalld`  
+`reboot`  
 Info:  
 Uninstalling  GnomeShell.  
 `dnf groupremove  "Server with GUI"`  
+`systemctl set-default multi-user.target`  
 ## 10.3 Uninstall firewalld.  
 Installing GnomeShell  reinstalls firewalld.  
 `dnf remove firewalld`  
