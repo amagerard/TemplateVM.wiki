@@ -51,7 +51,7 @@ Find the icon `Settings`.
 - Popupoff  
 - privacy badger  
 - Ublock origin  
-- S3.traducteur  
+- S3.traducteur (only firefox)
 ## 10.8 Return to boot without GUI.  
 `systemctl set-default multi-user.target`  
 
