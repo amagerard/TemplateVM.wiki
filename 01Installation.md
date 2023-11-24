@@ -58,8 +58,8 @@ pvdisplay
   Allocatable           yes   
   
 vgdisplay vgl0  
- Alloc PE / Size       5120 / 20.00 GiB  
- Free  PE / Size      3882 / 15.16 GiB  
+ Alloc PE / Size       5632 / 22.00 GiB  
+ Free  PE / Size      3370 / 13.16 GiB  
 ```  
  You only have 15G available to increase your logical volumes.  
 ## 1.5  Configuration almalinux9.  
