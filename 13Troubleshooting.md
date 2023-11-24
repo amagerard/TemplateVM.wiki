@@ -8,6 +8,7 @@
 
 # 13. Troubleshooting.  
 ## 13.4 Change "/var" to 4G.  
+Noticed (2023/11/24).
 There is not enough space for the update.  
 ## 13.3  
 Noticed (2023/10/30).  
