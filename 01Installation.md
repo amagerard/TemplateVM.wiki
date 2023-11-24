@@ -40,7 +40,7 @@ RAM : 4G.
 |(*)/|10G|LVM|EXT4|vgl0|root|root|  
 |/usr/local|2G|LVM|EXT4|vgl0|usrlocal|usrlocal|  
 |/opt|2G|LVM|EXT4|vgl0|opt|opt|  
-/var|2G|LVM|EXT4|vgl0|var|var|  
+/var|4G|LVM|EXT4|vgl0|var|var|  
 |/var/log|2G|LVM|EXT4|vgl0|varlog|varlog|  
 |(**)/home|2G|LVM|EXT4|vgl0|home|home|  
   
