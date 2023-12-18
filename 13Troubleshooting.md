@@ -7,6 +7,8 @@
 |13- Troubleshoot||||  
 
 # 13. Troubleshooting.  
+## 13.5 VMware Tools without GUI not installed  
+`dnf install  open-vm-tools`  
 ## 13.4 Change "/var" to 4G.  
 Noticed (2023/11/24).  
 There is not enough space for the update.  
