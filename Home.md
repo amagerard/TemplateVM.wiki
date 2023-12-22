@@ -19,14 +19,14 @@ TemplateVM is a model to install servers with Almalinux.
 |[1- Network](../../Mail/wiki/01Network)|[2- Postfix](../../Mail/wiki/02Postfix)|[3- Dovecot](../../Mail/wiki/03Dovecot)|[4- Postfixadmin](../../Mail/wiki/04Postfixadmin)|[5- PostfixMariaDB](../../Mail/wiki/05PostfixMariaDB)|[6- DovecotMariaDB](../../Mail/wiki/06DovecotMariaDB)|  
 |:---|:---|:---|:---|:---|:---|  
 |[7- RelaySmtp](../../Mail/wiki/07RelaySmtp)|[8- Troubleshoot](../../Mail/wiki/08Troubleshooting)| [9- Selinux](../../Mail/wiki/09Selinux)|[10- GnomeShell](../../Mail/wiki/10GnomeShell)|[11- Backup](../../Mail/wiki/11Backup)||  
-  
-### Almalinux/WikiJs.  
-|[1- Network](../../Wikijs/wiki/01Network)|[2- NodejsRedis](../../Wikijs/wiki/02NodejsRedis)|[3- MariaDB](../../Wikijs/wiki/03MariaDB)|[4- Wikijs](../../Wikijs/wiki/04Wikijs)|[5- Apache](../../Wikijs/wiki/05Apache)|  
-|:---|:---|:---|:---|:---|   
-|[6- Selinux](../../Wikijs/wiki/06Selinux)|[7- UpdateWikijs](../../Wikijs/wiki/07UpdateWikijs)|[8- Backup](../../Wikijs/wiki/08Backup)|[9- GnomeShell](../../Wikijs/wiki/09GnomeShell)|[10- Troubleshoots](../../Wikijs/wiki/10Troubleshoots)|  
 
 ### Almalinux/FreeRadius    
 |[01 Sypnoptic](../../FreeRadius/wiki/01FreeRadius)|[02 Network](../../FreeRadius/wiki/02Network)|[03 FreeRadius](../../FreeRadius/wiki/03FreeRadius)|[04 InstanceDefault](../../FreeRadius/wiki/04InstanceDefault)||    
 |:---|:---|:---|:---|:---|  
 |[05 InstanceSql](../../FreeRadius/wiki/05InstanceFreeRadiusSql)|[06 InstanceLdap](../../FreeRadius/wiki/06InstanceFreeRadiusLdap)|[07 InstanceAD](../../FreeRadius/wiki/07InstanceDreeRadiusAD)|[08 Selinux](../../FreeRadius/wiki/08Selinux)|[09 GnomeShell](../../FreeRadius/wiki/09GnomeShell)|  
 |[DaloRadius](../../FreeRadius/wiki/101DaloRadius)|[OpenLdap](../../FreeRadius/wiki/201OpenLdap)|[ADserver](../../FreeRadius/wiki/301ADserver)|||  
+
+### Almalinux/WikiJs.  
+|[1- Network](../../Wikijs/wiki/01Network)|[2- NodejsRedis](../../Wikijs/wiki/02NodejsRedis)|[3- MariaDB](../../Wikijs/wiki/03MariaDB)|[4- Wikijs](../../Wikijs/wiki/04Wikijs)|[5- Apache](../../Wikijs/wiki/05Apache)|  
+|:---|:---|:---|:---|:---|   
+|[6- Selinux](../../Wikijs/wiki/06Selinux)|[7- UpdateWikijs](../../Wikijs/wiki/07UpdateWikijs)|[8- Backup](../../Wikijs/wiki/08Backup)|[9- GnomeShell](../../Wikijs/wiki/09GnomeShell)|[10- Troubleshoots](../../Wikijs/wiki/10Troubleshoots)|  
