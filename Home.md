@@ -27,6 +27,12 @@ TemplateVM is a model to install servers with Almalinux.
 |[DaloRadius](../../FreeRadius/wiki/101DaloRadius)|[OpenLdap](../../FreeRadius/wiki/201OpenLdap)|[ADserver](../../FreeRadius/wiki/301ADserver)|||  
 
 ### Almalinux/WikiJs.  
-|[1- Network](../../Wikijs/wiki/01Network)|[2- NodejsRedis](../../Wikijs/wiki/02NodejsRedis)|[3- MariaDB](../../Wikijs/wiki/03MariaDB)|[4- Wikijs](../../Wikijs/wiki/04Wikijs)|[5- Apache](../../Wikijs/wiki/05Apache)|  
+|[1- Network](../../Wiki/wiki/01Network)|[2- NodejsRedis](../../Wiki/wiki/02NodejsRedis)|[3- MariaDB](../../Wiki/wiki/03MariaDB)|[4- Wikijs](../../Wiki/wiki/04Wikijs)|[5- Apache](../../Wiki/wiki/05Apache)|  
 |:---|:---|:---|:---|:---|   
-|[6- Selinux](../../Wikijs/wiki/06Selinux)|[7- UpdateWikijs](../../Wikijs/wiki/07UpdateWikijs)|[8- Backup](../../Wikijs/wiki/08Backup)|[9- GnomeShell](../../Wikijs/wiki/09GnomeShell)|[10- Troubleshoots](../../Wikijs/wiki/10Troubleshoots)|  
+|[6- Selinux](../../Wiki/wiki/06Selinux)|[7- UpdateWikijs](../../Wiki/wiki/07UpdateWikijs)|[8- Backup](../../Wiki/wiki/08Backup)|[9- GnomeShell](../../Wiki/wiki/09GnomeShell)|[10- Troubleshoots](../../Wiki/wiki/10Troubleshoots)|  
+
+### Almalinux/Xwiki  
+|[1- Network](../../Wiki/wiki/101Network)|[2- Java](../../Wiki/wiki/102Java)|[3- Tomcat](../../Wiki/wiki/103Tomcat)|[4- Mariadb](1../../Wiki/wiki/04Mariadb)|[5- Xwiki](../../Wiki/wiki/105Xwiki)|  
+|:---|:---|:---|:---|:---|  
+|[6- Apache](../../Wiki/wiki/106Apache)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
+  
