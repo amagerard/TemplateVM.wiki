@@ -13,8 +13,7 @@
   
   
 # 4. SELINUX.  
-  # 4. SELINUX.  
-  
+ 
 ## 4.1 Disable selinux.  
 
   
