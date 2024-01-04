@@ -12,6 +12,8 @@
 ## 13.4 Change "/var" to 4G.  
 Noticed (2023/11/24).  
 There is not enough space for the update.  
+`lvextend -L+2G /dev/vgl0/var`  
+`resize2fs /dev/vgl0/var`  
 ## 13.3  
 Noticed (2023/10/30).  
 Update TemplateVM.  
