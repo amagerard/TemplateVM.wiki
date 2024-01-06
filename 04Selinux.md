@@ -98,7 +98,7 @@ Switch selinux to enforcing.
 `setenforce enforcing`  
 You start the same operations as permissive. 
 
-When there are no more error selinux displayed in Journalctl -f, 
+When there are no more error selinux displayed in `Journalctl -f`  
 You can permanently activate Selinux Enforcing.  
 
 Switching to selinux "enforcing".   
