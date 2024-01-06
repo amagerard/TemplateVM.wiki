@@ -91,8 +91,15 @@ Type the answer.
 `semodule -i my-phpfpm.pp`  
 
 
+
+I advise you to look in `journalctl -f` if there is no Selinux error. 
+## 4.3 Selinux enforcing. 
+Switch selinux to enforcing.  
+`setenforce enforcing`  
+You start the same operations as permissive. 
+
 When there are no more error selinux displayed in Journalctl -f, 
-you can go to selinux enforcing.  
+You can permanently activate Selinux Enforcing.  
 
 Switching to selinux "enforcing".   
 `vi /etc/crontab`  
@@ -102,9 +109,9 @@ Switching to selinux "enforcing".
 #@reboot root setenforce 0  
 ```
 `reboot`  
-I advise you to look in `journalctl -f` if there is no Selinux error. 
+​
 
-## 4.3 Crash session  "enforcing".    
+## 4.4 Crash session  "enforcing".    
 If this happens to you, from an almalinux live cd, modify the file.    
 `vi /ect/selinux/config`   
 `SELINUX=disable`, without the "d" at the end.   
