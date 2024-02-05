@@ -37,7 +37,7 @@ Selinux stay  "enforcing" but "permissive" on startup.
 ```  
 # add to the end
 # passage selinux permissive  
-reboot root setenforce 0    
+@reboot root setenforce 0    
 ```  
 The status of selinux by default is "enforcing".  
 I disable selinux at startup as if I were doing setenforce 0.    
