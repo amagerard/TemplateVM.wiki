@@ -27,7 +27,7 @@ Modify or create the following files.
 srv1  
 ```  
 `vi /etc/sysconfig/network`  
-```css  
+```
 # Created by anaconda  
 networking=yes  
 HOSTNAME=srv1.local.domain  
