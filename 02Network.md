@@ -45,7 +45,7 @@ Restart grub :
 
 Another solution if the precedent does not work.  
 `grubby --args ipv6.disable=1  --update-kernel DEFAULT`   
-`grubby   --update-kernel=ALL --args=net.ifnames=0` 
+`grubby   --update-kernel=ALL --args=net.ifnames=0`   
 `reboot`  
 
 ## 2.3 configure eth0.  
