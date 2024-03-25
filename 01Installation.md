@@ -68,7 +68,7 @@ There is no sudo. You are root.
 `dnf config-manager --set-enabled crb`  
 `dnf install epel-release`  
 `dnf update`  
-`dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry`  
+`dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry wget`  
 ### 1.5.2 Delete console messages.  
 `dmesg –D`   no console messages.  
 `dmesg –E`   messages on the console.  
