@@ -23,7 +23,7 @@ Create a file called 10-eth0.link in /etc/systemd/network.
 Example :  
 ```  
 Ethernet Card: enp3s0  
-00:6e:68:40:2c
+Mac address: 00:6e:68:40:2c  
 ```
 
 Edit `/etc/systemd/network/10-eth0.link`  
