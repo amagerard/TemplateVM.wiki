@@ -8,7 +8,7 @@
 
 # 13. Troubleshooting.  
 ## 13.6 Rename Network Interface and disable IPv6.  
-On some machines it is not possible to change the name of the network interface with grub.  
+On some physicals machines it is not possible to change the name of the network interface with grub.  
 I haven't found why.  
 The solution I found fixes this anomaly.  
 `dnf install grubby`  
