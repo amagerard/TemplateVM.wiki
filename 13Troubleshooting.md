@@ -11,8 +11,30 @@
 On some machines it is not possible to change the name of the network interface with grub.  
 I haven't found why.  
 The solution I found fixes this anomaly.  
+`dnf install grubby` 
+`grubby --args ipv6.disable=1  --update-kernel DEFAULT`   
+`grubby   --update-kernel=ALL --args=net.ifnames=0`   
+`reboot`  
 
+There is another solution but not necessarily easier.  
+Create a file called 10-eth0.link in /etc/systemd/network.
+`mkdir /etc/systemd/network` 
+`touch /etc/systemd/network/10-eth0.link`  
+Example :  
+```  
+Ethernet Card: enp3s0  
+00:6e:68:40:2c
+```
 
+Edit `/etc/systemd/network/10-eth0.link`  
+```  
+[Match]
+MACAddress=00:6e:68:40:2c
+
+[Link]
+Name=eth0
+```  
+`reboot`  
 
 
 ## 13.5 VMware Tools without GUI not installed  
