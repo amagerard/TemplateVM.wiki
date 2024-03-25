@@ -7,6 +7,14 @@
 |13- Troubleshoot||||  
 
 # 13. Troubleshooting.  
+## 13.6 Rename Network Interface and disable IPv6.  
+On some machines it is not possible to change the name of the network interface with grub.  
+I haven't found why.  
+The solution I found fixes this anomaly.  
+
+
+
+
 ## 13.5 VMware Tools without GUI not installed  
 `dnf install  open-vm-tools`  
 ## 13.4 Change "/var" to 4G.  
