@@ -27,6 +27,7 @@ Ethernet Card: enp3s0
 ```
 
 Edit `/etc/systemd/network/10-eth0.link`  
+`vi /etc/systemd/network/10-eth0.link`  
 ```  
 [Match]
 MACAddress=00:6e:68:40:2c
