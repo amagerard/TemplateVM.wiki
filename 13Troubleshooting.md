@@ -11,12 +11,12 @@
 On some machines it is not possible to change the name of the network interface with grub.  
 I haven't found why.  
 The solution I found fixes this anomaly.  
-`dnf install grubby` 
+`dnf install grubby`  
 `grubby --args ipv6.disable=1  --update-kernel DEFAULT`   
 `grubby   --update-kernel=ALL --args=net.ifnames=0`   
 `reboot`  
 
-There is another solution but not necessarily easier.  
+There is another solution only rename card but not necessarily easier.  
 Create a file called 10-eth0.link in /etc/systemd/network.  
 `mkdir /etc/systemd/network`  
 `touch /etc/systemd/network/10-eth0.link`  
