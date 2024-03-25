@@ -17,7 +17,7 @@ The solution I found fixes this anomaly.
 `reboot`  
 
 There is another solution but not necessarily easier.  
-Create a file called 10-eth0.link in /etc/systemd/network.
+Create a file called 10-eth0.link in /etc/systemd/network.  
 `mkdir /etc/systemd/network` 
 `touch /etc/systemd/network/10-eth0.link`  
 Example :  
