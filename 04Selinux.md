@@ -79,7 +79,7 @@ systemctl status <service>
 Switching to selinux "enforcing".   
 `vi /etc/crontab`  
 ```  
-# passage selinux enforcing  
+# enable selinux enforcing  
 #@reboot root setenforce 0  
 ```
 restart your server.  
