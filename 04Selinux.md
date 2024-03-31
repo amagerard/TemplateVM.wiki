@@ -33,7 +33,6 @@ Stop services.
   
   
  ## 4.2 Troubleshooting alerts.  
-  
 Open a console as root.  
 `journalctl -f`  
   
