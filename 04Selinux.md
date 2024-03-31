@@ -45,8 +45,6 @@ The log shows selinux errors and offers solution(s).
 `systemctl status <service>`  
 Restart the service as many times until you no longer have selinux alert messages.  
 
-
-#### 4.2.2  Go to the postfixadmin web interface to open a session.  
 View the log which will show selinux errors and offer you a solution.  
 
 Example:  
@@ -78,7 +76,7 @@ Check services.
 systemctl start  <service>   
 systemctl status <service>  
 ```  
-#### 4.2.4 Finally, you can permanently enable selinux enforcing.  
+#### 4.2.2 Finally, you can permanently enable selinux enforcing.  
 Switching to selinux "enforcing".   
 `vi /etc/crontab`  
 ```  
