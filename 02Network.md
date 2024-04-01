@@ -82,7 +82,8 @@ Command to do on the virtual machine and not in ssh.
 Check eth0:  
 `ifconfig`  
 Test eth0:  
-`ifconfig eth0 0.0.0.0`  
+`ifconfig eth0 down`  
+`ifconfig eth0 up`  
 `ifconfig`  
 Restart the NetworkManager service.  
 `systemctl restart  NetworkManager`  
