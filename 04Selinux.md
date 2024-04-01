@@ -27,11 +27,10 @@ Online:
 Or permanent :  
 `vi /etc/crontab`  
 ```  
-# enable selinux enforcing  
+# enable selinux "permissive"  
 @reboot root setenforce 0  
 ```
 And `reboot`  
-
   
 ## 4.1 Selinux enforcing.  
 Verify that setroubleshoot is present.  
