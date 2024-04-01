@@ -18,6 +18,17 @@ The Selinux rules are questioned, access errors are recorded in the logs,
 but access will not be blocked.  
 When Selinux is disabled (Disabled), access is not limited,  
 and nothing is saved in the logs. 
+
+
+
+Switching to selinux "permissive".   
+`vi /etc/crontab`  
+```  
+# enable selinux enforcing  
+@reboot root setenforce 0  
+```
+And `reboot`  
+
   
 ## 4.1 Selinux enforcing.  
 Verify that setroubleshoot is present.  
