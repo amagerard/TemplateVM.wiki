@@ -13,15 +13,18 @@
   
   # 4. Selinux  
 Noticed (2024/04/31).  
+I don't turn selinux off or disabled.  
 Permissive (permissive) mode can be considered a mode of debugging.  
 The Selinux rules are questioned, access errors are recorded in the logs,  
 but access will not be blocked.  
 When Selinux is disabled (Disabled), access is not limited,  
 and nothing is saved in the logs. 
 
-
-
 Switching to selinux "permissive".   
+Online:  
+`setenforce 0`  
+
+Or permanent :  
 `vi /etc/crontab`  
 ```  
 # enable selinux enforcing  
