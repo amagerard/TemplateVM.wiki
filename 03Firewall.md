@@ -171,7 +171,13 @@ To                         Action      From
 993/tcp (IMAP SSL)         ALLOW OUT   Anywhere  
 ```  
 information:  
-A bi-direction rule.  
+- Restricting an IP range or an IP for a service.  
+Example:
+Range IP : 192.168.40.0/24
+Service: SMTP TLS  
+Restricting IN.  
+`ufw allow IN from 192.168.40.0/24 to any app 'SMTP TLS' `  
+- A bi-direction rule.  
 Example for 'SMTP TLS'  
 ufw allow 'SMTP TLS'  
 ufw allow OUT 'SMTP TLS'  
