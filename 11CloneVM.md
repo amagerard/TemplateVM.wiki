@@ -222,7 +222,13 @@ And start.
   
 Rename Mac address of  ethernet card  in ifcfg-eth0  
 `vi /etc/sysconfig/network-scripts/ifcfg-eth0`  
-  
+```  
+## config ethernet card    
+NAME=eth0
+DEVICE=eth0
+HWADDR="00:E0:8B:68:01:13"  # put your  Mac Address  
+ONBOOT="yes
+```  
 Repair selinux.  
 touch /.autorelabel  
 `reboot`  
