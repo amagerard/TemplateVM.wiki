@@ -11,7 +11,8 @@
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|11- CloneVM|[12- Volume](./12Volume)|  
 |[13- Troubleshoot](./13Troubleshooting)||||    
   
-# 11. Cloning TemplateVM.  
+# 11. Clone TemplateVM.  
+## 11.1 Clone to hypervisor.  
 Example:  
 I will clone TemplateVM to create the wikijs VM.  
 I allow myself ssh access to the esxi.  
