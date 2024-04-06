@@ -102,5 +102,6 @@ restart your server.
 If this happens to you, from an almalinux live cd, modify the file.       
 `vi /ect/selinux/config`      
 `SELINUX=disable`, without the "d" at the end.    
+`touch /.autorelabel`  
 The error on startup will force selinux to repair.   
 and you will have access to the administration of your machine.  
