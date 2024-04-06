@@ -84,6 +84,6 @@ Check eth0:
 Test eth0:  
 `ifconfig eth0 down`  
 `ifconfig eth0 up`  
-Restart the NetworkManager service. 
-`systemctl restart  NetworkManager` 
+Restart the NetworkManager service.   
+`systemctl restart  NetworkManager`   
 `ifconfig`  
