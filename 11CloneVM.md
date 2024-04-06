@@ -156,7 +156,7 @@ disable swap for the swap partition.
 `swapoff -a`  
 Or with Kde Partition Manager.  
 note also the name of partition. Example `/dev/sda6` .  
-` mkswap -U  <uuid of fstab for the swap>  <name as /dev/sda6`  
+` mkswap -U  <uuid of fstab for the swap>  <name as /dev/sda6>`  
 `blkid| grep sda6`  
   
 Note uuid for root  var and home.  
@@ -170,8 +170,16 @@ Change uuid for boot et boot/efi  .
 Change  /dev/mapper/...  by UUID=`<uuid>` for `/` , `/home` and `/var`  .  
 Delete line for `/opt` , `/usr/local` and `/var/log`  .  
 UUID for swap is good.  
-  
-Mettre un exemple  
+Example:  
+```  
+#
+UUID=6ac09a23-3f80-4abf-9098-316316935835    /               ext4    defaults             1 1
+UUID=2d5134da-7ede-4991-9348-58432fbd4c00    /boot           ext4    defaults             1 2
+UUID=6098-4525          /boot/efi            vfat            umask=0077,shortname=winnt   0 2
+UUID=dac337d3-5377-48d5-94fb-19a6333d1535    /home           ext4    defaults             1 2
+UUID =e26944c3-0950-47e9-a71b-51c42f12e4c6    /var           ext4    defaults            1 2
+UUID=02f635d9-68f1-4cbe-ba14-10591a28a911     none           swap    defaults            0 0
+```  
   
 Modify grub.  
 `vi /run/media/liveuser/root/etc/default/grub`  
