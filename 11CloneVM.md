@@ -58,3 +58,174 @@ I position myself in  `/vmfs/volumes/DATA-SSD4/wikijs/`.
 My VM  `wikijs` is ready.  
 From the ESXi management web interface.  
 I create an existing virtual machine from the file with extension vmx.  
+## 11.2 Clone to  a physical machine.  
+Download the latest live cd version kde almalinux9.  
+`https://repo.almalinux.org/almalinux/9/live/x86_64/`  
+`AlmaLinux-9-latest-x86_64-Live-KDE.iso`  
+Start VM vmware remote console  
+Boot on live iso.  
+Add usb disk in removal devices  and connect.  
+Change keyboard type if necessary in system settings.  
+Start Dolphin File Manager.  
+Click on boot,root,home,opt,usrlocal,var,varlog and your usb disk.  
+open a console.  
+type sudo su.  
+These folders are  mounted  on  `/run/media/liveuser`.  
+Note the user who is `/run/media/liveuser/home`.  
+Do a tar file for each folder to your usb disk.  
+Example:  
+`cd /run/media/liveuser/root`  
+` tar --acls  -cvzf /run/media/liveuser/<your usb disk>/my_root.tar  . `  
+The option "--acls" is very important.  
+Do a copy of these files on your usb disk.  
+`cp /run/media/liveuser/root/etc/fstab  /run/media/liveuser/<your usb disk>/root-etc-fstab`  
+`cp -R /run/media/liveuser/boot/loader/entries  /run/media/liveuser/<your usb disk>/boot-loader-entries`  
+`cp /run/media/liveuser/root/etc/kernel/cmdline  /run/media/liveuser/<your usb disk>/root-etc-kernel-cmdline`  
+`cp /run/media/liveuser/root/etc/default/grub /run/media/liveuser/<your usb disk>/root-etc-default-grub`  
+  
+Return Dolphin File Manager.  
+Close all folders cleanly before shutting down the virtual machine.  
+  
+  
+Do a new installation on your physical machine with the minimal almalinux9 is.  
+Create user who was on the virtual machine.  
+Choose custom partition.  
+Do not choose lvm.  
+You must only have.  
+```  
+boot-efi  250M  
+boot      600M  
+/        as you want  
+var      as you want  
+home     as you want  
+swap     same memory as  your physical machine.  
+```  
+You start one time your physical machine.  
+Now you start with iso usb AlmaLinux-9-latest-x86_64-Live-KDE.iso.  on your physical machine.  
+I use rufus to make an iso.  
+It happens that it does not start on the key.  
+Google is your friend when it comes to finding the right solution.  
+Anyway you will have to boot from the iso.  
+  
+From the live cd.  
+open a console and type "sudo su".  
+`dnf update`  answers no.  
+`dnf install gparted`  
+Start gparted.  
+  
+You delete the partitions:  
+```  
+root  
+var  
+home  
+swap  
+```  
+You dont delete boot and boot-efi.  
+  
+You recreate the partitions in this order.  
+```  
+root   space as you want  
+var    space  as you want  
+home   space as you want  
+swap   same memory as  your physical machine  
+```  
+Add  your usb disk.  
+Start Dolphin File Manager.  
+Click on boot,root,home,opt,usrlocal,var,varlog and your usb disk.  
+open a console.  
+type sudo su.  
+These folders are  mounted  on  `/run/media/liveuser`.  
+Extract tar files only root, var and home from your USB disk to each partition of the disk.  
+Example:  
+`cd /run/media/liveuser/root`  
+` tar --acls  -xvzf /run/media/liveuser/<your usb disk>/my_root.tar  . `  
+The option "--acls" is very important.  
+`/opt`, `/var/log` and `/usr/local` are missing.  
+Example  for `/var/log` .  
+`cd /run/media/liveuser/var/log`  
+` tar --acls  -xvzf /run/media/liveuser/<your usb disk>/my_varlog.tar  . `  
+`cd /run/media/liveuser/root/usr/local`  
+` tar --acls  -xvzf /run/media/liveuser/<your usb disk>/my_usrlocal.tar  . `  
+`cd /run/media/liveuser/root/opt`  
+` tar --acls  -xvzf /run/media/liveuser/<your usb disk>/my_opt.tar  . `  
+  
+Change swap uuid.  
+`more  /run/media/liveuser/<your usb disk>/root-etc-fstab`  
+Note uuid for swap.  
+disable swap for the swap partition.  
+`swapoff -a`  
+Or with Kde Partition Manager.  
+note also the name of partition. Example `/dev/sda6` .  
+` mkswap -U  <uuid of fstab for the swap>  <name as /dev/sda6`  
+`blkid| grep sda6`  
+  
+Note uuid for root  var and home.  
+`blkid| grep root`  
+`blkid| grep var`  
+`blkid |grep home`  
+  
+Modify fstab  
+`vi /run/media/liveuser/root/etc/fstab`  
+Change uuid for boot et boot/efi  .  
+Change  /dev/mapper/...  by UUID=`<uuid>` for `/` , `/home` and `/var`  .  
+Delete line for `/opt` , `/usr/local` and `/var/log`  .  
+UUID for swap is good.  
+  
+Mettre un exemple  
+  
+Modify grub.  
+`vi /run/media/liveuser/root/etc/default/grub`  
+The resume is swap uuid.  
+Delete rd.lvm.lv=vgl0/root  
+  
+Modify the loader.  
+`cd /run/media/liveuser/boot/loader/entries`  
+You take the file with the most recent kernel or if you are an apprentice, you do it for each file.  
+You change UUID  for root ans UUI (swap) for resume.  
+  
+Modify cmdline  
+I don't know if it's really useful.  
+`cd /run/media/liveuser/root/etc/kernel`  
+`vi cmdline`  
+You change `/dev/mapper`  by `UUID=<uuid root>`   for root.  
+Delete rd.lvm.lv=vgl0/root  
+  
+Modify selinux  
+`vi /run/media/liveuser/root/etc/selinux/config`  
+SELINUX=disable  
+"disable" and not "disabled" is for opening root session if selinux is crashed.  
+`vi /run/media/liveuser/root/etc/crontab`  
+```   
+#@reboot root setenforce 0`  
+```  
+  
+  
+Return Dolphin File Manager.  
+Close all folders cleanly before shutting down the virtual machine.  
+Unplugged all usb.  
+Poweroff  the physical machine.  
+Unplugged all usb.  
+And start.  
+  
+ Rename ethernet card to eth0.  
+`grubby --args ipv6.disable=1  --update-kernel DEFAULT`  
+`grubby   --update-kernel=ALL --args=net.ifnames=0`  
+`grub2-mkconfig -o /boot/grub2/grub.cfg`  
+  
+Rename Mac address of  ethernet card  in ifcfg-eth0  
+`vi /etc/sysconfig/network-scripts/ifcfg-eth0`  
+  
+Repair selinux.  
+touch /.autorelabel  
+`reboot`  
+  
+Modify selinux.  
+`vi /run/media/liveuser/root/etc/selinux/config`  
+SELINUX=enforcing  
+`vi /run/media/liveuser/root/etc/crontab`  
+```   
+@reboot root setenforce 0`  
+```  
+`reboot`  
+  
+The end.  
