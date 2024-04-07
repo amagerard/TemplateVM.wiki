@@ -238,7 +238,7 @@ Modify selinux.
 SELINUX=enforcing  
 `vi /run/media/liveuser/root/etc/crontab`  
 ```   
-@reboot root setenforce 0`  
+@reboot root setenforce 0  
 ```  
 `reboot`  
   
