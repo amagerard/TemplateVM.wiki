@@ -288,10 +288,10 @@ Update grub.
 Before restarting your machine you must exit properly.  
 `exit` to exit chroot.  
 ```   
-umount --bind /dev/pts /media/root/dev/pts 
-umount --bind /dev /media/root/dev
-umount --bind /proc /media/root/proc 
-umount --bind /sys /media/root/sys 
+umount /media/root/dev/pts 
+umount /media/root/dev
+umount /media/root/proc 
+umount /media/root/sys 
 umount /dev/sdi4  
 umount /dev/sdi1 
 umount /dev/sdi2
