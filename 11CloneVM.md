@@ -189,7 +189,7 @@ Delete rd.lvm.lv=vgl0/root
 Modify the loader.  
 `cd /run/media/liveuser/boot/loader/entries`  
 You take the file with the most recent kernel or if you are an apprentice, you do it for each file.  
-You change UUID  for root ans UUI (swap) for resume.  
+You change UUID  for root without UUI (swap) for resume.  
   
 Modify cmdline  
 I don't know if it's really useful.  
