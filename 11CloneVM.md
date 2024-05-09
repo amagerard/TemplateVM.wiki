@@ -262,7 +262,7 @@ Example :
 /dev/sdi3 is root
 /dev/sdi4 is var
 ```  
-Mount these partitions on /media/root starting with the root partition and then boot.  
+Mount these partitions on `/media/root` starting with the root partition and then boot.  
 Example: 
 ```  
 mount /dev/sdi3 /media/root
