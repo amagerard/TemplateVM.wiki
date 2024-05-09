@@ -257,7 +257,7 @@ Create a folder like `/media/root`
 `blkid`  to find your disk partitions.  
 Example :  
 ```  
-/dev/sdi1 is boot/efi
+/dev/sdi1 is boot-efi
 /dev/sdi2 is boot
 /dev/sdi3 is root
 /dev/sdi4 is var
