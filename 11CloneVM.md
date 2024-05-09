@@ -189,8 +189,12 @@ Delete rd.lvm.lv=vgl0/root
 Modify the loader.  
 `cd /run/media/liveuser/boot/loader/entries`  
 You take the file with the most recent kernel or if you are an apprentice, you do it for each file.  
-You change UUID  for root without UUI (swap) for resume.  
-  
+You change line options  UUID  for root and  (swap) for resume.  
+Example : 
+```  
+options root=UUID=a68ea4be-e35b-4773-b6ca-50211e8520fd ro crashkernel=1G-4G:192M,4G-64G:256M,64G-:512M \  
+resume=UUID=e23ff1c4-08d6-43f9-b160-be869c290ab0 net.ifnames=0
+```  
 Modify cmdline  
 I don't know if it's really useful.  
 `cd /run/media/liveuser/root/etc/kernel`  
