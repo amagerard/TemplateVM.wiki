@@ -247,3 +247,58 @@ SELINUX=enforcing
 `reboot`  
   
 The end.  
+## 11.3 Troubleshoots.  
+The physical machine does not start.  
+Message: dracut `/dev/disk/by-uuid/XXX`  does not exist.  
+` https://www.bleepingcomputer.com/forums/t/740193/how-to-repair-or-re-install-grub-using-the-chroot-command/`  
+Start with a debian or almalinux live cd.  
+If you have logical partitions I recommend the almalinux KDE  live cd.  
+Create a folder like `/media/root`  
+`blkid`  to find your disk partitions.  
+Example :  
+```  
+/dev/sdi1 is boot/efi
+/dev/sdi2 is boot
+/dev/sdi3 is root
+/dev/sdi4 is var
+```  
+Mount these partitions on /media/root starting with the root partition and then boot.  
+Example: 
+```  
+mount /dev/sdi3 /media/root
+mount /dev/sdi2 /media/root/boot
+mount /dev/sdi1 /media /root/boot/efi
+mount /dev/sdi4 /media.root/var  
+```  
+Building your chroot.  
+```  
+ mount --bind /dev /media/root/dev
+ mount --bind /dev/pts /media/root/dev/pts 
+ mount --bind /proc /media/root/proc 
+ mount --bind /sys /media/root/sys 
+```  
+`chroot /media/root`  
+ You must have `/etc/default/grub` and `/etc/fstab`    properly configured before you begin.  
+`cd boot`  
+Find the latest initramfs img ( not kdump).  
+Example : initramfs-5.14.0-427.13.1.el9_4.x86_64.img
+`dracut --mdadmconf --fstab   --force /boot/initramfs-5.14.0-427.13.1.el9_4.x86_64.img  5.14.0-427.13.1.el9_4.x86_64 -M`    
+Update grub.  
+`grub2-mkconfig -o /boot/grub2/grub.cfg`  
+Before restarting your machine you must exit properly.  
+`exit` to exit chroot.  
+```   
+umount --bind /dev/pts /media/root/dev/pts 
+umount --bind /dev /media/root/dev
+umount --bind /proc /media/root/proc 
+umount --bind /sys /media/root/sys 
+umount /dev/sdi4  
+umount /dev/sdi1 
+umount /dev/sdi2
+umount /dev/sdi3 
+``` 
+`reboot` on your disk.  
+
+
+
+
