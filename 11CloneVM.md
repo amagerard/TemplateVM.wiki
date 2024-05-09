@@ -281,7 +281,7 @@ Building your chroot.
  You must have `/etc/default/grub` and `/etc/fstab`    properly configured before you begin.  
 `cd boot`  
 Find the latest initramfs img ( not kdump).  
-Example : initramfs-5.14.0-427.13.1.el9_4.x86_64.img
+Example : initramfs-5.14.0-427.13.1.el9_4.x86_64.img  
 `dracut --mdadmconf --fstab   --force /boot/initramfs-5.14.0-427.13.1.el9_4.x86_64.img  5.14.0-427.13.1.el9_4.x86_64 -M`    
 Update grub.  
 `grub2-mkconfig -o /boot/grub2/grub.cfg`  
