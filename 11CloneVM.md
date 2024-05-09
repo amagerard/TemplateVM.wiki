@@ -255,7 +255,7 @@ Start with a debian or almalinux live cd.
 If you have logical partitions I recommend the almalinux KDE  live cd.  
 Create a folder like `/media/root`  
 `blkid`  to find your disk partitions.  
-Example :  
+Example for physical partitions :  
 ```  
 /dev/sdi1 is boot-efi
 /dev/sdi2 is boot
