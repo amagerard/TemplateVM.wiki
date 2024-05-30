@@ -95,7 +95,7 @@ Example: device card ethernet is ENS192.
 `nmcli con delete "ens192"`  
 `nmcli con delete "Connexion filaire 1"`  
 `nmcli dev connect eth0`  
-`nmcli con mod ipv6.method disabled`  
+`nmcli con mod eth0 ipv6.method disabled`  
 The result of configuration in DHCP mode is in:  
 `more /etc/NetworkManager/system-connections/eth0.nmconnection`  
 This file cannot be edited or deleted.  
@@ -121,7 +121,7 @@ Search domain: ol26modk.com
  To return to DHCP mode.  
 `mncli con delete eth0`  
 `nmcli dev connect eth0`  
-`nmcli con mod ipv6.method disabled`  
+`nmcli con mod eth0 ipv6.method disabled`  
 `more /etc/NetworkManager/system-connections/eth0.nmconnection`  
 `ip a`  
 ` resolvectl`  
