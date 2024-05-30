@@ -130,7 +130,7 @@ Search domain: ol26modk.com
 Only with Almalinux.   
 `ls -l /etc/NetworkManager/system-connections` is empty.  
 Make a backup before ifcfgfiles (`/etc/sysconfig/network-scripts`).  
-`nmcli connection migrate` 
+`nmcli connection migrate`   
 `nmcli -f TYPE,FILENAME,NAME connection`  
 `ls -l /etc/NetworkManager/system-connections`  
 `nmcli con show`  
