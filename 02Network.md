@@ -48,7 +48,7 @@ Another solution if the precedent does not work.
 `grubby   --update-kernel=ALL --args=net.ifnames=0`   
 `reboot`  
 
-## 2.3 configure eth0.  
+## 2.3 configure eth0 with Ifcfgfiles.  
 Default is dhcp.  
 Create the file “/etc/sysconfig/network-scripts/ifcfg-eth0”.  
 `touch /etc/sysconfig/network-scripts/ifcfg-eth0`  
@@ -77,7 +77,7 @@ BOOTPROTO="dhcp"
 #DOMAIN="myhome.fr"  
 ```  
 Restart the system (`reboot` or `init 6`)  
-  
+ 
 Command to do on the virtual machine and not in ssh.    
 Check eth0:  
 `ifconfig`  
@@ -86,4 +86,7 @@ Test eth0:
 `ifconfig eth0 up`  
 Restart the NetworkManager service.   
 `systemctl restart  NetworkManager`   
-`ifconfig`  
+`ifconfig` 
+
+ ## 2.4 configure eth0 with keyfiles.  
+
