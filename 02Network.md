@@ -89,4 +89,50 @@ Restart the NetworkManager service.
 `ifconfig` 
 
  ## 2.4 configure eth0 with keyfiles.  
+### 2.4.1 Configuration in DHCP mode.  
+Example: device card ethernet is ENS192.  
+`nmcli con show`  
+`nmcli con delete "ens192"`  
+`nmcli con delete "Connexion filaire 1"`  
+`nmcli dev connect eth0`  
+`nmcli con mod ipv6.method disabled`  
+The result of configuration in DHCP mode is in:  
+`more /etc/NetworkManager/system-connections/eth0.nmconnection`  
+This file cannot be edited or deleted.  
+You have to go through nmcli commands.  
+`ip a`  
+` resolvectl`  
+      
+### 2.4.2 Change in static mode.  
+Example:  
+IP: 192.168.40.50/24  
+Gateway: 192.168.40.254  
+Name Server: 192.168.90.41  
+Search domain: ol26modk.com  
+`nmcli con mod eth0 ipv4.method "manual"  ipv4.addresses 192.168.40.50/24`  
+`nmcli con mod eth0 ipv4.gateway 192.168.40.254`  
+`nmcli con mod eth0 ipv4.dns 192.168.90.41`  
+`nmcli con mod eth0 ipv4.dns-search  ol26modk.com`  
+ more /etc/NetworkManager/system-connections/eth0.nmconnection
+ `ifconfig eth0 0.0.0.0`  
+ `systemctl restart NetworkManager`  
+ `ip a`  
+ `resolvectl`  
+ To return to DHCP mode.  
+`mncli con delete eth0`  
+`nmcli dev connect eth0`  
+`nmcli con mod ipv6.method disabled`  
+`more /etc/NetworkManager/system-connections/eth0.nmconnection`  
+`ip a`  
+` resolvectl`  
+
+## 2.5 Migrate ifcfgfiles to keyfiles.      
+Only with Almalinux.   
+`ls -l /etc/NetworkManager/system-connections` is empty.  
+Make a backup before ifcfgfiles (`/etc/sysconfig/network-scripts`).  
+`nmcli connection migrate` 
+`nmcli -f TYPE,FILENAME,NAME connection`  
+`ls -l /etc/NetworkManager/system-connections`  
+`nmcli con show`  
+
 
