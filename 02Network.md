@@ -132,5 +132,31 @@ Make a backup before ifcfgfiles (`/etc/sysconfig/network-scripts`).
 `nmcli -f TYPE,FILENAME,NAME connection`  
 `ls -l /etc/NetworkManager/system-connections`  
 `nmcli con show`  
+## 2.6 The network with Fedora.  
+- Only nmcli.  
+- Deletion of  ifcfg-XXX.  
+- Add systemd-resolved.  
+If Almalinux will change its network configuration for Fedora.  
+The DNS configuration will be.  
+`more /etc/resolv.conf`  
+``` 
+nameserver 127.0.0.1:53 
+```  
+The solution to add your DNS server that listens to Port 53.  
+`systemctl mask systemd-resolved`  
+`systemctl stop systemd-resolved`  
+`vi /etc/NetworkManager/NetworkManager.conf`  
+Add this line in [main].  
+```  
+dns=default  
+``` 
+`systemctl restart  NetworkManager`  
+`more /etc/resolv.conf`  
+```  
+nameserver <your DNS>
+``` 
+
+
+   
 
 
