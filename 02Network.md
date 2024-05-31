@@ -146,7 +146,6 @@ nameserver 127.0.0.53
 The solution to add your DNS server that listens to Port 53.  
 `rm -rf /etc/resolv.conf`  
 `systemctl mask systemd-resolved`  
-`systemctl disable systemctl-resolved`  
 `systemctl stop systemd-resolved`   
 `vi /etc/NetworkManager/NetworkManager.conf`   
 Add this line in [main].  
