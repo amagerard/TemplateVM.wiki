@@ -141,7 +141,7 @@ If Almalinux will change its network configuration for Fedora.
 The DNS configuration will be.  
 `more /etc/resolv.conf`  
 ``` 
-nameserver 127.0.0.1:53 
+nameserver 127.0.0.53 
 ```  
 The solution to add your DNS server that listens to Port 53.  
 `rm -rf /etc/resolv.conf`  
