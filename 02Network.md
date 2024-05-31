@@ -136,6 +136,7 @@ Make a backup before ifcfgfiles (`/etc/sysconfig/network-scripts`).
 - Only nmcli.  
 - Deletion of  ifcfg-XXX.  
 - Add systemd-resolved.  
+  
 If Almalinux will change its network configuration for Fedora.  
 The DNS configuration will be.  
 `more /etc/resolv.conf`  
