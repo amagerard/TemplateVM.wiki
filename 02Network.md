@@ -117,14 +117,12 @@ Search domain: ol26modk.com
  `ifconfig eth0 0.0.0.0`  
  `systemctl restart NetworkManager`  
  `ip a`  
- `resolvectl`  
  To return to DHCP mode.  
 `mncli con delete eth0`  
 `nmcli dev connect eth0`  
 `nmcli con mod eth0 ipv6.method disabled`  
 `more /etc/NetworkManager/system-connections/eth0.nmconnection`  
 `ip a`  
-` resolvectl`  
 
 ## 2.5 Migrate ifcfgfiles to keyfiles.      
 Only with Almalinux.   
