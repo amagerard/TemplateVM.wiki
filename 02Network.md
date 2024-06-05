@@ -101,7 +101,6 @@ The result of configuration in DHCP mode is in:
 This file cannot be edited or deleted.  
 You have to go through nmcli commands.  
 `ip a`  
-` resolvectl`  
       
 ### 2.4.2 Change in static mode.  
 Example:  
