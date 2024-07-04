@@ -32,7 +32,7 @@ TemplateVM is a model to install servers with Almalinux.
 |[6- Selinux](../../Wiki/wiki/06Selinux)|[7- UpdateWikijs](../../Wiki/wiki/07UpdateWikijs)|[8- Backup](../../Wiki/wiki/08Backup)|[9- GnomeShell](../../Wiki/wiki/09GnomeShell)|[10- Troubleshoots](../../Wiki/wiki/10Troubleshoots)|  
 
 ### Almalinux/Xwiki  
-|[1- Network](../../Wiki/wiki/101Network)|[2- Java](../../Wiki/wiki/102Java)|[3- Tomcat](../../Wiki/wiki/103Tomcat)|[4- Mariadb](1../../Wiki/wiki/104Mariadb)|[5- Xwiki](../../Wiki/wiki/105Xwiki)|  
+|[1- Network](../../Wiki/wiki/101Network)|[2- Java](../../Wiki/wiki/102Java)|[3- Tomcat](../../Wiki/wiki/103Tomcat)|[4- Mariadb](../../Wiki/wiki/104Mariadb)|[5- Xwiki](../../Wiki/wiki/105Xwiki)|  
 |:---|:---|:---|:---|:---|  
 |[6- Apache](../../Wiki/wiki/106Apache)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
   
