@@ -88,7 +88,30 @@ Check services.
 systemctl start  <service>   
 systemctl status <service>  
 ```  
-#### 4.2.2 Finally, you can permanently enable selinux enforcing.  
+#### 4.2.2 Show selinux errors.  
+You find the selinux errors:  
+`journalctl | grep ausearch`  
+There are many because these errors are often the same.  
+
+You must do for each error.  
+```  
+ausearch -c 'php-fpm' --raw | audit2allow -M my-phpfpm 
+```  
+The answer will be.   
+``` 
+******************** IMPORTANT ***********************
+To make this policy package active, execute:
+
+semodule -i my-phpfpm.pp  
+```  
+Type the answer.  
+`semodule -i my-phpfpm.pp`  
+
+To redo a clean journalctl.  
+`journalctl --user --flush --rotate --vacuum-time=1s`  
+`journalctl --flush --rotate --vacuum-time=1s`  
+
+#### 4.2.3 Finally, you can permanently enable selinux enforcing.  
 Switching to selinux "enforcing".   
 `vi /etc/crontab`  
 ```  
