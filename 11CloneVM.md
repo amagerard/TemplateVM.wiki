@@ -268,7 +268,7 @@ Example:
 mount /dev/sdi3 /media/root
 mount /dev/sdi2 /media/root/boot
 mount /dev/sdi1 /media /root/boot/efi
-mount /dev/sdi4 /media.root/var  
+mount /dev/sdi4 /media/root/var  
 ```  
 Building your chroot.  
 ```  
