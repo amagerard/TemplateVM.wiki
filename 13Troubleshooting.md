@@ -7,6 +7,11 @@
 |13- Troubleshoot||||  
 
 # 13. Troubleshooting.  
+## 13.7 Critical Linux CUPS (September 27, 2024).  
+`systemctl stop cups`  
+`systemctl disable cups`  
+`systemctl mask cups`  
+
 ## 13.6 Rename Network Interface and disable IPv6.  
 On some physicals machines it is not possible to change the name of the network interface with grub.  
 I haven't found why.  
