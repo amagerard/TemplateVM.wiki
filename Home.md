@@ -56,16 +56,4 @@ TemplateVM is a model to install servers with Almalinux.
 |[6-Xwiki](../../Docker/wiki/306Xwiki)|[7- Mediawiki](../../Docker/wiki/307Mediawiki)|[8- Httpd](../../Docker/wiki/308Httpd)||  
 
 
-### Almalinux/SambaAD (Private].
-|[1- Network](.../../Private/wiki/01Network)|[2- SambaAD ](.../../Private/wiki/02SambaAD)|[3- FolderSharing](.../../Private/wiki/03FolderSharing)|[4- PersonalUsbKey](.../../Private/wiki/04PersonalUsbKey)|[5- Software](.../../Private/wiki/05Software)|[6- PdnsRecursor](.../../Private/wiki/06PdnsRecursor)|    
-|:---|:---|:---|:---|:---|:---|  
-|[7- Bind-DLZ](.../../Private/wiki/07Bind-DLZ)|[8- Maintenance](.../../Private/wiki/08Maintenance)|[9- Skms](.../../Private/wiki/09Skms)|[10- Selinux](.../../Private/wiki/10Selinux) |[11- SecondaryAD ](.../../Private/wiki/11SecondaryAD)|[12- GPO](.../../Private/wiki/12GPO)|  
-|[13- Master](.../../Private/wiki/13Master)|[14- Antivirus](.../../Private/wiki/14Antivirus)|[15- Samba-tool](.../../Private/wiki/15Samba-tool)|[educpedia.pdf](/private/educpedia.pdf)| 
-
-### Almalinux/educpedia (Private].
-  
-|[1- Network](.../../Private/wiki/101Network)|[2- Educpedia ](.../../Private/wiki/102Educpedia)|[3- Kiwix](.../../Private/wiki/103Kiwix)|[4- YaCy](.../../Private/wiki/104Yacy)|[5- Etherpad](.../../Private/wiki/105Etherpad)|  
-|:---|:---|:---|:---|:---|   
-|[6- Selinux](.../../Private/wiki/106Selinux)|[7- Screentask](.../../Private/wiki/107Screentask)|[8- GnomeShell](.../../Private/wiki/108GnomeShell)|[9- Troubleshoots](.../../Private/wiki/109Troubleshoots)|[10- Https](.../../Private/wiki/110Https) |  
-
 
