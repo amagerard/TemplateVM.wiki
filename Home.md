@@ -36,7 +36,7 @@ TemplateVM is a model to install servers with Almalinux.
 |:---|:---|:---|:---|:---|  
 |[6- Apache](../../Wiki/wiki/106Apache)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
   
-### RedHat/Docker.  
+### RedHat/Docker (soon).  
   
 |[1- Docker](../../Docker/wiki/101Docker)|[2- Firewall](../../Docker/wiki/102Firewall)|[3- Portainer](../../Docker/wiki/103Portainer)|[4- Drupal](../../Docker/wiki/104Drupal)|[5- Joomla](../../Docker/wiki/105Joomla)||  
 |:---|:---|:---|:---|:---|  
@@ -44,7 +44,7 @@ TemplateVM is a model to install servers with Almalinux.
 |[Casaos](../../Docker/wiki/201Casaos)|[Zimaos](../../Docker/wiki/301Zimaos)|   
   
   
-### Ubuntu/Casaos.  
+### Ubuntu/Casaos (soon).  
   
 |[1-Casaos ](../../Docker/wiki/201Casaos)|[2- Portainer](../../Docker/wiki/202Portainer)|[3- Drupal](../../Docker/wiki/203Drupal)|[4- Joomla](../../Docker/wiki/204Joomla)|[5-Wordpress](../../Docker/wiki/205Wordpress)|  
 |:---|:---|:---|:---|:---|  
@@ -52,7 +52,7 @@ TemplateVM is a model to install servers with Almalinux.
 |[Docker](../../Docker/wiki/101Docker)|[Zimaos](../../Docker/wiki/301Zimaos)|   
   
   
-### Zimaos.  
+### Zimaos (soon).  
   
 |[1-Zimaos ](../../Docker/wiki/301Casaos)|[2- Portainer](../../Docker/wiki/302Portainer)|[3- Drupal](../../Docker/wiki/303Drupal)|[4- Joomla](../../Docker/wiki/304Joomla)|[5-Wordpress](../../Docker/wiki/305Wordpress)|  
 |:---|:---|:---|:---|:---|  
