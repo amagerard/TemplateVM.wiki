@@ -55,7 +55,7 @@ TemplateVM is a model to install servers with Almalinux.
 ### Zimaos.  
   
 |[1-Zimaos ](../../Docker/wiki/301Casaos)|[2- Portainer](../../Docker/wiki/302Portainer)|[3- Drupal](../../Docker/wiki/303Drupal)|[4- Joomla](../../Docker/wiki/304Joomla)|[5-Wordpress](../../Docker/wiki/305Wordpress)|  
-|:---|:---|:---|:---|  
+|:---|:---|:---|:---|:---|  
 |[6-Xwiki](../../Docker/wiki/306Xwiki)|[7- Mediawiki](../../Docker/wiki/307Mediawiki)|[8- Httpd](../../Docker/wiki/308Httpd)||  
 |[Docker](../../Docker/wiki/101Docker)|[Casaos](../../Docker/wiki/201Casaos)|   
   
