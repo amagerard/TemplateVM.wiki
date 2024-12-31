@@ -2,7 +2,7 @@ TemplateVM is a model to install servers with Almalinux.
   
   
 # Welcome.   
-## Almalinux.  
+## Home.  
 ### Almalinux/TemplateVM.  
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
