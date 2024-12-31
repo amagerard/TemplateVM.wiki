@@ -39,7 +39,7 @@ TemplateVM is a model to install servers with Almalinux.
 ### RedHat/Docker.  
   
 |[1- Docker](../../Docker/wiki/101Docker)|[2- Firewall](../../Docker/wiki/102Firewall)|[3- Portainer](../../Docker/wiki/103Portainer)|[4- Drupal](../../Docker/wiki/104Drupal)|[5- Joomla](../../Docker/wiki/105Joomla)||  
-|:---|:---|:---|:---|  
+|:---|:---|:---|:---|:---|  
 |[6-Wordpress](../../Docker/wiki/106Wordpress)|[7-Xwiki](../../Docker/wiki/107Xwiki)|[8- Mediawiki](../../Docker/wiki/108Mediawiki)||  
 |[Casaos](../../Docker/wiki/201Casaos)|[Zimaos](../../Docker/wiki/301Zimaos)|   
   
@@ -47,7 +47,7 @@ TemplateVM is a model to install servers with Almalinux.
 ### Ubuntu/Casaos.  
   
 |[1-Casaos ](../../Docker/wiki/201Casaos)|[2- Portainer](../../Docker/wiki/202Portainer)|[3- Drupal](../../Docker/wiki/203Drupal)|[4- Joomla](../../Docker/wiki/204Joomla)|[5-Wordpress](../../Docker/wiki/205Wordpress)|  
-|:---|:---|:---|:---|  
+|:---|:---|:---|:---|:---|  
 |[6-Xwiki](../../Docker/wiki/206Xwiki)|[7- Mediawiki](../../Docker/wiki/207Mediawiki)|[8- Httpd](../../Docker/wiki/208Httpd)||  
 |[Docker](../../Docker/wiki/101Docker)|[Zimaos](../../Docker/wiki/301Zimaos)|   
   
