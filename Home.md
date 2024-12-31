@@ -62,7 +62,7 @@ TemplateVM is a model to install servers with Almalinux.
 |[13- Master](../../Private/wiki/13Master)|[14- Antivirus](../../Private/wiki/14Antivirus)|[15- Samba-tool](../../Private/wiki/15Samba-tool)|[educpedia.pdf](/private/educpedia.pdf)| 
 
 
-## Almalinux/educpedia (Private).
+### Almalinux/educpedia (Private).
   
 |[1- Network](../../Private/wiki/101Network)|[2- Educpedia ](../../Private/wiki/102Educpedia)|[3- Kiwix](../../Private/wiki/103Kiwix)|[4- YaCy](../../Private/wiki/104Yacy)|[5- Etherpad](../../Private/wiki/105Etherpad)|  
 |:---|:---|:---|:---|:---|   
