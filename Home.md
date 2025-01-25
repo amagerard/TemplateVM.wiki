@@ -1,4 +1,4 @@
-TemplateVM is a model to install servers with Almalinux.  
+TemplateVM is a model to install servers with RedHat.  
   
   
 # Welcome.   
