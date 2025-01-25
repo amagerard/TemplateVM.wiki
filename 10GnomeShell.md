@@ -1,19 +1,18 @@
-  
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+### [Home](./home)  
+### RedHat/TemplateVM.  
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|10- GnomeShell|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||    
+|[13- Troubleshoot](./13Troubleshooting)||||   
 # 10.GnomeShell.  
 ## 10.1 Information.  
 It is not recommended to install gnome-shell but it is very useful  
 to configure the server especially if it is the first time.  
 ## 10.2 Installation.  
+  
+Gnome is installed by default on Red Hat.  
+  
 List groups.  
 `dnf group list`  
 Installing GnomeShell.  
@@ -33,7 +32,7 @@ Installing GnomeShell  reinstalls firewalld.
 `dnf install gnome-tweak-tool`  
 ### 10.4.2   “Applications” and “Locations” shortcuts.  
 - Go to "software", "work" and install "Extension".  
-- Go to  "Extension" and "Application Menus".   
+- Go to  "Extension" and "Application Menus".  
 ### 10.4.3 "Minimize" and "maximize" buttons.  
 - Go to "Applications" and "Utilities" and "Tweaks".  
 - Go to "Windows Titlebars".  
@@ -51,24 +50,32 @@ Find the icon `Settings`.
 - Popupoff  
 - privacy badger  
 - Ublock origin  
-- S3.traducteur (only firefox)
+- S3.traducteur (only firefox)  
 ## 10.8 Return to boot without GUI.  
 `systemctl set-default multi-user.target`  
-
+  
 ## 10.9 Stop automatic updates.  
 Delete software and PackageKit.  
 `dnf remove gnome-software`  
 `systemctl stop packagekit`  
 `systemctl mask packagekit`  
 `dnf remove PackageKit`  
-
+  
 Return for install.  
 `dnf install PackageKit`  
 `systemctl  unmask packagekit`  
 `systemctl start packagekit`  
 `systemctl status packagekit`  
-`dnf install gnome-software`   
-
-
-
-
+`dnf install gnome-software`  
+  
+## 10.10 Disable suspend or hibernate.  
+`systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target`  
+  
+Return to enable.  
+`systemctl unmask sleep.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target`  
+  
+  
+  
+  
+  
+  
