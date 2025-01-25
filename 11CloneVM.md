@@ -1,15 +1,11 @@
-  
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+  ### [Home](./home)   
+### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|11- CloneVM|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||    
+|[13- Troubleshoot](./13Troubleshooting)||||   
   
 # 11. Clone TemplateVM.  
 ## 11.1 Clone to hypervisor.  
@@ -59,6 +55,8 @@ My VM  `wikijs` is ready.
 From the ESXi management web interface.  
 I create an existing virtual machine from the file with extension vmx.  
 ## 11.2 Clone to  a physical machine.  
+The following is not intended for beginners.  
+  
 Download the latest live cd version kde almalinux9.  
 `https://repo.almalinux.org/almalinux/9/live/x86_64/`  
 `AlmaLinux-9-latest-x86_64-Live-KDE.iso`  
@@ -172,13 +170,13 @@ Delete line for `/opt` , `/usr/local` and `/var/log`  .
 UUID for swap is good.  
 Example:  
 ```  
-#
-UUID=6ac09a23-3f80-4abf-9098-316316935835    /               ext4    defaults             1 1
-UUID=2d5134da-7ede-4991-9348-58432fbd4c00    /boot           ext4    defaults             1 2
-UUID=6098-4525          /boot/efi            vfat            umask=0077,shortname=winnt   0 2
-UUID=dac337d3-5377-48d5-94fb-19a6333d1535    /home           ext4    defaults             1 2
-UUID =e26944c3-0950-47e9-a71b-51c42f12e4c6    /var           ext4    defaults            1 2
-UUID=02f635d9-68f1-4cbe-ba14-10591a28a911     none           swap    defaults            0 0
+#  
+UUID=6ac09a23-3f80-4abf-9098-316316935835    /               ext4    defaults             1 1  
+UUID=2d5134da-7ede-4991-9348-58432fbd4c00    /boot           ext4    defaults             1 2  
+UUID=6098-4525          /boot/efi            vfat            umask=0077,shortname=winnt   0 2  
+UUID=dac337d3-5377-48d5-94fb-19a6333d1535    /home           ext4    defaults             1 2  
+UUID =e26944c3-0950-47e9-a71b-51c42f12e4c6    /var           ext4    defaults            1 2  
+UUID=02f635d9-68f1-4cbe-ba14-10591a28a911     none           swap    defaults            0 0  
 ```  
   
 Modify grub.  
@@ -190,10 +188,10 @@ Modify the loader.
 `cd /run/media/liveuser/boot/loader/entries`  
 You take the file with the most recent kernel or if you are an apprentice, you do it for each file.  
 You change line options  UUID  for root and  (swap) for resume.  
-Example : 
+Example :  
 ```  
 options root=UUID=a68ea4be-e35b-4773-b6ca-50211e8520fd ro crashkernel=1G-4G:192M,4G-64G:256M,64G-:512M \  
-resume=UUID=e23ff1c4-08d6-43f9-b160-be869c290ab0 net.ifnames=0
+resume=UUID=e23ff1c4-08d6-43f9-b160-be869c290ab0 net.ifnames=0  
 ```  
 Modify cmdline  
 I don't know if it's really useful.  
@@ -227,11 +225,11 @@ And start.
 Rename Mac address of  ethernet card  in ifcfg-eth0  
 `vi /etc/sysconfig/network-scripts/ifcfg-eth0`  
 ```  
-## config ethernet card    
-NAME=eth0
-DEVICE=eth0
+## config ethernet card   
+NAME=eth0  
+DEVICE=eth0  
 HWADDR="00:E0:8B:68:01:13"  # put your  Mac Address  
-ONBOOT="yes
+ONBOOT="yes  
 ```  
 Repair selinux.  
 touch /.autorelabel  
@@ -257,48 +255,49 @@ Create a folder like `/media/root`
 `blkid`  to find your disk partitions.  
 Example for physical partitions :  
 ```  
-/dev/sdi1 is boot-efi
-/dev/sdi2 is boot
-/dev/sdi3 is root
-/dev/sdi4 is var
+/dev/sdi1 is boot-efi  
+/dev/sdi2 is boot  
+/dev/sdi3 is root  
+/dev/sdi4 is var  
 ```  
 Mount these partitions on `/media/root` starting with the root partition and then boot.  
-Example: 
+Example:  
 ```  
-mount /dev/sdi3 /media/root
-mount /dev/sdi2 /media/root/boot
-mount /dev/sdi1 /media /root/boot/efi
+mount /dev/sdi3 /media/root  
+mount /dev/sdi2 /media/root/boot  
+mount /dev/sdi1 /media /root/boot/efi  
 mount /dev/sdi4 /media/root/var  
 ```  
 Building your chroot.  
 ```  
- mount --bind /dev /media/root/dev
- mount --bind /dev/pts /media/root/dev/pts 
- mount --bind /proc /media/root/proc 
- mount --bind /sys /media/root/sys 
+ mount --bind /dev /media/root/dev  
+ mount --bind /dev/pts /media/root/dev/pts  
+ mount --bind /proc /media/root/proc  
+ mount --bind /sys /media/root/sys  
 ```  
 `chroot /media/root`  
  You must have `/etc/default/grub` and `/etc/fstab`    properly configured before you begin.  
 `cd boot`  
 Find the latest initramfs img ( not kdump).  
 Example : initramfs-5.14.0-427.13.1.el9_4.x86_64.img  
-`dracut --mdadmconf --fstab   --force /boot/initramfs-5.14.0-427.13.1.el9_4.x86_64.img  5.14.0-427.13.1.el9_4.x86_64 -M`    
+`dracut --mdadmconf --fstab   --force /boot/initramfs-5.14.0-427.13.1.el9_4.x86_64.img  5.14.0-427.13.1.el9_4.x86_64 -M`   
 Update grub.  
 `grub2-mkconfig -o /boot/grub2/grub.cfg`  
 Before restarting your machine you must exit properly.  
 `exit` to exit chroot.  
-```   
-umount /media/root/dev/pts 
-umount /media/root/dev
-umount /media/root/proc 
-umount /media/root/sys 
+```  
+umount /media/root/dev/pts  
+umount /media/root/dev  
+umount /media/root/proc  
+umount /media/root/sys  
 umount /dev/sdi4  
-umount /dev/sdi1 
-umount /dev/sdi2
-umount /dev/sdi3 
-``` 
+umount /dev/sdi1  
+umount /dev/sdi2  
+umount /dev/sdi3  
+```  
 `reboot` on your disk.  
-
-
-
+  
+  
+  
+  
 
