@@ -1,10 +1,5 @@
-  
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
-  
+### [Home](./home)    
+### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
@@ -17,7 +12,8 @@
 The user `<username>` does not know the root password.  
 The root password is in a safe.  
 ## 9.2 Installation.  
-`dnf install sudo`  
+`sudo` is already installed with Red Hat.  
+`dnf install sudo`  if not installed.  
 User must not be in group wheel  —> `cat /etc/group| grep wheel`.  
 Open visudo.  
 `visudo`  
