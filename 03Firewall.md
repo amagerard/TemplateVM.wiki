@@ -1,16 +1,13 @@
   
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+### [Home](./home)  
+### RedHat/TemplateVM.  
   
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|3- Firewall|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||    
+|[13- Troubleshoot](./13Troubleshooting)||||   
   
   
   
@@ -34,7 +31,7 @@
 -A ufw-before-forward -p icmp --icmp-type time-exceeded -j ACCEPT  
 -A ufw-before-forward -p icmp --icmp-type parameter-problem -j ACCEPT  
 -A ufw-before-forward -p icmp --icmp-type echo-request -j ACCEPT  
-
+  
 # Add these  lines.  
 #ok icmp code for OUTPUT  
 -A ufw-before-output -p icmp --icmp-type destination-unreachable -j ACCEPT  
@@ -54,8 +51,8 @@ We have 2 lines.
 ```  
 # Stop ping requests to reach your virtual machine.  
 #-A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT  
--A ufw-before-input -p icmp --icmp-type echo-request -j DROP 
- 
+-A ufw-before-input -p icmp --icmp-type echo-request -j DROP  
+  
 # To activate the ping.  
 -A ufw-before-input -p icmp --icmp-type echo-request -j ACCEPT  
 #-A ufw-before-input -p icmp --icmp-type echo-request -j DROP  
@@ -95,7 +92,7 @@ ports=123/udp
 To help you create other services.  
 https://github.com/ageis/ufw-application-profiles/tree/master/applications.d  
 ## 3.4 Cleaning up existing iptables rules.  
-Flush All Iptables Chains.    
+Flush All Iptables Chains.   
 `iptables -F`  
 Delete all Iptables Chains.  
 `iptables -X`  
@@ -124,19 +121,22 @@ Delete all existing ufw rules.
 `ufw status numbered`  
 `ufw delete [n]`  
 If all deletions of the rules have been done.  
-`ufw status numbered`  answer: NOTHING  
-`ufw status verbose`   answer: NOTHING  
+`ufw status numbered`  
+`ufw status verbose`  
 ## 3.6 Added ufw firewall rules.  
 We prohibit everything by default (deny) and then we open what is authorized.  
 Deny by default for all IN and OUT rules.  
 `ufw default deny outgoing`  
 `ufw default deny incoming`  
 `ufw disable && ufw enable && ufw status verbose`  
+```  
+Default: deny (incoming), deny (outgoing), disabled (routed)  
+```  
 Set up our default rules.  
 Allow ssh from your server only to an IP pool.  
-`ufw allow from <your IP> to any app ssh`  
+`ufw allow from IN  <your IP> to any app ssh`  
 Authorized output from your server HTTP, HTTPs, DNS, NTP, SMPT(SSL TLS),IMAP(SSL TLS).  
-
+  
 `ufw allow OUT 'WWW Full'`  
 `ufw allow OUT DNS`  
 `ufw allow OUT ntp`  
@@ -144,8 +144,8 @@ Authorized output from your server HTTP, HTTPs, DNS, NTP, SMPT(SSL TLS),IMAP(SSL
 `ufw allow OUT 'SMTP SSL'`  
 `ufw allow OUT 'SMTP TLS'`  
 `ufw allow OUT 'IMAP TLS'`  
-`ufw allow OUT 'IMAP SSL'`   
-
+`ufw allow OUT 'IMAP SSL'`  
+  
 Reload the rules.  
 ` ufw reload`  
   
@@ -156,36 +156,40 @@ Status: active
 Logging: on (low)  
 Default: deny (incoming), deny (outgoing), disabled (routed)  
 New profiles: skip  
-
+  
 To                         Action      From  
 --                         ------      ----  
-22                         ALLOW IN    192.168.1.2               
-
+22                         ALLOW IN    192.168.1.2              
+  
 53 (DNS)                   ALLOW OUT   Anywhere  
-123                        ALLOW OUT   Anywhere   
+123                        ALLOW OUT   Anywhere  
 25/tcp (SMTP)              ALLOW OUT   Anywhere  
-80,443/tcp (WWW Full)      ALLOW OUT   Anywhere   
-465/tcp (SMTP SSL)         ALLOW OUT   Anywhere   
-587/tcp (SMTP TLS)         ALLOW OUT   Anywhere    
-143/tcp (IMAP TLS)         ALLOW OUT   Anywhere    
+80,443/tcp (WWW Full)      ALLOW OUT   Anywhere  
+465/tcp (SMTP SSL)         ALLOW OUT   Anywhere  
+587/tcp (SMTP TLS)         ALLOW OUT   Anywhere   
+143/tcp (IMAP TLS)         ALLOW OUT   Anywhere   
 993/tcp (IMAP SSL)         ALLOW OUT   Anywhere  
 ```  
 information:  
 - Restricting an IP range or an IP for a service.  
-Example:
+Example:  
 Range IP : 192.168.40.0/24  
 Service: SMTP TLS  
 Restricting IN.  
 `ufw allow IN from 192.168.40.0/24 to any app 'SMTP TLS' `  
 - A bi-direction rule.  
 Example for 'SMTP TLS'  
-ufw allow 'SMTP TLS'  
+ufw allow IN 'SMTP TLS'  
 ufw allow OUT 'SMTP TLS'  
-Be careful that the rules in OUT exist.      
-``` 
+Be careful that the rules in OUT exist.     
+```  
 587/tcp (SMTP TLS)         ALLOW IN    Anywhere  
 587/tcp (SMTP TLS)         ALLOW OUT   Anywhere  
 ```  
+Information:  
+For the IN and OUT rule the `ufw status numbered` command only displays one rule for 'SMTP TLS'.  
+if you delete the 'SMTP TLS' rule, it will remove the IN and OUT.  
+  
 ## 3.7 Run ufw on boot.  
 (voir /etc/ufw/ufw.conf).  
 `ufw enable`  (this is not always true at startup).  
@@ -199,12 +203,14 @@ Add the line at the end.
 ## 3.8 Enable ufw logging.  
 `ufw logging [on,medium, low]`  
 See the status of the logs.  
-`ufw status verbose | grep Logging `  
+`ufw status verbose`  
+```  
 Status: active  
 Logging: on (medium)  
+```  
 ## 3.9 ufw backup.  
 Rules files created by ufw are located in `/var/lib/ufw`.  
 user.rules  
 user6.rules  
-These files can be exported to another almalinux9 machine provided  
+These files can be exported to another Red Hat machine provided  that  
 the `/etc/ufw` folders are identical.  
