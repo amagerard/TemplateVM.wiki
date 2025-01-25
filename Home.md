@@ -1,9 +1,7 @@
-TemplateVM is a model to install servers with RedHat.  
-  
-  
+ 
 # Welcome.   
 ## Home.  
-### Almalinux/TemplateVM.  
+### RedHat/TemplateVM.  
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
