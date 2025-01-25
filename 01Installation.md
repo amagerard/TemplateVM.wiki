@@ -1,9 +1,6 @@
   
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+### [Home](./home)  
+### RedHat/TemplateVM.  
   
 |1- Installation|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
@@ -12,23 +9,24 @@
 |[13- Troubleshoot](./13Troubleshooting)||||  
   
   
-# 1. Installation Almalinux9.  
+# 1. Installation Red Hat 9.  
 ## 1.1 Prerequisites.  
 - Good knowledge of the Redhat packages.  
+- Have a Red Hat developer account.  
 - VMware vSphere Hypervisor.  
-- Iso : AlmaLinux-9.4-x86_64-minimal.iso (May 2024).  
+- Iso : rhel-9.5-x86_64-boot.iso.  
 - Guest OS Version: Red HAT 9 Enterprise 64b.  
 - Boot parameter: EFI.  
-- Unlock Activate or not UEFI secure starter for this VM  .
+- Unlock Activate or not UEFI secure starter for this VM  .  
   
 Name : **TemplateVM**.  
 40G dynamic disk.  
 RAM : 4G.  
 ## 1.2 Disk partition.  
-- System - Installation destination - Storage destination - Choose custom.    
+- System - Installation destination - Storage destination - Choose custom.  
 - Start the partitioning from top to bottom of the table.  
 - Choose for the LVM type: LVM (**IMPORTANT**).  
-- (*)Change almalinux volume group to "vgl0" -Raid Level None- Size policy  Automatic.  
+- (*)Change rhel volume group to "vgl0" -Raid Level None- Size policy  Automatic.  
 - (**)To end with "/home", change the Size policy of vgl0 to as large as possible.  
 - Click on “Done” to finish.  
   
@@ -62,11 +60,11 @@ vgdisplay vgl0
  Free  PE / Size      3370 / 13.16 GiB  
 ```  
  You only have 13G available to increase your logical volumes.  
-## 1.5  Configuration almalinux9.  
+## 1.5  Configuration Red Hat 9.  
 ### 1.5.1 Installation of default packages.  
 There is no sudo. You are root.  
-`dnf config-manager --set-enabled crb`  
-`dnf install epel-release`  
+`subscription-manager repos --enable "rhel-9-for-x86_64-supplementary-rpms" --enable "codeready-builder-for-rhel-9-x86_64-rpms" --enable "rhel-9-for-x86_64-highavailability-rpms"`  
+`dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm`  
 `dnf update`  
 `dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry wget`  
 ### 1.5.2 Delete console messages.  
@@ -82,15 +80,16 @@ kernel.printk = 2 4 1 7
   
 ### 1.5.3 Allow SSH Access.  
 `vi  /etc/ssh/sshd_config`  
+  
 ```  
 # add or change  
 #to forbid root  
 PermitRootLogin no  
 #allow only that for you  
-AllowUsers <your username>   
+AllowUsers <your username>  
 ```  
 `systemctl restart sshd`  
-
+  
 If your network has a DHCP server and your virtual machine has recovered an IP address.  
 Now.  
 - Note the IP Virtual Machine address with 'ifconfig'.  
@@ -98,6 +97,7 @@ Now.
 - Connect from a SSH connection to your remote computer.  
 ### 1.5.4  Configuring the NTP Client.  
 `vi /etc/chrony.conf`  
+This example is for France.  
 ```  
 #Change the line 'pool  2.almalinux.pool.ntp.org    iburst':  
 #Example from the France.  
