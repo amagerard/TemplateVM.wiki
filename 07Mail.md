@@ -1,15 +1,11 @@
-  
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+### [Home](./home)   
+### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|7- Mail|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||    
+|[13- Troubleshoot](./13Troubleshooting)||||   
   
 # 7. Mail alert.  
 It means receiving alert messages by email on malfunctions  
@@ -19,8 +15,9 @@ detected on the server.
 It no longer works with gmail, gmx etc...  
 We need an email provider that allows `passwordeval`.  
 I couldn't find a solution to hide the decryption password.  
+It is no longer possible with authentication OAuth2.  
 My internet service provider allows me this solution.  
-There is an old provider from 1996 that allows this solution.  
+  
 Prerequisites:  
 - Provider smtp server.  
 - SMTP server port.  
@@ -46,7 +43,7 @@ Create a file to put the password of your email account.
 `vi /root/.dove/msmtp-password`  
 ```  
  6hj9lmbGtr  
-```    
+```   
  Encrypt the /root/.dove/msmtp-password file.  
 `gpg -c --cipher-algo AES256 /root/.dove/msmtp-password`  
 Remember the passphrase.  
@@ -54,8 +51,8 @@ This command creates a /root/.dove/msmtp-password.gpg file.
 Create a txt file to put the passphrase.  
 `touch /root/.dove/file.txt`  
 Example the passphrase is 'Therighttimeistoarrive'  
-`vi /root/.dove/file.txt` 
-```    
+`vi /root/.dove/file.txt`  
+```   
 Therighttimeistoarrive  
 ```  
 Check your email password.  
@@ -89,7 +86,7 @@ passwordeval  "gpg2  --batch --passphrase-file /root/.dove/file.txt --quiet --fo
 #from smithjoe@company.example  
 #auth on  
 #user company12345  
-# Set a default account
+# Set a default account  
 account default : googl.com  
   
 ```  
