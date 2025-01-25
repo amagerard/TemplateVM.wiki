@@ -191,7 +191,7 @@ For the IN and OUT rule the `ufw status numbered` command only displays one rule
 if you delete the 'SMTP TLS' rule, it will remove the IN and OUT.  
   
 ## 3.7 Run ufw on boot.  
-(voir /etc/ufw/ufw.conf).  
+(see /etc/ufw/ufw.conf).  
 `ufw enable`  (this is not always true at startup).  
 To force ufw to "active" status each time the machine is started.  
 `vi /etc/crontab`  
