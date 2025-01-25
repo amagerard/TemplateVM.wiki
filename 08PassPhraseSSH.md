@@ -1,9 +1,5 @@
-  
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+### [Home](./home)    
+### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
@@ -93,7 +89,7 @@ Your session <username> (no root , no sudo).
 `ssh-keygen -o -a 256 -t ed25519 -C <username>@<domain>`  
 id_ed25519 —> private.  
 id_ed25519.pub —> public.  
-
+  
 Repeat the same procedure (chapter 8.3)  to export the key to the `/home/<username>/.ssh/authorized_keys` the remote machine.  
 `ssh-copy-id -i ~/.ssh/id_ed25519.pub <username>@<ipaddress remote server>`  
 ## 8.7 Rejection of Connection.  
