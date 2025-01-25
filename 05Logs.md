@@ -1,15 +1,12 @@
   
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+### [Home](./home)   
+### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |5- Logs|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||    
+|[13- Troubleshoot](./13Troubleshooting)||||   
 # 5. Logs.  
 # 5.1 Configure rsyslog.  
 `systemctl status rsyslog`  
@@ -28,14 +25,14 @@ Add these lines after '#### RULES ####'.
 `vi /etc/rsyslog.conf`  
 ```  
 #### RULES ####  
-# Log UFW.    
+# Log UFW.   
 :msg, contains, "UFW"              /var/log/ufw.log  
 ```  
 Then restart rsyslog.  
 `systemctl restart rsyslog`  
 Check the logs with traceroute.  
 `dnf makecache --refresh`  
-`dnf -y install traceroute`   
+`dnf -y install traceroute`  
 Run the command `traceroute 8.8.8.8 ` to generate logs.  
 View “ufw” logs.  
 `tail –f /var/log/ufw.log`  
