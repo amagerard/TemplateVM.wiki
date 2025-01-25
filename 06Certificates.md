@@ -1,15 +1,11 @@
-  
-  
-### [Almalinux](./home)  
-  
-  
-### Almalinux/TemplateVM  
+### [Home](./home)   
+### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|6- Certificates|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||    
+|[13- Troubleshoot](./13Troubleshooting)||||   
   
 # 6. Create a self-signed certificate.  
 ## 6.1 About SSL Files.  
@@ -36,7 +32,7 @@ Generate Certificate Signing Request (RSA type key).
 CountryName (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
 Locality Name (eg, city) [Default City]:Versailles  
-Organization Name (eg, company) [Default Company Ltd]:Ol26modk  
+Organization Name (eg, company) [Default Company Ltd]:ol26modk  
 Organizational Unit Name (eg, section) []:office  
 Common Name (eg, your name or your server's hostname) []:dns.ol26modk.com  
 Email Address []:support@ol26modK.com  
@@ -55,7 +51,7 @@ The CA.csr is no longer needed.
 This configuration is necessary to sign your future requests for certificates of your machines  
 from the CA which acts as certification authority.  
 ```  
-`cp /etc/ssl/openssl.cnf  /etc/pki/tls/openssl.cnf_backup`   
+`cp /etc/ssl/openssl.cnf  /etc/pki/tls/openssl.cnf_backup`  
 `cp /etc/ssl/openssl.cnf  /etc/pki/tls/openssl.cnf_rsa`  
 `mkdir /etc/pki/tls/newcerts`  
 `mkdir /etc/pki/tls/ca`  
@@ -72,7 +68,7 @@ Edit the /etc/ssl/openssl.cnf_rsa file.
 These are just the following lines.  
 `vi /etc/pki/tls/openssl.cnf_rsa`  
 ```  
-# Add or modify.    
+# Add or modify.   
 [ CA_default ]  
 dir             = /etc/ssl   
 database        = $dir/ca/index.txt  
@@ -80,7 +76,7 @@ certificate     = $dir/certs/CA.crt
 serial          = $dir/ca/serial  
 crlnumber       = $dir/ca/crlnumber  
 crl             = $dir/ca/crl.pem  
-private_key     = $dir/private/CA.key 
+private_key     = $dir/private/CA.key  
 default_md      = sha256  
 [ req ]  
 default_md      = sha256  
@@ -105,13 +101,13 @@ The CA-ecc.csr is no longer needed.
 This is the same procedure as 6.2.1.2.  
 If you haven't modified openssl.cnf.  
 `cp /etc/pki/tls/openssl.cnf  /etc/pki/tls/openssl.cnf_ecc`  
-Or...   
-If you backed up openssl.cnf_backup.    
-`cp /etc/pki/tls/openssl.cnf_backup  /etc/pki/tls/openssl.cnf_ecc`
-
+Or...  
+If you backed up openssl.cnf_backup.   
+`cp /etc/pki/tls/openssl.cnf_backup  /etc/pki/tls/openssl.cnf_ecc`  
+  
 `vi /etc/pki/tls/openssl.cnf_ecc`  
 ```  
-# Add or modify.    
+# Add or modify.   
 [ CA_default ]  
 dir             = /etc/ssl   
 database        = $dir/ca/index.txt  
@@ -119,21 +115,21 @@ certificate     = $dir/certs/CA-ecc.crt
 serial          = $dir/ca/serial  
 crlnumber       = $dir/ca/crlnumber  
 crl             = $dir/ca/crl.pem  
-private_key     = $dir/private/CA-ecc.key 
+private_key     = $dir/private/CA-ecc.key  
 default_md      = sha256  
 [ req ]  
 default_md      = sha256  
 ```  
 ## 6.3 Server Self-signed certificate.  
 I offer you as an example “srv1” for the name of your machine.  
- 
-If you need to generate an autosigned type RSA certificate.   
-`cp /etc/pki/tls/openssl.cnf_rsa /etc/pki/tls/openssl.cnf` 
- 
-If you need to generate an autosigned type ECC certificate.  
-`cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf` 
   
- 
+If you need to generate an autosigned type RSA certificate.  
+`cp /etc/pki/tls/openssl.cnf_rsa /etc/pki/tls/openssl.cnf`  
+  
+If you need to generate an autosigned type ECC certificate.  
+`cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf`  
+  
+  
 ### 6.3.1 RSA type.  
 Prerequisites:  
 6.2.1 done.  
@@ -148,7 +144,7 @@ Generate Certificate Signing Request.
 Country Name (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
 Locality Name (eg, city) [Default City]:Versailles  
-Organization Name (eg, company) [Default Company Ltd]:Ol26modk  
+Organization Name (eg, company) [Default Company Ltd]:ol26modk  
 Organizational Unit Name (eg, section) []:office  
 Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com  
 Email Address []:support@ol26modk.com  
@@ -163,10 +159,10 @@ The srv1.csr is no longer needed.
 `rm /etc/ssl/certs/srv1.csr`  
 ### 6.3.2 ECC type.  
 Create an ECC type CA.  
-prerequisite:   
+prerequisite:  
 6.2.2 done.  
 Reminder 6.2.2.2.  
-`cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf` 
+`cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf`  
   
 Generate private key.  
 `openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/srv1-ecc.key`  
@@ -176,14 +172,14 @@ Generate Certificate Signing Request.
 Country Name (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
 Locality Name (eg, city) [Default City]:Versailles  
-Organization Name (eg, company) [Default Company Ltd]:Ol26modk  
+Organization Name (eg, company) [Default Company Ltd]:ol26modk  
 Organizational Unit Name (eg, section) []:office  
 Common Name (eg, your name or your server's hostname) []:srv2.ol26modk.com  
 Email Address []:support@ol26modk.com  
 ```  
 Noticed.  
 The same dns name of srv1 is not possible because it has already been assigned.  
-I changed to srv2.ol26modk.com instead.   
+I changed to srv2.ol26modk.com instead.  
   
 Generate SSL certificate With self signed CA.  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1-ecc.crt -in /etc/ssl/certs/srv1-ecc.csr`  
