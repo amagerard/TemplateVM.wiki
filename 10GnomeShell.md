@@ -27,7 +27,7 @@ Restart without the graphical interface.
 `systemctl set-default multi-user.target`  
 `reboot`  
  
- Before removing GnomeShell  you must install. 
+ Before removing GnomeShell  you must install.   
 `dnf groupinstall  'Minimal Install'`  
 `dnf groupinstall  'Server'`  
 
