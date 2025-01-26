@@ -65,7 +65,7 @@ Apply the new network configuration.
 `systemctl restart NetworkManager`  
 `ifconfig eth0`  
 
-To return to DHCP mode.  
+### 2.3.3 To return to DHCP mode.  
 `mncli con delete eth0`  
 `nmcli dev connect eth0`  
 `nmcli con mod eth0 ipv6.method disabled`  
