@@ -26,7 +26,7 @@ Disable ipv6 rules.
 `vi /etc/default/ufw`  
 Change IPV6=yes by IPV6=no.  
 Restart ufw service.  
-` systemctl restart ufw`  
+`systemctl restart ufw`  
 ## 3.3  Before you start.  
 ### 3.3.1 Add icmp rules in OUT after 'ok icmp code for FORWARD'.  
 `vi /etc/ufw/before.rules`  
