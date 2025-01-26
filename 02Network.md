@@ -69,9 +69,14 @@ To return to DHCP mode.
 `mncli con delete eth0`  
 `nmcli dev connect eth0`  
 `nmcli con mod eth0 ipv6.method disabled`  
+
+Read the new network configuration.  
 `more /etc/NetworkManager/system-connections/eth0.nmconnection`  
-`ip a`  
-  
+
+Apply the new network configuration.  
+`ifconfig eth0 0.0.0.0`  
+`systemctl restart NetworkManager`  
+`ifconfig eth0`  
   
   
   
