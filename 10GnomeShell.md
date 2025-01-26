@@ -20,10 +20,27 @@ Installing GnomeShell.
 `systemctl set-default graphical.target`  
 `dnf remove firewalld`  
 `reboot`  
+
 Info:  
-Uninstalling  GnomeShell.  
-`dnf groupremove  "Server with GUI"`  
+Uninstalling GnomeShell.  
+Restart without the graphical interface.  
 `systemctl set-default multi-user.target`  
+`reboot`  
+ 
+ Before removing GnomeShell  you must install. 
+`dnf groupinstall  'Minimal Install'`  
+`dnf groupinstall  'Server'`  
+
+Remove GnomeShell.  
+`dnf groupremove  "Server with GUI"`  
+
+Remove Firewalld.  
+`dnf remove firewalld`  
+
+Reinstall the missing packages.  
+`dnf install setroubleshoot wget open-vm-tools`  
+
+
 ## 10.3 Uninstall firewalld.  
 Installing GnomeShell  reinstalls firewalld.  
 `dnf remove firewalld`  
