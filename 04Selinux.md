@@ -32,7 +32,7 @@ And `reboot`
 Verify that setroubleshoot is present.  
 `rpm -qa| grep setroubleshoot`  
 If not present, it will have to be installed.  
-`dnf install setroubleshoot`  
+`dnf install setroubleshoot setools-console`  
   
 Put selinux enforcing.  
 `setenforce 1`  
