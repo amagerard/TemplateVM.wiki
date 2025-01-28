@@ -119,7 +119,7 @@ restart your server.
   
 ## 4.3 Crash session  "enforcing".       
 If this happens to you, from an almalinux live cd, modify the file.      
-`vi /ect/selinux/config`     
+`vi /etc/selinux/config`     
 `SELINUX=disable`, without the "d" at the end.   
 `touch /.autorelabel`  
 The error on startup will force selinux to repair.  
