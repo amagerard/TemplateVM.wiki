@@ -31,6 +31,7 @@ And `reboot`
  ## 4.1 Selinux permissive.  
 Verify that setroubleshoot is present.  
 `rpm -qa| grep setroubleshoot`  
+`rpm -qa| grep setools-console`  
 If not present, it will have to be installed.  
 `dnf install setroubleshoot setools-console`  
 `getenforce` 
