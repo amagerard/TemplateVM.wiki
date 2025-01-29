@@ -51,7 +51,7 @@ To restart the auditd service.
 The command that displays the selinux messages is:  
 `journalctl -t setroubeshoot`  
 or  
-`journalctl -f | grep ausearch`  
+`journalctl  | grep ausearch`  
 or if auditd is off  
 `journalctl -f`  
   
