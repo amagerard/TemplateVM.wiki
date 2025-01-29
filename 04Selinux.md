@@ -50,7 +50,7 @@ The selinux messages are in:
 To stop the auditd service.  
 `audictl --signal stop`  
 To restart the auditd service.  
-`systemctl restart auditd`  
+`systemctl start auditd`  
   
 The command that displays the selinux messages is:  
 `journalctl -t setroubeshoot`  
