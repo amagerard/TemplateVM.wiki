@@ -48,7 +48,7 @@ The selinux messages are in:
 `auditd off; rsyslogd on - /var/log/messages`.  
   
 To stop the auditd service.  
-`audictl --signal stop`  
+`auditctl --signal stop`  
 To restart the auditd service.  
 `systemctl start auditd`  
   
