@@ -40,7 +40,8 @@ Permissive
  
 ## 4.2 Manage selinux.  
 Selinux does not allow read or write access when starting services.  
-To do this, stop the services and restart them. Seleinux will display the restrictions on the services.  
+To do this, stop the services and restart them. 
+Selinux will display the restrictions on the services.  
   
 The selinux messages are in:  
 `auditd on - /var/log/audit/audit.log`.  
