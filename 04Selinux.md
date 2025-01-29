@@ -33,8 +33,11 @@ Verify that setroubleshoot is present.
 `rpm -qa| grep setroubleshoot`  
 If not present, it will have to be installed.  
 `dnf install setroubleshoot setools-console`  
-  
-  
+`getenforce` 
+```  
+Permissive  
+```  
+ 
 ## 4.2 Manage selinux.  
 Selinux does not allow read or write access when starting services.  
 To do this, stop the services and restart them. Seleinux will display the restrictions on the services.  
