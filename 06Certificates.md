@@ -43,8 +43,7 @@ You get 3 certificates.
 /etc/ssl/private/CA.key  
 /etc/ssl/certs/CA.csr  
 /etc/ssl/certs/CA.crt  
-The CA.csr is no longer needed.  
-`rm /etc/ssl/certs/CA.csr`  
+
   
 #### 6.2.1.2 Configure for future CSR requests servers.  
 ```  
@@ -94,8 +93,7 @@ We obtain 3 certificates.
 /etc/ssl/private/CA-ecc.key  
 /etc/ssl/certs/CA-ecc.csr  
 /etc/ssl/certs/CA-ecc.crt  
-The CA-ecc.csr is no longer needed.  
-`rm /etc/ssl/certs/CA-ecc.csr`  
+
   
 #### 6.2.2.2 Configure for future CSR requests servers.  
 This is the same procedure as 6.2.1.2.  
@@ -155,8 +153,7 @@ You get 3 certificates.
 /etc/ssl/private/srv1.key  
 /etc/ssl/certs/srv1.csr  
 /etc/ssl/certs/srv1.crt  
-The srv1.csr is no longer needed.  
-`rm /etc/ssl/certs/srv1.csr`  
+
 ### 6.3.2 ECC type.  
 Create an ECC type CA.  
 prerequisite:  
@@ -187,8 +184,6 @@ You get 3 certificates.
 /etc/ssl/private/srv1-ecc.key  
 /etc/ssl/certs/srv1-ecc.csr  
 /etc/ssl/certs/srv1-ecc.crt  
-The srv1-ecc.csr is no longer needed.  
-`rm /etc/ssl/certs/srv1-ecc.csr`  
 ## 6.4 Changing Permissions.  
 `chmod 400 /etc/ssl/private/*`  
 `chmod 600 /etc/ssl/certs/*`  
