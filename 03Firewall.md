@@ -1,5 +1,5 @@
   
-### [amagerard/Home](./home)  
+### [HOME](./home)  
 ### RedHat/TemplateVM.  
   
   
