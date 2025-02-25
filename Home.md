@@ -18,10 +18,10 @@
 |:---|:---|:---|:---|:---|:---|  
 |[7- RelaySmtp](../../Mail/wiki/07RelaySmtp)|[8- Troubleshoot](../../Mail/wiki/08Troubleshooting)| [9- Selinux](../../Mail/wiki/09Selinux)|[10- GnomeShell](../../Mail/wiki/10GnomeShell)|[11- Backup](../../Mail/wiki/11Backup)||  
 
-### Almalinux/FreeRadius    
+### RedHat/FreeRadius    
 |[01 Sypnoptic](../../FreeRadius/wiki/01FreeRadius)|[02 Network](../../FreeRadius/wiki/02Network)|[03 FreeRadius](../../FreeRadius/wiki/03FreeRadius)|[04 InstanceDefault](../../FreeRadius/wiki/04InstanceDefault)||    
 |:---|:---|:---|:---|:---|  
-|[05 InstanceSql](../../FreeRadius/wiki/05InstanceFreeRadiusSql)|[06 InstanceLdap](../../FreeRadius/wiki/06InstanceFreeRadiusLdap)|[07 InstanceAD](../../FreeRadius/wiki/07InstanceDreeRadiusAD)|[08 Selinux](../../FreeRadius/wiki/08Selinux)|[09 GnomeShell](../../FreeRadius/wiki/09GnomeShell)|  
+|[05 InstanceSql](../../FreeRadius/wiki/05InstanceFreeRadiusSql)|[06 InstanceLdap](../../FreeRadius/wiki/06InstanceFreeRadiusLdap)|[07 InstanceAD](../../FreeRadius/wiki/07InstanceFreeRadiusAD)|[08 Selinux](../../FreeRadius/wiki/08Selinux)|[09 GnomeShell](../../FreeRadius/wiki/09GnomeShell)|  
 |[DaloRadius](../../FreeRadius/wiki/101DaloRadius)|[OpenLdap](../../FreeRadius/wiki/201OpenLdap)|[ADserver](../../FreeRadius/wiki/301ADserver)|||  
 
 ### Almalinux/WikiJs.  
