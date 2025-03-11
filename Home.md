@@ -24,15 +24,15 @@
 |[05 InstanceSql](../../FreeRadius/wiki/05InstanceFreeRadiusSql)|[06 InstanceLdap](../../FreeRadius/wiki/06InstanceFreeRadiusLdap)|[07 InstanceAD](../../FreeRadius/wiki/07InstanceFreeRadiusAD)|[08 Selinux](../../FreeRadius/wiki/08Selinux)|[09 GnomeShell](../../FreeRadius/wiki/09GnomeShell)|  
 |[DaloRadius](../../FreeRadius/wiki/101DaloRadius)|[OpenLdap](../../FreeRadius/wiki/201OpenLdap)|[ADserver](../../FreeRadius/wiki/301ADserver)|||  
 
-### Almalinux/WikiJs.  
-|[1- Network](../../Wiki/wiki/01Network)|[2- NodejsRedis](../../Wiki/wiki/02NodejsRedis)|[3- MariaDB](../../Wiki/wiki/03MariaDB)|[4- Wikijs](../../Wiki/wiki/04Wikijs)|[5- Apache](../../Wiki/wiki/05Apache)|  
+### RedHat/WikiJs.  
+|[1- Network](../../Wiki/wiki/01Network)|[2- NodejsRedis](../../Wiki/wiki/02NodejsRedis)|[3- MariaDB](../../Wiki/wiki/03MariaDB)|[4- Wikijs](../../Wiki/wiki/04Wikijs)|[5- Nginx](../../Wiki/wiki/05Nginx)|  
 |:---|:---|:---|:---|:---|   
 |[6- Selinux](../../Wiki/wiki/06Selinux)|[7- UpdateWikijs](../../Wiki/wiki/07UpdateWikijs)|[8- Backup](../../Wiki/wiki/08Backup)|[9- GnomeShell](../../Wiki/wiki/09GnomeShell)|[10- Troubleshoots](../../Wiki/wiki/10Troubleshoots)|  
 
-### Almalinux/Xwiki  
+### Redhat/Xwiki  
 |[1- Network](../../Wiki/wiki/101Network)|[2- Java](../../Wiki/wiki/102Java)|[3- Tomcat](../../Wiki/wiki/103Tomcat)|[4- Mariadb](../../Wiki/wiki/104Mariadb)|[5- Xwiki](../../Wiki/wiki/105Xwiki)|  
 |:---|:---|:---|:---|:---|  
-|[6- Apache](../../Wiki/wiki/106Apache)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
+|[6- Nginx](../../Wiki/wiki/106Nginx)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
   
 ### Docker/RedHat.  
   
