@@ -32,8 +32,8 @@ RAM : 4G.
   
 | Mounting point|Desired Capacity|Device Type|File System|Volume Group|Label|Name|  
 |:---|:---|:---|:---|:---|:---|:---|  
-|/boot/efi|250M|standard|efi system||boot-efi||  
-|/boot|600M|standard|Ext4||boot||  
+|/boot/efi|100M|standard|efi system||boot-efi||  
+|/boot|750M|standard|Ext4||boot||  
 |swap|4G|standard|swap||swap||  
 |(*)/|10G|LVM|EXT4|vgl0|root|root|  
 |/usr/local|2G|LVM|EXT4|vgl0|usrlocal|usrlocal|  
