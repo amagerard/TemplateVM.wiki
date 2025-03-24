@@ -53,7 +53,7 @@
 |:---|:---|:---|:---|:---|  
 |[6-Xwiki](../../Docker/wiki/306Xwiki)|[7- Mediawiki](../../Docker/wiki/307Mediawiki)|[8- Httpd](../../Docker/wiki/308Httpd)||  
 
-### RedHat/Educpedia/SambaAD (Private).
+### RedHat/Educpedia/SambaAD(Private).
 |[01- Network](../../Private/wiki/01Network)|[02- SambaAD ](../../Private/wiki/02SambaAD)|[03- PdnsRecursor](../../Private/wiki/03PdnsRecursor)|[04- Settings](../../Private/wiki/04Settings)|[05- Maintenance](../../Private/wiki/05Maintenance)|  
 |:---|:---|:---|:---|:---|  
 |[06- Skms](../../Private/wiki/06Skms)|[07- UserShareFolder](../../Private/wiki/07UserShareFolder)|[08-MasterShareFolder](../../Private/wiki/08MasterShareFolder)|[09- Software](../../Private/wiki/09Software) |[10- PersonalUsbKey ](../../Private/wiki/10PersonalUsbKey)|  
