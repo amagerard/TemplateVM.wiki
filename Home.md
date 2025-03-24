@@ -58,7 +58,7 @@
 |:---|:---|:---|:---|:---|  
 |[06- Skms](../../Private/wiki/06Skms)|[07- UserShareFolder](../../Private/wiki/07UserShareFolder)|[08-MasterShareFolder](../../Private/wiki/08MasterShareFolder)|[09- Software](../../Private/wiki/09Software) |[10- PersonalUsbKey ](../../Private/wiki/10PersonalUsbKey)|  
 |[11- GPO](../../Private/wiki/11GPO)|[12- SecondaryAD](../../Private/wiki/12SecondaryAD)|[13- Antivirus](../../Private/wiki/13Antivirus)|[14- Samba-tool](../../Private/wiki/14Samba-tool)| [15- Troubleshoots](../../Private/wiki/15Troubleshoots)|  
-|[educpedia.pdf](/private/educpedia.pdf)|[educpediav2.pdf](/private/educpedia-version2025.pdf)|  
+|[educpedia.pdf](https://github.com/amagerard/Private/files/15379784/educpedia.pdf)|[educpediav2.pdf](/private/educpedia-version2025.pdf)|   
 
 ### RedHat/Educpedia/Services(Private).
 |[1- Network](../../Private/wiki/101Network)|[2- Educpedia ](../../Private/wiki/102Educpedia)|[3- Kiwix](../../Private/wiki/103Kiwix)|[4- YaCy](../../Private/wiki/104Yacy)|[5- Etherpad](../../Private/wiki/105Etherpad)|  
