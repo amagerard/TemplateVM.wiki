@@ -7,6 +7,11 @@
 |13- Troubleshoot||||  
   
 # 13. Troubleshooting.  
+## 13.8 inxi command line system information tool.  
+`dnf install inxi`  
+Some command lines.  
+`inxi -M`  
+`inxi  -Fxxxza`  
   
 ## 13.7 Installation with Red Hat (November 29, 2024).  
 I no longer do any installation with Almalinux, no Rocky, etc ...  
