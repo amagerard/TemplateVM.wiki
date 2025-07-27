@@ -1,11 +1,12 @@
-### [HOME](./home)   
+  
+### [Home](./home)  
 ### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|7- Mail|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||   
+|[13- Troubleshoot](./13Troubleshooting)||||  
   
 # 7. Mail alert.  
 It means receiving alert messages by email on malfunctions  
@@ -43,7 +44,7 @@ Create a file to put the password of your email account.
 `vi /root/.dove/msmtp-password`  
 ```  
  6hj9lmbGtr  
-```   
+```  
  Encrypt the /root/.dove/msmtp-password file.  
 `gpg -c --cipher-algo AES256 /root/.dove/msmtp-password`  
 Remember the passphrase.  
@@ -52,7 +53,7 @@ Create a txt file to put the passphrase.
 `touch /root/.dove/file.txt`  
 Example the passphrase is 'Therighttimeistoarrive'  
 `vi /root/.dove/file.txt`  
-```   
+```  
 Therighttimeistoarrive  
 ```  
 Check your email password.  
@@ -98,3 +99,4 @@ Put restrictions on /etc/msmtprc.
 Example.  
 You write a mail for your mother: `super.mom@googl.com`.  
 `echo -e "Subject: Hi, I'm here " | msmtp -t  super.mom@googl.com`  
+  
