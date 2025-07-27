@@ -1,11 +1,11 @@
-### [HOME](./home)      
+### [Home](./home)  
 ### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|8- PassphraseSSH|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||    
+|[13- Troubleshoot](./13Troubleshooting)||||  
 # 8. SSH access with passphrase.  
 ## 8.1 principle.  
 The ssh connection from the remote server will only be done by passphrase provided that:  
@@ -97,7 +97,7 @@ The connection may be rejected and the solution is to empty the content `/home/<
 `> /home/<username>/.ssh/known_hosts`  
   
 ## 8.8 Ssh access from a windows machine.  
-The easiest solution.    
+The easiest solution.  
   
 -  You have a private and public key.  
 -  On Windows, download PUTTYgen and Putty-installer from `https://www.putty.org/`.  
@@ -111,3 +111,4 @@ Putty can create it, but it will take some patience to format the public key int
 https://www.tutos.eu/3194   gives you the procedure.  
   
 Tip: start your machine with a “live almalinux” bootable key and create your keys.  
+  
