@@ -1,5 +1,4 @@
-  
-### [HOME](./home)  
+ ### [Home](./home)   
 ### RedHat/TemplateVM.  
   
 |1- Installation|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
@@ -13,11 +12,11 @@
 ## 1.1 Prerequisites.  
 - Good knowledge of the Redhat packages.  
 - Have a Red Hat developer account.  
-- VMware vSphere Hypervisor.  
-- Iso : rhel-9.5-x86_64-boot.iso.  
+- Promox 8.4.5.  
+- Iso : rhel-9.6-x86_64-boot.iso.  
 - Guest OS Version: Red HAT 9 Enterprise 64b.  
 - Boot parameter: EFI.  
-- Unlock Activate or not UEFI secure starter for this VM  .  
+- Unlock Activate or not UEFI secure starter for this VM.  
   
 Name : **TemplateVM**.  
 40G dynamic disk.  
@@ -33,7 +32,7 @@ RAM : 4G.
 | Mounting point|Desired Capacity|Device Type|File System|Volume Group|Label|Name|  
 |:---|:---|:---|:---|:---|:---|:---|  
 |/boot/efi|100M|standard|efi system||boot-efi||  
-|/boot|750M|standard|Ext4||boot||  
+|/boot|1G|standard|Ext4||boot||  
 |swap|4G|standard|swap||swap||  
 |(*)/|10G|LVM|EXT4|vgl0|root|root|  
 |/usr/local|2G|LVM|EXT4|vgl0|usrlocal|usrlocal|  
@@ -52,20 +51,30 @@ pvdisplay
  --- Physical volume ---  
   PV Name               /dev/sda4  
   VG Name               vgl0  
-  PV Size               <35.17 GiB / not usable 4.00 MiB  
+  PV Size               34,90 GiB / not usable 2,00 MiB  
   Allocatable           yes   
   
 vgdisplay vgl0  
  Alloc PE / Size       5632 / 22.00 GiB  
- Free  PE / Size      3370 / 13.16 GiB  
+ Free  PE / Size       3302 / <12,90 GiB  
 ```  
- You only have 13G available to increase your logical volumes.  
+  
 ## 1.5  Configuration Red Hat 9.  
 ### 1.5.1 Installation of default packages.  
 There is no sudo. You are root.  
-`subscription-manager repos --enable "rhel-9-for-x86_64-supplementary-rpms" --enable "codeready-builder-for-rhel-9-x86_64-rpms" --enable "rhel-9-for-x86_64-highavailability-rpms"`  
+`subscription-manager repos --enable "rhel-9-for-x86_64-supplementary-rpms" --enable "codeready-builder-for-rhel-9-x86_64-rpms" --enable "rhel-9-for-x86_64-highavailability-rpms"`   
 `dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm`  
+  
 `dnf update`  
+You have this message.  
+This system is registered with a rights server, but does not receive updates.  
+You can use subscription-manager to assign subscription.   
+  
+RedHat may ask you to make a new subscription.  
+`subscription-manager register --username <username> --password <password> --auto-attach  --force`  
+  
+`dnf update`  
+  
 `dnf install net-tools nmap telnet vim bind-utils rsyslog-logrotate pinentry wget`  
 ### 1.5.2 Delete console messages.  
 `dmesg –D`   no console messages.  
@@ -86,13 +95,13 @@ kernel.printk = 2 4 1 7
 #to forbid root  
 PermitRootLogin no  
 #allow only that for you  
-AllowUsers <your username>  
+AllowUsers <your username>   
 ```  
 `systemctl restart sshd`  
   
 If your network has a DHCP server and your virtual machine has recovered an IP address.  
 Now.  
-- Note the IP Virtual Machine address with 'ifconfig'.  
+- Note the IP Virtual Machine address with ifconfig.  
 - restart the virtual machine.  
 - Connect from a SSH connection to your remote computer.  
 ### 1.5.4  Configuring the NTP Client.  
@@ -112,3 +121,5 @@ allow 127.0.0.0/8
 Example: Changing Time Zone.  
 `timedatectl list-timezones`   
 `timedatectl set-timezone Australia/Sydney`  
+  
+ 
