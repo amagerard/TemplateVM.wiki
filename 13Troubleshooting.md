@@ -1,4 +1,4 @@
-### [HOME](./home)    
+### [Home](./home)  
 ### RedHat/TemplateVM.  
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
@@ -7,11 +7,35 @@
 |13- Troubleshoot||||  
   
 # 13. Troubleshooting.  
+  
+## 13.10 Proxmox (July 27, 2025).  
+I leave VMware.  
+I migrated all VMware to Proxmox VM.  
+Migration is quite easy if you like the command line.  
+  
+The next TemplateVM procedure will be with the Hypervisor Proxmox.  
+  
+The Next TemplateVM will be with Redhat 10.  
+With Rhel 10, Red Hat will only support X86-64-V3 and more.  
+It will no longer be possible with X79 motherboards.  
+  
+Almalinux offers a solution with Redhat 10 and X86-64-V2.  
+  
+  
+## 13.9 Installation with Red Hat 9.6 (May 27, 2025).  
+This system is registered with a rights server, but does not receive updates.  
+You can use subscription-manager to assign subscriptions.  
+  
+RedHat may ask you to make a new subscription.  
+`subscription-manager register --username <username> --password <password> --auto-attach  --force`  
+  
+  
 ## 13.8 inxi command line system information tool.  
 `dnf install inxi`  
 Some command lines.  
 `inxi -M`  
 `inxi  -Fxxxza`  
+  
   
 ## 13.7 Installation with Red Hat (November 29, 2024).  
 I no longer do any installation with Almalinux, no Rocky, etc ...  
@@ -75,6 +99,7 @@ Update iptables error.
 `dnf remove iptables-legacy`  
 Update httpd error.  
 `rm /etc/httpd/conf.d/ssl.conf`  
-After update.   
+After update.  
 `dnf update`  
 `ufw enable` or `reboot`  
+  
