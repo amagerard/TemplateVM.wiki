@@ -1,10 +1,11 @@
-### [HOME](./home)  
+  
+### [Home](./home)  
 ### RedHat/TemplateVM.  
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|10- GnomeShell|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||   
+|[13- Troubleshoot](./13Troubleshooting)||||  
 # 10.GnomeShell.  
 ## 10.1 Information.  
 It is not recommended to install gnome-shell but it is very useful  
@@ -20,27 +21,26 @@ Installing GnomeShell.
 `systemctl set-default graphical.target`  
 `dnf remove firewalld`  
 `reboot`  
-
+  
 Info:  
 Uninstalling GnomeShell.  
 Restart without the graphical interface.  
 `systemctl set-default multi-user.target`  
 `reboot`  
- 
- Before removing GnomeShell  you must install.   
+  
+ Before removing Gnomehell  you must install.  
 `dnf groupinstall  'Minimal Install'`  
 `dnf groupinstall  'Server'`  
-
+  
 Remove GnomeShell.  
 `dnf groupremove  "Server with GUI"`  
-
+  
 Remove Firewalld.  
 `dnf remove firewalld`  
-
+  
 Reinstall the missing packages.  
-`dnf install setroubleshoot setools-console  wget open-vm-tools`  
-
-
+`dnf install setroubleshoot wget open-vm-tools`  
+  
 ## 10.3 Uninstall firewalld.  
 Installing GnomeShell  reinstalls firewalld.  
 `dnf remove firewalld`  
@@ -90,9 +90,3 @@ Return for install.
   
 Return to enable.  
 `systemctl unmask sleep.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target`  
-  
-  
-  
-  
-  
-  
