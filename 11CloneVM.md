@@ -1,14 +1,19 @@
-### [HOME](./home)   
+### [Home](./home)  
 ### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|11- CloneVM|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||   
+|[13- Troubleshoot](./13Troubleshooting)||||  
   
 # 11. Clone TemplateVM.  
-## 11.1 Clone to hypervisor.  
+## 11.1 Clone to hypervisor (Vmware).  
+  
+Cloning a VM with Proxmox is very easy.  
+But with VMware you must have Vcenter.  
+Otherwise below you have the manual mode with VMware.  
+  
 Example:  
 I will clone TemplateVM to create the wikijs VM.  
 I allow myself ssh access to the esxi.  
@@ -54,8 +59,9 @@ I position myself in  `/vmfs/volumes/DATA-SSD4/wikijs/`.
 My VM  `wikijs` is ready.  
 From the ESXi management web interface.  
 I create an existing virtual machine from the file with extension vmx.  
-## 11.2 Clone to  a physical machine.  
+## 11.2 Clone to  a physical machine (Vmware and Proxmox).  
 The following is not intended for beginners.  
+I did not check with Proxmox but I think it should be like VMware.  
   
 Download the latest live cd version kde almalinux9.  
 `https://repo.almalinux.org/almalinux/9/live/x86_64/`  
@@ -225,7 +231,7 @@ And start.
 Rename Mac address of  ethernet card  in ifcfg-eth0  
 `vi /etc/sysconfig/network-scripts/ifcfg-eth0`  
 ```  
-## config ethernet card   
+## config ethernet card  
 NAME=eth0  
 DEVICE=eth0  
 HWADDR="00:E0:8B:68:01:13"  # put your  Mac Address  
@@ -280,7 +286,7 @@ Building your chroot.
 `cd boot`  
 Find the latest initramfs img ( not kdump).  
 Example : initramfs-5.14.0-427.13.1.el9_4.x86_64.img  
-`dracut --mdadmconf --fstab   --force /boot/initramfs-5.14.0-427.13.1.el9_4.x86_64.img  5.14.0-427.13.1.el9_4.x86_64 -M`   
+`dracut --mdadmconf --fstab   --force /boot/initramfs-5.14.0-427.13.1.el9_4.x86_64.img  5.14.0-427.13.1.el9_4.x86_64 -M`  
 Update grub.  
 `grub2-mkconfig -o /boot/grub2/grub.cfg`  
 Before restarting your machine you must exit properly.  
@@ -296,8 +302,3 @@ umount /dev/sdi2
 umount /dev/sdi3  
 ```  
 `reboot` on your disk.  
-  
-  
-  
-  
-
