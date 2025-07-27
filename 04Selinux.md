@@ -6,7 +6,7 @@
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificats](./06Certificats)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||  
+|[13- Troubleshoot](./13Troubleshooting)|[14- Proxmox](./14Proxmox)|||  
   
   # 4. Selinux  
 Noticed (2024/04/31).  
