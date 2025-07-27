@@ -1,11 +1,12 @@
-### [HOME](./home)  
+  
+### [Home](./home)  
 ### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|[4- Selinux](./04Selinux)|  
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|6- Certificates|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||   
+|[13- Troubleshoot](./13Troubleshooting)||||  
   
 # 6. Create a self-signed certificate.  
 ## 6.1 About SSL Files.  
@@ -43,7 +44,6 @@ You get 3 certificates.
 /etc/ssl/private/CA.key  
 /etc/ssl/certs/CA.csr  
 /etc/ssl/certs/CA.crt  
-
   
 #### 6.2.1.2 Configure for future CSR requests servers.  
 ```  
@@ -67,7 +67,7 @@ Edit the /etc/ssl/openssl.cnf_rsa file.
 These are just the following lines.  
 `vi /etc/pki/tls/openssl.cnf_rsa`  
 ```  
-# Add or modify.   
+# Add or modify.  
 [ CA_default ]  
 dir             = /etc/ssl   
 database        = $dir/ca/index.txt  
@@ -93,19 +93,18 @@ We obtain 3 certificates.
 /etc/ssl/private/CA-ecc.key  
 /etc/ssl/certs/CA-ecc.csr  
 /etc/ssl/certs/CA-ecc.crt  
-
   
 #### 6.2.2.2 Configure for future CSR requests servers.  
 This is the same procedure as 6.2.1.2.  
 If you haven't modified openssl.cnf.  
 `cp /etc/pki/tls/openssl.cnf  /etc/pki/tls/openssl.cnf_ecc`  
 Or...  
-If you backed up openssl.cnf_backup.   
+If you backed up openssl.cnf_backup.  
 `cp /etc/pki/tls/openssl.cnf_backup  /etc/pki/tls/openssl.cnf_ecc`  
   
 `vi /etc/pki/tls/openssl.cnf_ecc`  
 ```  
-# Add or modify.   
+# Add or modify.  
 [ CA_default ]  
 dir             = /etc/ssl   
 database        = $dir/ca/index.txt  
@@ -153,7 +152,6 @@ You get 3 certificates.
 /etc/ssl/private/srv1.key  
 /etc/ssl/certs/srv1.csr  
 /etc/ssl/certs/srv1.crt  
-
 ### 6.3.2 ECC type.  
 Create an ECC type CA.  
 prerequisite:  
@@ -184,8 +182,10 @@ You get 3 certificates.
 /etc/ssl/private/srv1-ecc.key  
 /etc/ssl/certs/srv1-ecc.csr  
 /etc/ssl/certs/srv1-ecc.crt  
+  
 ## 6.4 Changing Permissions.  
 `chmod 400 /etc/ssl/private/*`  
 `chmod 600 /etc/ssl/certs/*`  
 `chmod 700 /etc/ssl`  
+  
   
