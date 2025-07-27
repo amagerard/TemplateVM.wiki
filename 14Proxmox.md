@@ -4,6 +4,7 @@
 ### 14.1.2 Redhat.  
 #### 14.1.2.1 Esxi.  
 Make a VM clone.  
+If you don't have vcenter. 
 See Chapter 11.1 Clone to hypervisor.  
 Do not forget to rename the clone VMDK file with the vmkfstools  command.  
 Do not forget to copy by reversing the clone files vmx, vmxf and nvram.  
