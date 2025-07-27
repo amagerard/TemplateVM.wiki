@@ -1,4 +1,5 @@
-### [HOME](./home)  
+  
+### [amagerard/Home](./home)  
 ### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|4- Selinux|  
@@ -7,7 +8,7 @@
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
 |[13- Troubleshoot](./13Troubleshooting)||||  
   
- # 4. Selinux  
+  # 4. Selinux  
 Noticed (2024/04/31).  
 I don't turn selinux off or disabled.  
 Permissive (permissive) mode can be considered a mode of debugging.  
@@ -31,32 +32,27 @@ And `reboot`
  ## 4.1 Selinux permissive.  
 Verify that setroubleshoot is present.  
 `rpm -qa| grep setroubleshoot`  
-`rpm -qa| grep setools-console`  
 If not present, it will have to be installed.  
 `dnf install setroubleshoot setools-console`  
-`getenforce` 
-```  
-Permissive  
-```  
- 
+  
+  
 ## 4.2 Manage selinux.  
 Selinux does not allow read or write access when starting services.  
-To do this, stop the services and restart them.  
-Selinux will display the restrictions on the services.  
+To do this, stop the services and restart them. Seleinux will display the restrictions on the services.  
   
 The selinux messages are in:  
 `auditd on - /var/log/audit/audit.log`.  
 `auditd off; rsyslogd on - /var/log/messages`.  
   
 To stop the auditd service.  
-`auditctl --signal stop`  
+`audictl --signal stop`  
 To restart the auditd service.  
-`systemctl start auditd`  
+`systemctl restart auditd`  
   
 The command that displays the selinux messages is:  
-`journalctl -t setroubeshoot`  
+`journalctl -t setroubleshoot`  
 or  
-`journalctl  | grep ausearch`  
+`journalctl -f | grep ausearch`  
 or if auditd is off  
 `journalctl -f`  
   
@@ -153,3 +149,8 @@ I didn't find the reason why and whose fault it is.
 I delete all these files.  
 `cd /`  
 `find . -name my-"*".pp -exec rm {} \;`  
+`find . -name my-"*".te -exec rm {} \;`  
+  
+  
+  
+  
