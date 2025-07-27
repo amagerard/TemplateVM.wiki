@@ -5,7 +5,7 @@
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|8- PassphraseSSH|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||  
+|[13- Troubleshoot](./13Troubleshooting)|[14- Proxmox](./14Proxmox)|||  
 # 8. SSH access with passphrase.  
 ## 8.1 principle.  
 The ssh connection from the remote server will only be done by passphrase provided that:  
