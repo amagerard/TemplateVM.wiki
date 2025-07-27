@@ -1,5 +1,5 @@
   
-### [HOME](./home)  
+### [Home](./home)  
 ### RedHat/TemplateVM.  
   
   
@@ -7,7 +7,7 @@
 |:---|:---|:---|:---|  
 |[5- Logs](./05Logs)|[6- Certificates](./06Certificates)|[7- Mail](./07Mail)|[8- PassphraseSSH](./08PassphraseSSH)|  
 |[9- Sudo](./09Sudo)|[10- GnomeShell](./10GnomeShell)|[11- CloneVM](./11CloneVM)|[12- Volume](./12Volume)|  
-|[13- Troubleshoot](./13Troubleshooting)||||   
+|[13- Troubleshoot](./13Troubleshooting)||||  
   
   
   
@@ -21,14 +21,8 @@
 `ufw status verbose` -> visualization of the rules.  
 `ufw reload` -> reload the rules.  
 `ufw disable` --> ufw stop.  
-
-Disable ipv6 rules.   
-`vi /etc/default/ufw`  
-Change IPV6=yes by IPV6=no.  
-Restart ufw service.  
-`systemctl restart ufw`  
 ## 3.3  Before you start.  
-### 3.3.1 Add icmp rules in OUT after 'ok icmp code for FORWARD'.  
+### 3.3.1 Add icmp rules in OUT after `ok icmp code for FORWARD`.  
 `vi /etc/ufw/before.rules`  
 ```  
 # ok icmp code for FORWARD  
@@ -98,7 +92,7 @@ ports=123/udp
 To help you create other services.  
 https://github.com/ageis/ufw-application-profiles/tree/master/applications.d  
 ## 3.4 Cleaning up existing iptables rules.  
-Flush All Iptables Chains.   
+Flush All Iptables Chains.  
 `iptables -F`  
 Delete all Iptables Chains.  
 `iptables -X`  
@@ -140,7 +134,7 @@ Default: deny (incoming), deny (outgoing), disabled (routed)
 ```  
 Set up our default rules.  
 Allow ssh from your server only to an IP pool.  
-`ufw allow from IN  <your IP> to any app ssh`  
+`ufw allow IN from  <your IP> to any app ssh`  
 Authorized output from your server HTTP, HTTPs, DNS, NTP, SMPT(SSL TLS),IMAP(SSL TLS).  
   
 `ufw allow OUT 'WWW Full'`  
@@ -165,15 +159,15 @@ New profiles: skip
   
 To                         Action      From  
 --                         ------      ----  
-22                         ALLOW IN    192.168.1.2              
+22                         ALLOW IN    192.168.1.2  
   
 53 (DNS)                   ALLOW OUT   Anywhere  
 123                        ALLOW OUT   Anywhere  
 25/tcp (SMTP)              ALLOW OUT   Anywhere  
 80,443/tcp (WWW Full)      ALLOW OUT   Anywhere  
 465/tcp (SMTP SSL)         ALLOW OUT   Anywhere  
-587/tcp (SMTP TLS)         ALLOW OUT   Anywhere   
-143/tcp (IMAP TLS)         ALLOW OUT   Anywhere   
+587/tcp (SMTP TLS)         ALLOW OUT   Anywhere  
+143/tcp (IMAP TLS)         ALLOW OUT   Anywhere  
 993/tcp (IMAP SSL)         ALLOW OUT   Anywhere  
 ```  
 information:  
@@ -187,7 +181,7 @@ Restricting IN.
 Example for 'SMTP TLS'  
 ufw allow IN 'SMTP TLS'  
 ufw allow OUT 'SMTP TLS'  
-Be careful that the rules in OUT exist.     
+Be careful that the rules in OUT exist.  
 ```  
 587/tcp (SMTP TLS)         ALLOW IN    Anywhere  
 587/tcp (SMTP TLS)         ALLOW OUT   Anywhere  
@@ -197,7 +191,7 @@ For the IN and OUT rule the `ufw status numbered` command only displays one rule
 if you delete the 'SMTP TLS' rule, it will remove the IN and OUT.  
   
 ## 3.7 Run ufw on boot.  
-(see /etc/ufw/ufw.conf).  
+(voir /etc/ufw/ufw.conf).  
 `ufw enable`  (this is not always true at startup).  
 To force ufw to "active" status each time the machine is started.  
 `vi /etc/crontab`  
@@ -220,3 +214,4 @@ user.rules
 user6.rules  
 These files can be exported to another Red Hat machine provided  that  
 the `/etc/ufw` folders are identical.  
+  
