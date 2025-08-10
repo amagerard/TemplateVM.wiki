@@ -321,5 +321,5 @@ Download Unigine_Heaven-4.0.run
 `wget -c https://assets.unigine.com/d/Unigine_Heaven-4.0.run`  
 `chmod +x Unigine_Heaven-4.0.run`  
 `./Unigine_Heaven-4.0.run`  
-`cd cd Unigine_Heaven-4.0`  
+`cd Unigine_Heaven-4.0`  
 `./heaven`  
