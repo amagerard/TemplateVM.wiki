@@ -1,5 +1,4 @@
-  
-### [amagerard/Home](./home)  
+### [Home](./home)  
 ### RedHat/TemplateVM.  
   
 |[1- Installation](./01Installation)|[2- Network](./02Network)|[3- Firewall](./03Firewall)|4- Selinux|  
@@ -40,23 +39,10 @@ If not present, it will have to be installed.
 Selinux does not allow read or write access when starting services.  
 To do this, stop the services and restart them. Seleinux will display the restrictions on the services.  
   
-The selinux messages are in:  
-`auditd on - /var/log/audit/audit.log`.  
-`auditd off; rsyslogd on - /var/log/messages`.  
-  
-To stop the auditd service.  
-`audictl --signal stop`  
-To restart the auditd service.  
-`systemctl restart auditd`  
-  
 The command that displays the selinux messages is:  
 `journalctl -t setroubleshoot`  
-or  
-`journalctl -f | grep ausearch`  
-or if auditd is off  
-`journalctl -f`  
   
-To redo a clean journalctl.  
+ To redo a clean journalctl.  
 `journalctl --user --flush --rotate --vacuum-time=1s`  
 `journalctl --flush --rotate --vacuum-time=1s`  
   
@@ -75,8 +61,6 @@ Open a console as root.
 `journalctl -f`  
 or  
 `journalctl -t setroubleshoot`  
-or  
-`journalctl | grep ausearch`  
   
 Open another console as root.  
 The log shows selinux errors and offers solution(s).  
@@ -134,14 +118,8 @@ restart your server.
   
 ## 4.5 Crash session  "enforcing".  
 If this happens to you, from an Almalinux live cd, modify the file.  
-`vi /etc/selinux/config`  
-`SELINUX=disable`, without the "d" at the end.  
 `touch /.autorelabel`  
-The error on startup will force selinux to repair.  
-and you will have access to the administration of your machine.  
-  
-Then you go back to `/etc/selinux/config`  
-`SELINUX=enforcing`  
+you will have access to the administration of your machine.  
   
 ## 4.6 Selinux garbage files.  
 Selinux creates files that start with `my-<..> .pp`.  
