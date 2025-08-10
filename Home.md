@@ -3,7 +3,7 @@
 ## HOME.  
 ### RedHat/TemplateVM.  
 |[RedHat 10](./101Installation)|[RedHat 9](./01Installation)  
-|:---|:---|:---|  
+|:---|:---|  
   
 ### RedHat/Powerdns.  
 |[1- Network](../../Powerdns/wiki/01Network)|[2- Pdns](../../Powerdns/wiki/02Pdns)|[3- Mariadb](../../Powerdns/wiki/03Mariadb)|[4- PowerAdmin](../../Powerdns/wiki/04Poweradmin)|[5- PdnsRecursor](../../Powerdns/wiki/05PdnsRecursor)|[6- Selinux](../../Powerdns/wiki/06Selinux)|      
