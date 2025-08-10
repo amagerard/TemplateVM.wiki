@@ -9,9 +9,7 @@
   
 # 11. Clone TemplateVM.  
 ## 11.1 Clone to hypervisor (Vmware).  
-  
-Cloning a VM with Proxmox is very easy.  
-But with VMware you must have Vcenter.  
+You must have a vcenter to clone a VM.  
 Otherwise below you have the manual mode with VMware.  
   
 Example:  
