@@ -52,7 +52,7 @@ The advantage is that you can test graphics tools like the Adobe suite with diff
   
 ### 11.2.1 Host (Proxmox).  
 Example:  
-Host: X99 Intel, Huananzhi F8, E5-2680 v4,64G ram server, Proxmox 8.4.3.  
+Host:  Intel Proxmox 8.4.3.  
 VideoCard: MSI GT 1030  
   
 Plug a screen on hdmi, keyboard and mouse on usb.  
