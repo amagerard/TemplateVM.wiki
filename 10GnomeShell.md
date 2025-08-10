@@ -8,70 +8,66 @@
 |[13- Troubleshoot](./13Troubleshooting)|[14- Proxmox](./14Proxmox)|||  
 # 10.GnomeShell.  
 ## 10.1 Information.  
-It is not recommended to install gnome-shell but it is very useful  
-to configure the server especially if it is the first time.  
+It is not recommended to install gnome-shell,  
+but it is very useful for checking localhost web pages with the Firefox browser.  
+  
 ## 10.2 Installation.  
-  
-Gnome is installed by default on Red Hat.  
-  
 List groups.  
 `dnf group list`  
 Installing GnomeShell.  
+`dnf groupinstall  'Minimal Install'`  
 `dnf groupinstall "Server with GUI"`  
-`systemctl set-default graphical.target`  
+`dnf install gnome-tweak-tool`  
 `dnf remove firewalld`  
+  
+Start RedHat with GUI.  
+`systemctl set-default graphical.target`  
 `reboot`  
   
-Info:  
-Uninstalling GnomeShell.  
-Restart without the graphical interface.  
+## 10.4 Improve GnomeShell display.  
+### 10.4.1   “Applications” and “Locations” shortcuts.  
+- Go to "software", "Explore" and install "Extensions".  
+- Go to  "Extension" and "Application Menus"  "place Status Indicator".  
+### 10.4.2 "Minimize" and "maximize" buttons.  
+- Go to "Applications" and "Utilities" and "Tweaks".  
+- Go to "Windows Titlebars".  
+- Activate the 2 buttons of the title bar Buttons.  
+### 10.4.3 Display in French.  
+Find the icon `Settings`.  
+`Region & language`  
+  
+## 10.5 Uninstall Gnome-Shell.  
+  
+Start RedHat without GUI.  
 `systemctl set-default multi-user.target`  
 `reboot`  
-  
- Before removing Gnomehell  you must install.  
-`dnf groupinstall  'Minimal Install'`  
-`dnf groupinstall  'Server'`  
   
 Remove GnomeShell.  
 `dnf groupremove  "Server with GUI"`  
   
-Remove Firewalld.  
+Before rebooting, check if the Minimal Install  and Server groups are installed.  
+  
+`dnf group list --installed`  
+If the groups are not installed, you must reinstall them.  
+`dnf groupinstall  "Minimal Install"`  
+`dnf groupinstall "Server"`  
+  
+Remove firewalld if you use ufw.  
 `dnf remove firewalld`  
   
 Reinstall the missing packages.  
 `dnf install setroubleshoot wget open-vm-tools`  
   
-## 10.3 Uninstall firewalld.  
-Installing GnomeShell  reinstalls firewalld.  
-`dnf remove firewalld`  
-## 10.4 Improve GnomeShell display.  
-### 10.4.1  Show window top buttons for GnomeShell.  
-`dnf install gnome-tweak-tool`  
-### 10.4.2   “Applications” and “Locations” shortcuts.  
-- Go to "software", "work" and install "Extension".  
-- Go to  "Extension" and "Application Menus".  
-### 10.4.3 "Minimize" and "maximize" buttons.  
-- Go to "Applications" and "Utilities" and "Tweaks".  
-- Go to "Windows Titlebars".  
--  Activate the 2 buttons of the title bar Buttons.  
-### 10.4.4 Display in French.  
-Find the icon `Settings`.  
-`Region & language`  
-## 10.5  Enable GUI at startup.  
+  
+## 10.6 Start and stop GUI.  
+### 10.6.1  Enable GUI at startup.  
 `systemctl set-default graphical.target`  
-## 10.6  Added useful software.  
-`dnf install chromium thunderbird`  
-## 10.7  Extensions for browsers.  
-- cookie auto delete  
-- I dont care about cookies  
-- Popupoff  
-- privacy badger  
-- Ublock origin  
-- S3.traducteur (only firefox)  
-## 10.8 Return to boot without GUI.  
+### 10.6.2 Return to boot without GUI.  
 `systemctl set-default multi-user.target`  
   
-## 10.9 Stop automatic updates.  
+  
+  
+## 10.7 Stop automatic updates.  
 Delete software and PackageKit.  
 `dnf remove gnome-software`  
 `systemctl stop packagekit`  
@@ -85,7 +81,7 @@ Return for install.
 `systemctl status packagekit`  
 `dnf install gnome-software`  
   
-## 10.10 Disable suspend or hibernate.  
+## 10.8 Disable suspend or hibernate.  
 `systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target`  
   
 Return to enable.  
