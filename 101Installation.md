@@ -54,7 +54,7 @@
  ### 1.2.2 Other settings.  
 Root account : enable root account. Allow root ssh with password.  
 User creation: require a password. No add administrative privileges.  
-Connect to Redhat:give your Red Hat developer account.  
+Connect to Redhat.Give your Red Hat developer account.  
 Sofware Selection: Only Server.  
   
  ##  1.3 First start.  
