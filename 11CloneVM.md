@@ -57,9 +57,8 @@ I position myself in  `/vmfs/volumes/DATA-SSD4/wikijs/`.
 My VM  `wikijs` is ready.  
 From the ESXi management web interface.  
 I create an existing virtual machine from the file with extension vmx.  
-## 11.2 Clone to  a physical machine (Vmware and Proxmox).  
+## 11.2 Clone to  a physical machine.  
 The following is not intended for beginners.  
-I did not check with Proxmox but I think it should be like VMware.  
   
 Download the latest live cd version kde almalinux9.  
 `https://repo.almalinux.org/almalinux/9/live/x86_64/`  
