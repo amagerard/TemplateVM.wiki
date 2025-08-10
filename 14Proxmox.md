@@ -50,11 +50,11 @@ From the proxmox GUI you should see vmdk et ovf.
 Open a Root SSH session on Proxmox.  
 Locate in the folder where the vmdk and ovf files.  
 Type the command:  
-`qm importovf <VM id de libre>  <vm>.ovf>  <votre datastore>`  
+`qm importovf <VM id >  <vm>.ovf>  <votre datastore>`  
 Please note that the format of your VM will be in RAW.  
 Verify that the datastore in ZFS is well in dynamics. It is not by default.  
 To change the format of the VM.  
-`qm importovf <VM id de libre>  <vm.ovf>  <votre datastore>  datastore-B  --format <qcow2> ou  <vmdk>`  
+`qm importovf <VM id >  <vm.ovf>  <votre datastore>  datastore-B  --format <qcow2> ou  <vmdk>`  
 Do not start the VM.  
 Go to the VM settings and make the changes.  
   
