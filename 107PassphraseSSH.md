@@ -20,7 +20,7 @@ Your session `<username>` (no root , no sudo).
 `mkdir /home/<username>/.ssh`  
 If you already have in  `/home/<username>/.ssh` the id_ed25519 and id_ed25519.pub files,  
 I advise you to make a copy.  
-` ssh-keygen -t ed25519 -b 521  -C teacher@<your hostname`  
+` ssh-keygen -t id_ed25519 -b 521  -C teacher@<your hostname`  
 ```  
 Enter file in which to save the key (/home/teacher/.ssh/id_rsa):  
 Enter passphrase (empty for no passphrase): Mag6@ndm&re  
