@@ -8,7 +8,7 @@
 |[13- Troubleshoot](./13Troubleshooting)|[14- Proxmox](./14Proxmox)|||  
   
 # 11. Clone TemplateVM.  
-## 11.1 Clone to hypervisor (Vmware).  
+## 11.1 Clone to hypervisor.  
 You must have a vcenter to clone a VM.  
 Otherwise below you have the manual mode with VMware.  
   
