@@ -51,7 +51,7 @@ https://www.tutos.eu/3194 (french)  gives you the procedure.
 Copy the contents of your public key to the `/home/<username>/.ssh/authorized_keys`  
 remote server (VM) file authorizing the ssh connection.  
 This command makes it easier for you to transfer the copy.  
-`ssh-copy-id -i ~/.ssh/id_25519.pub <username>@<ipaddress remote server>`  
+`ssh-copy-id -i ~/.ssh/id_ed25519.pub <username>@<ipaddress remote server>`  
   
 For Windows lovers,you will give your public key to the system administrator who manages the VM.  
   
