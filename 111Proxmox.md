@@ -47,7 +47,7 @@ Clone your TemplateVM.
 Use this clone for GPU passthrough.  
   
 Proxmox allows you to use the host's graphics card for your VM.  
-The advantage is that you can test graphics tools like 3D video software (BricsCAD) with different operating system versions.  
+The advantage is you can test graphics tools like 3D video software (BricsCAD) with different operating system versions.  
 ### 11.2.1 Host (Proxmox).  
 Example:  
 Host:  Intel Proxmox 8.4.3.  
