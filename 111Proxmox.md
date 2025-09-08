@@ -237,7 +237,7 @@ Again, do not load the nouveau driver.
 `vi /etc/modprobe.d/blacklist.conf`  
 add  
 ```  
-blacklist nouveau`  
+blacklist nouveau  
 ```  
 `reboot`  
   
