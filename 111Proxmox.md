@@ -10,6 +10,12 @@
   
   
 ## 11.1 Spice.  
+__Warning__:  
+Spice is  deprecated. with RedHat.   
+Red Hat recommends using alternate solutions for remote display streaming.  
+For remote console access, use the VNC protocol. 
+Please use Debian 13 instead of RedHat.  
+
 Simple Protocol for Independent Computing Environments.  
   
 Spice is a graphical interface for remote desktop.  
