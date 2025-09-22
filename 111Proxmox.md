@@ -13,10 +13,10 @@
 __Warning__:  
 Spice is  deprecated. with RedHat.   
 Red Hat recommends using alternate solutions for remote display streaming.  
-For remote console access, use the VNC protocol. 
+For remote console access, use the VNC protocol.   
 Please use Debian 13 instead of RedHat.  
 
-Simple Protocol for Independent Computing Environments.  
+__SPICE__ Simple Protocol for Independent Computing Environments.  
   
 Spice is a graphical interface for remote desktop.  
 You can add usb  and audio devices to the VM.  
