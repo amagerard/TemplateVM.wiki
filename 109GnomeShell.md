@@ -55,7 +55,7 @@ Start RedHat without GUI.
 `systemctl set-default multi-user.target`  
 
 Disable web console.  
-`rootsystemctl disable --now cockpit.socket`  
+`systemctl disable --now cockpit.socket`  
 `systemctl mask cockpit.socket` 
 
 `reboot` 
