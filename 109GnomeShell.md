@@ -53,7 +53,12 @@ Remarks:
   
 Start RedHat without GUI.  
 `systemctl set-default multi-user.target`  
-`reboot`  
+
+Disable web console.  
+`rootsystemctl disable --now cockpit.socket`  
+`systemctl mask cockpit.socket` 
+
+`reboot` 
   
 Remove GnomeShell.  
 `dnf groupremove  'Server with GUI'`  
