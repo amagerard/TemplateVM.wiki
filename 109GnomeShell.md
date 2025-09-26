@@ -57,7 +57,7 @@ Start RedHat without GUI.
 Disable web console.  
 `systemctl stop cockpit`  
 `systemctl disable --now  cockpit.socket`  
-`dnf remove  cockpit  cockpit-system cockpit-ws cockpit-storaged cockpit-podman ` 
+`dnf remove  cockpit  cockpit-system cockpit-ws cockpit-storaged cockpit-podman `   
 `reboot` 
  
 Remove GnomeShell.  
