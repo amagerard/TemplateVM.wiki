@@ -7,7 +7,7 @@
 |[9- GnomeShell](./109GnomeShell)|[10- Volumes](./110Volumes)|[11- Proxmox](./111Proxmox)|[12- Troubleshoots](./112Troubleshoots)|  
   
   
-# 1. Installation Red Hat 10.  
+# 1. Installation RedHat 10.  
 ## 1.1 Prerequisites.  
 - Good knowledge of the Redhat packages.  
 - Have a Red Hat developer account.  
