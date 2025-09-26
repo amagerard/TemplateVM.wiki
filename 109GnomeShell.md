@@ -74,7 +74,7 @@ Remove firewalld if you use ufw.
 `dnf remove firewalld`  
   
 Reinstall the missing packages.  
-`dnf install setroubleshoot wget open-vm-tools`  
+`dnf install setroubleshoot wget spice-vdagent`  
   
 ## 9.5 Display in French.  
 Find the icon `Settings`.  
