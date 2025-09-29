@@ -17,6 +17,15 @@
 `dnf remove firewall-config`  
 ## 3.2 Installer  ufw.  
 `dnf install ufw`  
+
+Delete rules ipv6.  
+` vi /etc/default/ufw`  
+```  
+IPV6=no
+```  
+`systemctl restart ufw`  
+
+Ufw command lines.  
 `ufw enable`     -> launches on startup.  
 `ufw status verbose` -> visualization of the rules.  
 `ufw reload` -> reload the rules.  
