@@ -1,6 +1,6 @@
  
 # Welcome.   
-## HOME.  
+## Home.  
 ### RedHat/TemplateVM.  
 |[RedHat 10](./101Installation)|[RedHat 9](./01Installation)  
 |:---|:---|  
