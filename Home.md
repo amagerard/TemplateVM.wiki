@@ -8,7 +8,7 @@
 ### RedHat/Powerdns.  
 |[RedHat 10](./../../Powerdns/wiki/101Network)|[RedHat 9](./../../Powerdns/wiki/01Network)  
  |:---|:---|  
-### RedHat/Mail.  
+### RedHat9/Mail.  
 |[1- Network](../../Mail/wiki/01Network)|[2- Postfix](../../Mail/wiki/02Postfix)|[3- Dovecot](../../Mail/wiki/03Dovecot)|[4- Postfixadmin](../../Mail/wiki/04Postfixadmin)|[5- PostfixMariaDB](../../Mail/wiki/05PostfixMariaDB)|[6- DovecotMariaDB](../../Mail/wiki/06DovecotMariaDB)|  
 |:---|:---|:---|:---|:---|:---|  
 |[7- RelaySmtp](../../Mail/wiki/07RelaySmtp)|[8- Troubleshoot](../../Mail/wiki/08Troubleshooting)| [9- Selinux](../../Mail/wiki/09Selinux)|[10- GnomeShell](../../Mail/wiki/10GnomeShell)|[11- Maintenance](../../Mail/wiki/11Maintenance)||  
