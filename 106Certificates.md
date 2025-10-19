@@ -200,11 +200,11 @@ Organizational Unit Name (eg, section) []:office
 Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com  
 Email Address []:support@ol26modk.com  
 ```  
-__Noticed__.  
-The common name is the <Hostname>.<domain name>.  
+__Noticed.__  
+The common name is the `<Hostname>.<domain name>`.  
 Example:  
-Hostname : srv1,  
-Domain name: ol26modk.com.  
+Hostname : `srv1`,  
+Domain name: `ol26modk.com`.  
 
 Generate SSL certificate with self signed CA.  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1.crt -in /etc/ssl/certs/srv1.csr`  
