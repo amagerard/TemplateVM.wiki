@@ -332,7 +332,7 @@ MLDSA type.
 `openssl req -in /etc/ssl/certs/srv1-mldsa.csr  -pubkey -noout >/root/test.csr`  
 `openssl x509 -in  /etc/ssl/certs/srv1-mldsa.crt  -pubkey -noout > /root/test.crt`  
 `vimdiff /root/test.key  /root/test.csr /root/test.crt`  
-Exit `:qa!`  
+ 
   
   
   
