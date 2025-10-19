@@ -133,9 +133,9 @@ Prerequisites:
 Reminder 6.2.2.2.  
 `cp /etc/pki/tls/openssl.cnf_rsa /etc/pki/tls/openssl.cnf`  
   
-Generate private key.  
+__Generate private key.__  
 `openssl genrsa  -out /etc/ssl/private/srv1.key 4096`  
-Generate Certificate Signing Request.  
+__Generate Certificate Signing Request.__  
 `openssl req -new  -days 365 -key /etc/ssl/private/srv1.key -out /etc/ssl/certs/srv1.csr`  
 ```  
 Country Name (2 letter code) [XX]:FR  
@@ -146,7 +146,13 @@ Organizational Unit Name (eg, section) []:office
 Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com  
 Email Address []:support@ol26modk.com  
 ```  
-Generate SSL certificate with self signed CA.  
+__Noticed.__  
+The common name is the `<hostname>.<domain name>`.  
+Example:  
+Hostname : `srv1`,  
+Domain name: `ol26modk.com`.  
+
+__Generate SSL certificate with self signed CA.__  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1.crt -in /etc/ssl/certs/srv1.csr`  
 You get 3 certificates.  
 /etc/ssl/private/srv1.key  
@@ -159,9 +165,9 @@ prerequisite:
 Reminder 6.2.2.2.  
 `cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf`  
   
-Generate private key.  
+__Generate private key.__  
 `openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/srv1-ecc.key`  
-Generate Certificate Signing Request.  
+__Generate Certificate Signing Request.__  
 `openssl req -new -sha256 -key /etc/ssl/private/srv1-ecc.key -nodes -out /etc/ssl/certs/srv1-ecc.csr`  
 ```  
 Country Name (2 letter code) [XX]:FR  
@@ -173,7 +179,12 @@ Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com
 Email Address []:support@ol26modk.com  
 ```  
 
-__Noticed__.  
+__Noticed.__  
+The common name is the `<hostname>.<domain name>`.  
+Example:  
+Hostname : `srv1`,  
+Domain name: `ol26modk.com`.  
+
 The same dns name of srv1 is not possible because it has already been assigned.  
 You need to remove the line in the file "/etc/pki/tls/ca/index.txt" with `srv1.ol26modk.com`.  
 `vi /etc/pki/tls/ca/index.txt`    
@@ -183,7 +194,7 @@ V       260802121118Z           01      unknown /C=FR/ST=France/O=ol26modk/OU=of
   
   
   
-Generate SSL certificate With self signed CA.  
+__Generate SSL certificate With self signed CA.__  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1-ecc.crt -in /etc/ssl/certs/srv1-ecc.csr`  
 You get 3 certificates.  
 /etc/ssl/private/srv1-ecc.key  
