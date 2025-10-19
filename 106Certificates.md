@@ -263,9 +263,9 @@ Prerequisites:
 Reminder 6.2.2.2.  
 `cp /etc/pki/tls/openssl.cnf_mldsa /etc/pki/tls/openssl.cnf`  
   
-Generate private key.  
+__Generate private key.__  
 `openssl genpkey -algorithm mldsa65 -out /etc/ssl/private/srv1-mldsa.key`  
-Generate Certificate Signing Request.  
+__Generate Certificate Signing Request.__  
 `openssl req -new  -days 365 -key /etc/ssl/private/srv1-mldsa.key -out /etc/ssl/certs/srv1-mldsa.csr`  
   
 ```  
@@ -289,8 +289,8 @@ V       260802121118Z           01      unknown /C=FR/ST=France/O=ol26modk/OU=of
   
    
 
-  
-Generate SSL certificate with self signed CA.  
+ 
+__Generate SSL certificate with self signed CA.__  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1-mldsa.crt -in /etc/ssl/certs/srv1-mldsa.csr`  
 You get 3 certificates.  
 /etc/ssl/private/srv1-mldsa.key  
