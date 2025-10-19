@@ -307,8 +307,8 @@ You get 3 certificates.
 ## 6.4 Changing Permissions.  
 `chmod 400 /etc/ssl/private/CA*`  
 `chmod 400 /etc/ssl/private/srv1*`  
-`chmod 600 /etc/ssl/certs/CA*`  
-`chmod 600 /etc/ssl/certs/srv1*`  
+`chmod 400 /etc/ssl/certs/CA*`  
+`chmod 400 /etc/ssl/certs/srv1*`  
 `chmod 700 /etc/ssl`  
   
 ## 6.5 Command lines for Certificates.  
