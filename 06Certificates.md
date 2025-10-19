@@ -172,7 +172,8 @@ Organizational Unit Name (eg, section) []:office
 Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com  
 Email Address []:support@ol26modk.com  
 ```  
-Noticed.  
+
+__Noticed__.  
 The same dns name of srv1 is not possible because it has already been assigned.  
 You need to remove the line in the file "/etc/pki/tls/ca/index.txt" with `srv1.ol26modk.com`.  
 `vi /etc/pki/tls/ca/index.txt`    
@@ -180,6 +181,8 @@ You need to remove the line in the file "/etc/pki/tls/ca/index.txt" with `srv1.o
 V       260802121118Z           01      unknown /C=FR/ST=France/O=ol26modk/OU=office/CN=srv1.ol26modk.com/emailAddress=support@ol26modk.com   
 ```  
   
+
+
   
 Generate SSL certificate With self signed CA.  
 `openssl ca -config /etc/ssl/openssl.cnf -out /etc/ssl/certs/srv1-ecc.crt -in /etc/ssl/certs/srv1-ecc.csr`  
