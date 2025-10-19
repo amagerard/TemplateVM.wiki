@@ -233,7 +233,12 @@ Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com
 Email Address []:support@ol26modk.com  
 ```  
 
-__Noticed__.  
+__Noticed.__  
+The common name is the `<Hostname>.<domain name>`.  
+Example:  
+Hostname : `srv1`,  
+Domain name: `ol26modk.com`.  
+
 The same dns name of srv1 is not possible because it has already been assigned.  
 You need to remove the line in the file "/etc/pki/tls/ca/index.txt" with `srv1.ol26modk.com`.  
 `vi /etc/pki/tls/ca/index.txt`    
