@@ -202,8 +202,9 @@ You get 3 certificates.
 /etc/ssl/certs/srv1-ecc.crt  
   
 ## 6.4 Changing Permissions.  
-`chmod 400 /etc/ssl/private/*`  
-`chmod 600 /etc/ssl/certs/*`  
+`chmod 400 /etc/ssl/private/CA*`  
+`chmod 400 /etc/ssl/private/srv1*`  
+`chmod 400 /etc/ssl/certs/CA*`  
+`chmod 400 /etc/ssl/certs/srv1*`  
 `chmod 700 /etc/ssl`  
-  
   
