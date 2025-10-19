@@ -201,7 +201,7 @@ Common Name (eg, your name or your server's hostname) []:srv1.ol26modk.com
 Email Address []:support@ol26modk.com  
 ```  
 __Noticed.__  
-The common name is the `<Hostname>.<domain name>`.  
+The common name is the `<hostname>.<domain name>`.  
 Example:  
 Hostname : `srv1`,  
 Domain name: `ol26modk.com`.  
@@ -234,7 +234,7 @@ Email Address []:support@ol26modk.com
 ```  
 
 __Noticed.__  
-The common name is the `<Hostname>.<domain name>`.  
+The common name is the `<hostname>.<domain name>`.  
 Example:  
 Hostname : `srv1`,  
 Domain name: `ol26modk.com`.  
@@ -280,7 +280,7 @@ Email Address []:support@ol26modk.com
  
   
 __Noticed.__  
-The common name is the `<Hostname>.<domain name>`.  
+The common name is the `<hostname>.<domain name>`.  
 Example:  
 Hostname : `srv1`,  
 Domain name: `ol26modk.com`.  
