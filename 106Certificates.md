@@ -25,8 +25,10 @@ Create a link for the private key folder.
   
 Generate private key (RSA type key.  
 `openssl genrsa -out /etc/ssl/private/CA.key 4096`  
-Generate Certificate Signing Request (RSA type key).  
-`openssl req -new  -days 1460 -key /etc/ssl/private/CA.key -out /etc/ssl/certs/CA.csr`  
+
+Generate SSL certificate  self signed CA (RSA type key).  
+`openssl req -x509 -nodes -days 1460 -newkey rsa:4096 -keyout /etc/ssl/private/CA.key -out /etc/ssl/certs/CA.crt`  
+
 ```  
 CountryName (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
@@ -36,11 +38,8 @@ Organizational Unit Name (eg, section) []:office
 Common Name (eg, your name or your server's hostname) []:dns.ol26modk.com  
 Email Address []:support@ol26modK.com  
 ```  
-Generate SSL certificate With self signed CA (RSA type key).  
-`openssl x509 -req -days 1460 -in /etc/ssl/certs/CA.csr -out /etc/ssl/certs/CA.crt -signkey /etc/ssl/private/CA.key`  
-You get 3 certificates.  
+You get 2 certificates.  
 /etc/ssl/private/CA.key  
-/etc/ssl/certs/CA.csr  
 /etc/ssl/certs/CA.crt  
   
 #### 6.2.1.2 Configure for future CSR requests servers.  
@@ -83,14 +82,25 @@ default_md      = sha256
 ECC stands for Elliptic Curve Cryptography.  
 Generate private key (ECC type key).  
 `openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/CA-ecc.key`  
-Generate Certificate Signing Request (ECC type key).  
-`openssl req -new -sha256 -key /etc/ssl/private/CA-ecc.key -nodes -out /etc/ssl/certs/CA-ecc.csr`  
-Generate SSL certificate With self signed CA (ECC type key).  
-`openssl x509 -req -days 1460 -in /etc/ssl/certs/CA-ecc.csr -out /etc/ssl/certs/CA-ecc.crt -signkey /etc/ssl/private/CA-ecc.key`  
-We obtain 3 certificates.  
+
+Generate SSL certificate self signed CA (ECC type key).  
+`openssl req -new -x509 -days 1460 -key /etc/ssl/private/CA-ecc.key -out  /etc/ssl/certs/CA-ecc.crt`  
+
+```  
+CountryName (2 letter code) [XX]:FR  
+State or Province Name (full name) []:France  
+Locality Name (eg, city) [Default City]:Versailles  
+Organization Name (eg, company) [Default Company Ltd]:ol26modk  
+Organizational Unit Name (eg, section) []:office  
+Common Name (eg, your name or your server's hostname) []:dns.ol26modk.com  
+Email Address []:support@ol26modK.com  
+```  
+
+
+We obtain 2 certificates.  
 /etc/ssl/private/CA-ecc.key  
-/etc/ssl/certs/CA-ecc.csr  
 /etc/ssl/certs/CA-ecc.crt  
+  
   
 #### 6.2.2.2 Configure for future CSR requests servers.  
 This is the same procedure as 6.2.1.2.  
