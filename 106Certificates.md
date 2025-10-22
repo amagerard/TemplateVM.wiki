@@ -140,7 +140,7 @@ which are known to be tough problems for both classical and quantum machines to 
 Generate private key (MLDSA type key).  
 `openssl genpkey -algorithm mldsa65 -out /etc/ssl/private/CA-mldsa.key`  
 
-Generate SSL certificate  self signed CA (MLDSA type key). 
+Generate SSL certificate  self signed CA (MLDSA type key).   
 `openssl req  -new -x509  -days 1460 -key /etc/ssl/private/CA-mldsa.key  -out /etc/ssl/certs/CA-mldsa.crt`  
 ```  
 CountryName (2 letter code) [XX]:FR  
