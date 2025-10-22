@@ -340,6 +340,12 @@ MLDSA type.
 `openssl req -in /etc/ssl/certs/srv1-mldsa.csr  -pubkey -noout >/root/test.csr`  
 `openssl x509 -in  /etc/ssl/certs/srv1-mldsa.crt  -pubkey -noout > /root/test.crt`  
 `vimdiff /root/test.key  /root/test.csr /root/test.crt`  
+
+## 6.6  Certificate Generator Tool.   
+This generator helps you create certificates.  
+`https://certificatetools.com/`  
+ 
+
  
   
   
