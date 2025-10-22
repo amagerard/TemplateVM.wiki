@@ -139,8 +139,9 @@ which are known to be tough problems for both classical and quantum machines to 
   
 Generate private key (MLDSA type key).  
 `openssl genpkey -algorithm mldsa65 -out /etc/ssl/private/CA-mldsa.key`  
-Generate Certificate Signing Request (MLDSA type key).  
-`openssl req -new -days 1460 -key /etc/ssl/private/CA-mldsa.key  -out /etc/ssl/certs/CA-mldsa.csr`  
+
+Generate SSL certificate  self signed CA (MLDSA type key). 
+`openssl req  -new -x509  -days 1460 -key /etc/ssl/private/CA-mldsa.key  -out /etc/ssl/certs/CA-mldsa.crt`  
 ```  
 CountryName (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
@@ -150,11 +151,8 @@ Organizational Unit Name (eg, section) []:office
 Common Name (eg, your name or your server's hostname) []:dns.ol26modk.com  
 Email Address []:support@ol26modK.com  
 ```  
-Generate SSL certificate With self signed CA (MLDSA type key).  
-`openssl x509 -req -days 1460 -in /etc/ssl/certs/CA-mldsa.csr -out /etc/ssl/certs/CA-mldsa.crt -signkey /etc/ssl/private/CA-mldsa.key`  
-We obtain 3 certificates.  
+We obtain 2 certificates.  
 /etc/ssl/private/CA-mldsa.key  
-/etc/ssl/certs/CA-mldsa.csr  
 /etc/ssl/certs/CA-mldsa.crt  
   
 #### 6.2.3.2 Configure for future CSR requests servers.  
