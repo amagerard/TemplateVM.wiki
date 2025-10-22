@@ -205,4 +205,29 @@ You get 3 certificates.
 `chmod 400 /etc/ssl/certs/CA*`  
 `chmod 400 /etc/ssl/certs/srv1*`  
 `chmod 700 /etc/ssl`  
+
+## 6.5 Command lines for Certificates.  
+
+### 6.5.1 Read the contents of a certificate.  
+`openssl x509 -in /etc/ssl/certs/srv1<type>.crt  -text -noout`  
+  
+### 6.5.2 Compare the modules to verify the 3 certificates.  
+  
+RSA type.  
+`openssl rsa -noout -modulus -in /etc/ssl/private/srv1.key`  
+`openssl req -noout -modulus -in /etc/ssl/certs/srv1.csr`  
+`openssl x509 -noout -modulus -in /etc/ssl/certs/srv1.crt`  
+  
+ECC type.  
+`openssl pkey -pubout  -in /etc/ssl/private/srv1-ecc.key`  
+`openssl req -in /etc/ssl/certs/srv1-ecc.csr  -pubkey -noout`  
+`openssl x509 -in  /etc/ssl/certs/srv1-ecc.crt  -pubkey -noout`  
+  
+  
+## 6.6  Certificate Generator Tool.   
+This generator helps you create certificates.  
+`https://certificatetools.com/`  
+ 
+
+
   
