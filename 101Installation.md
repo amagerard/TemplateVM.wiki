@@ -90,7 +90,7 @@ This system is registered with a rights server, but does not receive updates.
 You can use subscription-manager to assign subscription.  
   
 RedHat may ask you to make a new subscription.  
-`subscription-manager register --username <username> --password <password> --auto-attach  --force`  
+`subscription-manager register --username <username> --password <password>  --force`  
   
 `dnf update`  
   
