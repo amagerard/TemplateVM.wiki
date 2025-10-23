@@ -54,27 +54,31 @@ Remarks:
 Start RedHat without GUI.  
 `systemctl set-default multi-user.target`  
 
-Disable web console.  
-`systemctl stop cockpit`  
-`systemctl disable --now  cockpit.socket`  
-`dnf remove  cockpit  cockpit-system cockpit-ws cockpit-storaged cockpit-podman `   
-`reboot` 
- 
-Remove GnomeShell.  
-`dnf groupremove  'Server with GUI'`  
-  
-Before rebooting, check if the Minimal Install  and Server  groups are installed.  
+`reboot`  
+
+
+Check if the Minimal Install  and Server  groups are installed.  
   
 `dnf group list --installed`  
 If the groups are not installed, you must reinstall them.  
 `dnf groupinstall  "Minimal Install"`  
 `dnf groupinstall "Server"`  
+
+Remove GnomeShell.  
+`dnf groupremove  'Server with GUI'`  
+
+Disable web console.  
+`systemctl stop cockpit`  
+`systemctl disable --now  cockpit.socket`  
+`dnf remove  cockpit  cockpit-system cockpit-ws cockpit-storaged cockpit-podman `   
   
 Remove firewalld if you use ufw.  
 `dnf remove firewalld`  
   
 Reinstall the missing packages.  
-`dnf install setroubleshoot wget spice-vdagent`  
+`dnf install setroubleshoot wget`  
+
+`reboot` 
   
 ## 9.5 Display in French.  
 Find the icon `Settings`.  
