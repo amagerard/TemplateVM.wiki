@@ -56,7 +56,7 @@ Remove firewalld if you use ufw.
 `dnf remove firewalld`  
   
 Reinstall the missing packages.  
-`dnf install setroubleshoot wget open-vm-tools`  
+`dnf install setroubleshoot wget `  
   
   
 ## 10.6 Start and stop GUI.  
