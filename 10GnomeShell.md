@@ -36,38 +36,46 @@ Start RedHat with GUI.
 Find the icon `Settings`.  
 `Region & language`  
   
-## 10.5 Uninstall Gnome-Shell.  
-  
-Start RedHat without GUI.  
+## 10.5 Start and stop GUI.  
+### 10.5.1  Enable GUI at startup.  
+`systemctl set-default graphical.target`  
+`reboot`  
+
+### 10.5.2 Return to boot without GUI.  
 `systemctl set-default multi-user.target`  
 `reboot`  
   
-Remove GnomeShell.  
-`dnf groupremove  "Server with GUI"`  
-  
-Before rebooting, check if the Minimal Install  and Server groups are installed.  
+## 10.6  Uninstall Gnome-shell.  
+
+Start RedHat without GUI.  
+`systemctl set-default multi-user.target`  
+
+`reboot`  
+
+Check if the Minimal Install  and Server  groups are installed.  
   
 `dnf group list --installed`  
 If the groups are not installed, you must reinstall them.  
 `dnf groupinstall  "Minimal Install"`  
 `dnf groupinstall "Server"`  
+
+Remove GnomeShell.  
+`dnf groupremove  'Server with GUI'`  
+
+Disable web console.  
+`systemctl stop cockpit`  
+`systemctl disable --now  cockpit.socket`  
+`dnf remove  cockpit  cockpit-system cockpit-ws cockpit-storaged cockpit-podman `   
   
 Remove firewalld if you use ufw.  
 `dnf remove firewalld`  
   
 Reinstall the missing packages.  
-`dnf install setroubleshoot wget `  
-  
-  
-## 10.6 Start and stop GUI.  
-### 10.6.1  Enable GUI at startup.  
-`systemctl set-default graphical.target`  
-### 10.6.2 Return to boot without GUI.  
-`systemctl set-default multi-user.target`  
-  
-  
-  
-## 10.7 Stop automatic updates.  
+`dnf install setroubleshoot wget`  
+
+`reboot` 
+   
+ ## 10.7 Stop automatic updates.  
 Delete software and PackageKit.  
 `dnf remove gnome-software`  
 `systemctl stop packagekit`  
