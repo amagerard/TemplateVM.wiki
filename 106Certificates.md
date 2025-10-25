@@ -340,9 +340,9 @@ ECC type.
 `openssl x509 -in  /etc/ssl/certs/srv1-ecc.crt  -pubkey -noout`  
   
 MLDSA type.  
-`openssl pkey -pubout -in /etc/ssl/private/srv1-mldsa.key  > /root/test.key`  
-`openssl req -in /etc/ssl/certs/srv1-mldsa.csr  -pubkey -noout >/root/test.csr`  
-`openssl x509 -in  /etc/ssl/certs/srv1-mldsa.crt  -pubkey -noout > /root/test.crt`  
+`openssl pkey -pubout -in /etc/ssl/private/srv1-mldsa.key`  
+`openssl req -in /etc/ssl/certs/srv1-mldsa.csr  -pubkey -noout`  
+`openssl x509 -in  /etc/ssl/certs/srv1-mldsa.crt  -pubkey -noout`  
 `vimdiff /root/test.key  /root/test.csr /root/test.crt`  
 
 ## 6.6  Certificate Generator Tool.   
