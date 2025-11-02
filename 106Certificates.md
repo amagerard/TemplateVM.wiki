@@ -81,7 +81,7 @@ default_md      = sha256
 #### 6.2.2.1  Create the CA.  
 ECC stands for Elliptic Curve Cryptography.  
 Generate private key (ECC type key).  
-`openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/CA-ecc.key`  
+`openssl ecparam -name prime256v1 -genkey -noout -out /etc/ssl/private/CA-ecc.key`  
 
 Generate SSL certificate self signed CA (ECC type key).  
 `openssl req -new -x509 -days 1460 -key /etc/ssl/private/CA-ecc.key -out  /etc/ssl/certs/CA-ecc.crt`  
@@ -228,9 +228,9 @@ Reminder 6.2.2.2.
 `cp /etc/pki/tls/openssl.cnf_ecc /etc/pki/tls/openssl.cnf`  
   
 __Generate private key.__  
-`openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/srv1-ecc.key`  
+`openssl ecparam -name prime256v1 -genkey -noout -out /etc/ssl/private/srv1-ecc.key`  
 __Generate Certificate Signing Request.__  
-`openssl req -new -sha256 -key /etc/ssl/private/srv1-ecc.key -nodes -noout -out /etc/ssl/certs/srv1-ecc.csr`  
+`openssl req -new -sha256 -key /etc/ssl/private/srv1-ecc.key -nodes -out /etc/ssl/certs/srv1-ecc.csr`  
 ```  
 Country Name (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
