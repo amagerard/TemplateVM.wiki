@@ -29,7 +29,7 @@ Generate private key (RSA type key.
 `openssl genrsa -out /etc/ssl/private/CA.key 4096`  
 
 Generate SSL certificate With self signed CA (RSA type key).  
-`openssl req -x509 -nodes -days 1460 -newkey rsa:4096 -keyout /etc/ssl/private/CA.key -out /etc/ssl/certs/CA.crt`  
+`openssl req -x509 -nodes -days 1460 -newkey rsa:4096 -keyout /etc/ssl/private/CA.key -addext keyUsage=critical,keyCertSign,cRLSign -out /etc/ssl/certs/CA.crt`  
 ```  
 CountryName (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
