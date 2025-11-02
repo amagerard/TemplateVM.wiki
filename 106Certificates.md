@@ -230,7 +230,7 @@ Reminder 6.2.2.2.
 __Generate private key.__  
 `openssl ecparam -genkey -name prime256v1 -out /etc/ssl/private/srv1-ecc.key`  
 __Generate Certificate Signing Request.__  
-`openssl req -new -sha256 -key /etc/ssl/private/srv1-ecc.key -nodes -out /etc/ssl/certs/srv1-ecc.csr`  
+`openssl req -new -sha256 -key /etc/ssl/private/srv1-ecc.key -nodes -noout -out /etc/ssl/certs/srv1-ecc.csr`  
 ```  
 Country Name (2 letter code) [XX]:FR  
 State or Province Name (full name) []:France  
