@@ -86,7 +86,7 @@ Generate private key (ECC type key).
 `openssl ecparam  -name prime256v1 -genkey -noout -out /etc/ssl/private/CA-ecc.key`  
 
 Generate SSL certificate With self signed CA (ECC type key).  
-`openssl req -new -x509 -days 1460 -key /etc/ssl/private/CA-ecc.key -out  /etc/ssl/certs/CA-ecc.crt`  
+`openssl req -new -x509 -days 1460 -key /etc/ssl/private/CA-ecc.key -addext keyUsage=critical,keyCertSign,cRLSign -out  /etc/ssl/certs/CA-ecc.crt`  
 
 We obtain 2 certificates.  
 /etc/ssl/private/CA-ecc.key  
