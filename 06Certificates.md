@@ -84,7 +84,15 @@ Generate private key (ECC type key).
 
 Generate SSL certificate With self signed CA (ECC type key).  
 `openssl req -new -x509 -days 1460 -key /etc/ssl/private/CA-ecc.key -addext keyUsage=critical,keyCertSign,cRLSign -out  /etc/ssl/certs/CA-ecc.crt`  
-
+```  
+CountryName (2 letter code) [XX]:FR  
+State or Province Name (full name) []:France  
+Locality Name (eg, city) [Default City]:Versailles  
+Organization Name (eg, company) [Default Company Ltd]:ol26modk  
+Organizational Unit Name (eg, section) []:office  
+Common Name (eg, your name or your server's hostname) []:dns.ol26modk.com  
+Email Address []:support@ol26modK.com  
+```  
 We obtain 2 certificates.  
 /etc/ssl/private/CA-ecc.key  
 /etc/ssl/certs/CA-ecc.crt  
