@@ -67,6 +67,11 @@ defaults
 port 587  
 tls on  
 tls_starttls on  
+#  
+# only for self-signed certificates
+# if you have thunderbird, the tls_fingerprint is located in cert_override.txt
+# tls_fingerprint 22:4B:7D:C1:D7:6A:27:C4:50:3C:06:A8:0D:AF:39:95:25:0E:28:F9:91:3E:08:23:4B:72:6C:F1:13:4A:4B:01
+#
 # Define a mail account at a freemail service  
 account googl.com  
 # Host name of the SMTP server  
