@@ -14,7 +14,7 @@
 # 3. Firewall configuration.  
 ## 3.1 Delete  firewalld.  
 `dnf remove firewalld`  
-`dnf remove firewall-config`  
+
 ## 3.2 Installer  ufw.  
 `dnf install ufw`  
 
