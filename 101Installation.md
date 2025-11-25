@@ -21,7 +21,7 @@
   Machine q35,  
   SCSI Controller VirtIO SCSI single,  
   Hard Disk 40G Virtio,  
-  CD/DVD Drive (ide2) rhel-10.0-x86_64-boot.iso,  
+  CD/DVD Drive (ide2) rhel-10.1-x86_64-boot.iso,  
   Network Device VirtIO (paravirtualized),  
 - Options:  
   OS Type Linux 6.x- 2.6 kernel  
