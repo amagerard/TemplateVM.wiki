@@ -13,7 +13,7 @@
 - Good knowledge of the Redhat packages.  
 - Have a Red Hat developer account.  
 - Hypervisor esxi 8.  
-- Iso : rhel-9.6-x86_64-boot.iso.  
+- Iso : rhel-9.7-x86_64-boot.iso.  
 - Guest OS Version: Red HAT 9 Enterprise 64b.  
 - Boot parameter: EFI.  
 - Unlock Activate or not UEFI secure starter for this VM.  
