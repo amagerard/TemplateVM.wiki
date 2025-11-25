@@ -5,9 +5,9 @@
 |[5- Logs](./105Logs)|[6- Certificates](./106Certificates)|[7- PassphraseSSH](./107PassphraseSSH)|[8- Sudo](./108Sudo)|  
 |[9- GnomeShell](./109GnomeShell)|10- Volumes|[11- Proxmox](./111Proxmox)|[12- Troubleshoots](./112Troubleshoots)|  
   
-## 10. Logical volume.  
+# 10. Logical volume.  
   
-### 10.1 Increase the size of the var volume.  
+## 10.1 Increase the size of the var volume.  
   
   
 `vgdisplay` displays the available space on the logical volume group.  
@@ -36,7 +36,7 @@ Free  PE / Size       2278 / <8,90 GiB
 ```  
 You have 8,90 G available for logical volumes.  
   
-### 10.2 Reduce the size of the var volume.  
+## 10.2 Reduce the size of the var volume.  
 To shrink a volume, you must unmount it.  
 This is impossible if this volume is in use by the system.  
   
