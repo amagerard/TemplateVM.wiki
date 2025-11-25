@@ -100,7 +100,8 @@ Restart with the graphical interface.
   
 Useful command to kill processes on the volume.  
 `fuser -kimuv /var/log`  
-`fuser -kimuv /varè  
+`fuser -kimuv /var`  
+  
   
   
   
