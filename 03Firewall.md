@@ -28,6 +28,7 @@ IPV6=no
 Ufw command lines.  
 `ufw enable`     -> launches on startup.  
 `ufw status verbose` -> visualization of the rules.  
+`ufw status numbered` -> visualization of rules by line number.  
 `ufw reload` -> reload the rules.  
 `ufw disable` --> ufw stop.  
 ## 3.3  Before you start.  
