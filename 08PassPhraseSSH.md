@@ -85,6 +85,7 @@ Repeat the same procedure (chapter 8.3)  to export the key to the `/home/<userna
 `ssh-copy-id -i ~/.ssh/id_ed25519.pub <username>@<ipaddress remote server>`  
 ## 8.7 Rejection of Connection.  
 The connection may be rejected and the solution is to empty the content `/home/<username>/.ssh/known_hosts`.  
+Clean  the known_hosts file.  
 `> /home/<username>/.ssh/known_hosts`  
   
 ## 8.8 Ssh access from a windows machine.  
