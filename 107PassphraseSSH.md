@@ -83,18 +83,6 @@ AuthorizedKeysFile      .ssh/authorized_keys
 PasswordAuthentication no  
 PermitEmptyPasswords no  
 ```  
-Configuring  /etc/sshd_config.d/50-redhat.conf.  
-This is no longer necessary with newer versions but it should be checked.  
-  
-`vi /etc/ssh/sshd_config.d/50-redhat.conf`  
-```  
-ChallengeResponseAuthentication no  
-GSSAPIAuthentication yes  
-GSSAPICleanupCredentials no  
-X11Forwarding yes  
-UsePAM yes  
-PrintMotd no  
-```  
 Restart the ssh service.  
 `systemctl restart sshd`  
   
