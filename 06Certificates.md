@@ -74,9 +74,6 @@ serial          = $dir/ca/serial
 crlnumber       = $dir/ca/crlnumber  
 crl             = $dir/ca/crl.pem  
 private_key     = $dir/private/CA.key  
-default_md      = sha256  
-[ req ]  
-default_md      = sha256  
 ```  
 ### 6.2.2 ECC type.  
 #### 6.2.2.1  Create the CA.  
