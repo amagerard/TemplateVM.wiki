@@ -108,9 +108,6 @@ serial          = $dir/ca/serial
 crlnumber       = $dir/ca/crlnumber  
 crl             = $dir/ca/crl.pem  
 private_key     = $dir/private/CA-ecc.key  
-default_md      = sha256  
-[ req ]  
-default_md      = sha256  
 ```  
 ## 6.3 Server Self-signed certificate.  
 I offer you as an example “srv1” for the name of your machine.  
