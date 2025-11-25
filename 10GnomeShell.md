@@ -26,7 +26,7 @@ Start RedHat with GUI.
   
 ## 10.4 Improve GnomeShell display.  
 ### 10.4.1   “Applications” and “Locations” shortcuts.  
-- Go to "software", "Explore" and install "Extensions".  
+- Go to "software", "Explore", "Work" and install "Extensions".  
 - Go to  "Extension" and "Application Menus"  "place Status Indicator".  
 ### 10.4.2 "Minimize" and "maximize" buttons.  
 - Go to "Applications" and "Utilities" and "Tweaks".  
