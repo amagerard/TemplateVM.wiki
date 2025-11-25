@@ -44,7 +44,7 @@ Start your computer  with a “live almalinux” bootable usb  and create your k
   
 If you don't have a private key.  
 Putty can create it, but it will take some patience to format the public key into an acceptable format.  
-https://www.tutos.eu/3194 (french)  gives you the procedure.  
+`https://www.tutos.eu/3194` (french)  gives you the procedure.  
   
   
 ## 7.3 Copy of Public Key to remote server (VM).  
