@@ -99,7 +99,7 @@ The easiest solution.
   
 If you don't have a private key.  
 Putty can create it, but it will take some patience to format the public key into an acceptable format.  
-https://www.tutos.eu/3194   gives you the procedure.  
+`https://www.tutos.eu/3194`   gives you the procedure (french).  
   
 Tip: start your machine with a “live almalinux” bootable key and create your keys.  
   
