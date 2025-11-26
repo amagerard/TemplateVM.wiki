@@ -13,10 +13,9 @@
  |:---|:---|  
 
 ### RedHat9/FreeRadius    
-|[01 Sypnoptic](../../FreeRadius/wiki/01FreeRadius)|[02 Network](../../FreeRadius/wiki/02Network)|[03 FreeRadius](../../FreeRadius/wiki/03FreeRadius)|[04 InstanceDefault](../../FreeRadius/wiki/04InstanceDefault)||    
-|:---|:---|:---|:---|:---|  
-|[05 InstanceSql](../../FreeRadius/wiki/05InstanceFreeRadiusSql)|[06 InstanceLdap](../../FreeRadius/wiki/06InstanceFreeRadiusLdap)|[07 InstanceAD](../../FreeRadius/wiki/07InstanceFreeRadiusAD)|[08 Selinux](../../FreeRadius/wiki/08Selinux)|[09 GnomeShell](../../FreeRadius/wiki/09GnomeShell)|  
-|[DaloRadius](../../FreeRadius/wiki/101DaloRadius)|[OpenLdap](../../FreeRadius/wiki/201OpenLdap)|[ADserver](../../FreeRadius/wiki/301ADserver)|||  
+|[RedHat 10](./../../Freeradius/wiki/401Network)|[RedHat 9](./../../Freeradius/wiki/01Network)  
+|:---|:---|  
+
 
 ### RedHat9/WikiJs.  
 |[1- Network](../../Wiki/wiki/01Network)|[2- NodejsRedis](../../Wiki/wiki/02NodejsRedis)|[3- MariaDB](../../Wiki/wiki/03MariaDB)|[4- Wikijs](../../Wiki/wiki/04Wikijs)|[5- Nginx](../../Wiki/wiki/05Nginx)|  
