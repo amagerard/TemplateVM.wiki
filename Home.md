@@ -13,7 +13,7 @@
  |:---|:---|  
 
 ### RedHat9/FreeRadius    
-|[RedHat 10](./../../Freeradius/wiki/401Network)|[RedHat 9](./../../Freeradius/wiki/01Network)  
+|[RedHat 10](./../../Freeradius/wiki/401Network)|[RedHat 9](./../../Freeradius/wiki/01FreeRadius)  
 |:---|:---|  
 
 
