@@ -17,7 +17,7 @@
 |:---|:---|  
 
 
-### RedHat9/WikiJs.  
+### RedHat10/WikiJs.  
 |[1- Network](../../Wiki/wiki/01Network)|[2- NodejsRedis](../../Wiki/wiki/02NodejsRedis)|[3- MariaDB](../../Wiki/wiki/03MariaDB)|[4- Wikijs](../../Wiki/wiki/04Wikijs)|[5- Nginx](../../Wiki/wiki/05Nginx)|  
 |:---|:---|:---|:---|:---|   
 |[6- Selinux](../../Wiki/wiki/06Selinux)|[7- UpdateWikijs](../../Wiki/wiki/07UpdateWikijs)|[8- Backup](../../Wiki/wiki/08Backup)|[9- GnomeShell](../../Wiki/wiki/09GnomeShell)|[10- Troubleshoots](../../Wiki/wiki/10Troubleshoots)|  
