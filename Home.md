@@ -12,7 +12,7 @@
 |[RedHat 10](./../../Mail/wiki/101Network)|[RedHat 9](./../../Mail/wiki/01Network)  
  |:---|:---|  
 
-### RedHat9/FreeRadius    
+### RedHat/FreeRadius    
 |[RedHat 10](./../../Freeradius/wiki/401Network)|[RedHat 9](./../../Freeradius/wiki/01FreeRadius)  
 |:---|:---|  
 
