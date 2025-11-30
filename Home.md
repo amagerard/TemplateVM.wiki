@@ -22,7 +22,7 @@
 |:---|:---|:---|:---|:---|   
 |[6- Selinux](../../Wiki/wiki/06Selinux)|[7- UpdateWikijs](../../Wiki/wiki/07UpdateWikijs)|[8- Backup](../../Wiki/wiki/08Backup)|[9- GnomeShell](../../Wiki/wiki/09GnomeShell)|[10- Troubleshoots](../../Wiki/wiki/10Troubleshoots)|  
 
-### Redhat9/Xwiki  
+### Redhat10/Xwiki  
 |[1- Network](../../Wiki/wiki/101Network)|[2- Java](../../Wiki/wiki/102Java)|[3- Tomcat](../../Wiki/wiki/103Tomcat)|[4- Mariadb](../../Wiki/wiki/104Mariadb)|[5- Xwiki](../../Wiki/wiki/105Xwiki)|  
 |:---|:---|:---|:---|:---|  
 |[6- Nginx](../../Wiki/wiki/106Nginx)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
