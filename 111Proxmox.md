@@ -134,7 +134,7 @@ options vfio-pci ids=10de:1d01,10de:0fb8 disable_vga=1
   
 Blacklist nvidia et amd;  
   
-`vi pve-blacklist.conf`  
+`vi /etc/modprobe.d/pve-blacklist.conf`  
 ```  
 blacklist nvidiafb  
 Blacklist lbm-nouveau  
@@ -150,11 +150,11 @@ blacklist amdgpu
 ```  
 Other blacklists. May already be done.  
   
-`vi kvm-intel.conf`  
+`vi /etc/modprobe.d/kvm-intel.conf`  
 ```  
 options kvm-intel nested=Y  
 ```  
-`vi intel-microcode-blacklist.conf`  
+`vi /etc/modprobe.d/intel-microcode-blacklist.conf`  
 ```  
 blacklist microcode  
 ```  
