@@ -132,7 +132,7 @@ Audio Controller `[10de:0fb8]`
 options vfio-pci ids=10de:1d01,10de:0fb8 disable_vga=1  
 ```  
   
-Blacklist nvidia et amd;  
+Blacklist nvidia et amd.  
   
 `vi /etc/modprobe.d/pve-blacklist.conf`  
 ```  
