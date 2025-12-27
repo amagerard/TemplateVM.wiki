@@ -77,18 +77,35 @@ If you see these lines.
 AMD-Vi: Interrupt remapping enabled  
 DMAR-IR: Enabled IRQ remapping in x2apic mode  
 ```  
-If you don't see these lines.  
+__If you don't see these lines__.  
 `echo "options vfio_iommu_type1 allow_unsafe_interrupts=1" > /etc/modprobe.d/iommu_unsafe_interrupts.conf`  
   
-To avoid nvidia video card crashes.  
+__To avoid nvidia video card crashe__.  
 `echo "options kvm ignore_msrs=1" > /etc/modprobe.d/kvm.conf`  
 `echo "report_ignored_msrs=0" >> /etc/modprobe.d/kvm.conf`  
   
-To avoid crashes on AMD video cards.  
+__To avoid crashes on AMD video cards__.  
 `https://asded.fr/posts/2023-07-01/`.  
-`https://github.com/gnif/vendor-reset`.  
+`https://github.com/gnif/vendor-reset`. 
+`https://forum.level1techs.com/t/need-help-to-build-install-amd-vendor-reset-on-proxmox/237018`.   
+
+Once the Vendor_reset  module is installed,create vreset.service to be executed at Proxmox startup.  
+`vi /etc/systemd/system/vreset.service`  
+```  
+[Unit]
+Description=AMD GPU reset method to 'device_specific'
+After=multi-user.target
+
+[Service]
+ExecStart=/usr/bin/bash -c 'echo device_specific > /sys/bus/pci/devices/0000:05:00.0/reset_method'
+
+[Install]
+WantedBy=multi-user.target
+```  
+`systemctl enable --now vreset.service`  
+`reboot`  
   
-Enable IOMMU in grub.  
+__Enable IOMMU in grub__.  
 `vi /etc/default/grub`  
 Add `intel_iommu=on iommu=pt` in `GRUB_CMDLINE_LINUX_DEFAULT`.  
 ```  
@@ -110,13 +127,13 @@ Update grub.
 Restart the proxmox server.  
 `reboot`  
   
-Check that IOMMU is enabled.  
+__Check that IOMMU is enabled__.  
 `dmesg | grep -e DMAR -e IOMMU| grep "enabled"`  
 If it's not good, it means I forgot a step.  
 `https://pve.proxmox.com/wiki/PCI_Passthrough`  
   
   
-Find the GPU and vfio video and audio driver.  
+__Find the GPU and vfio video and audio driver__.  
   
 Example the  GPU is MSI GT 1030.  
 `lspci -nn| grep NVIDIA`  
