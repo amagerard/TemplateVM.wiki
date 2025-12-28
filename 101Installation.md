@@ -11,7 +11,7 @@
 ## 1.1 Prerequisites.  
 - Good knowledge of the Redhat packages.  
 - Have a Red Hat developer account.  
-- Promox 8.4.5.  
+- Promox 9.1.4.  
 - Name : **TemplateVM**.  
 - Hardware:  
   Memory: 4G,  
