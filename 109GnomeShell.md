@@ -100,7 +100,7 @@ Delete software and PackageKit.
 `dnf remove gnome-software`  
 `systemctl stop packagekit`  
 `systemctl mask packagekit`  
-`dnf remove PackageKit`  
+`dnf remove packageKit`  
   
 Return for install.  
 `dnf install PackageKit`  
