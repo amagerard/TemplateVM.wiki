@@ -44,6 +44,9 @@ The command that displays the selinux messages is:
  To redo a clean journalctl.  
 `journalctl --user --flush --rotate --vacuum-time=1s`  
 `journalctl --flush --rotate --vacuum-time=1s`  
+
+To clean all journalctl -f.   
+`journalctl --vacuum-time=1s`   
   
 To temporarily disable dont audit rules, allowing all denials to be logged:  
 `semodule -DB`  
