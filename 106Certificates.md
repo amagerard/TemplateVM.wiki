@@ -121,6 +121,9 @@ private_key     = $dir/private/CA-ecc.key
 ```  
   
 ### 6.2.3 MLDSA type.  
+
+__August 20, 2026, the Google Chrome, Chromium and Brave browsers support ML-DSA-65__.  
+
 #### 6.2.3.1  Create the CA.  
   
 ML-DSA stands for Module-Lattice Digital Signature Algorithm.  
