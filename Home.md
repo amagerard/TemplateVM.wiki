@@ -51,3 +51,5 @@
 |:---|:---|:---|:---|:---|  
 |[06- SecondaryAD](../../Samba-AD/wiki/06SecondaryAD)|[07- Samba-tool](../../Samba-AD/wiki/07Samba-tool)|[08- Selinux](../../Samba-AD/wiki/08Selinux)|[09- GnomeShell](../../Samba-AD/wiki/09GnomeShell)|[10- Troubleshoots](../../Samba-AD/wiki/10Troubleshoots)|  
 
+### Samba RODC/RedHat10.  
+
