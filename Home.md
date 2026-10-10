@@ -27,7 +27,7 @@
 |:---|:---|:---|:---|:---|  
 |[6- Nginx](../../Wiki/wiki/106Nginx)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
   
-### Docker/RedHat9.  
+### Docker/RedHat10.  
   
 |[1- Docker](../../Docker/wiki/101Docker)|[2- Firewall](../../Docker/wiki/102Firewall)|[3- Portainer](../../Docker/wiki/103Portainer)|[4- Drupal](../../Docker/wiki/104Drupal)|[5- Joomla](../../Docker/wiki/105Joomla)||  
 |:---|:---|:---|:---|:---|:---|  
