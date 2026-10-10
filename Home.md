@@ -47,4 +47,7 @@
 |[6-Xwiki](../../Docker/wiki/306Xwiki)|[7- Mediawiki](../../Docker/wiki/307Mediawiki)|[8- Httpd](../../Docker/wiki/308Httpd)||  
 
 ### Samba AD/RedHat10.  
-  
+  |[01- Network](./01Network)|[02- SambaAD ](./02SambaAD)|[03- PdnsRecursor](./03PdnsRecursor)|[04- Settings](./04Settings)|[05- Maintenance](./05Maintenance)|  
+|:---|:---|:---|:---|:---|  
+|[06- SecondaryAD](../../Samba-AD/wiki/06SecondaryAD)|[07- Samba-tool](./07Samba-tool)|[08- Selinux](./08Selinux)|[09- GnomeShell](./09GnomeShell)|[10- Troubleshoots](./10Troubleshoots)|  
+
