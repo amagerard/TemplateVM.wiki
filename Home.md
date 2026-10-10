@@ -52,4 +52,7 @@
 |[06- SecondaryAD](../../Samba-AD/wiki/06SecondaryAD)|[07- Samba-tool](../../Samba-AD/wiki/07Samba-tool)|[08- Selinux](../../Samba-AD/wiki/08Selinux)|[09- GnomeShell](../../Samba-AD/wiki/09GnomeShell)|[10- Troubleshoots](../../Samba-AD/wiki/10Troubleshoots)|  
 
 ### Samba RODC/RedHat10.  
-
+|[01- Network](../../Samba-AD/wiki/201Network)|[02- RodcServer](../../Samba-AD/wiki/202RodcServer)|[03- Settings](../../Samba-AD/wiki/203Settings)||  
+|:---|:---|:---|:---|  
+|[05- Software](../../Samba-AD/wiki/205Software)|[06- UsersShare](../../Samba-AD/wiki/206UsersShare)|||  
+||[10- GnomeShell](../../Samba-AD/wiki/210GnomeShell)|[11- TroubleShoots](../../Samba-AD/wiki/211Troubleshoots)|[12- Selinux](../../Samba-AD/wiki/212Selinux) |  
