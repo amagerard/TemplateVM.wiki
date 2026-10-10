@@ -46,4 +46,5 @@
 |:---|:---|:---|:---|:---|  
 |[6-Xwiki](../../Docker/wiki/306Xwiki)|[7- Mediawiki](../../Docker/wiki/307Mediawiki)|[8- Httpd](../../Docker/wiki/308Httpd)||  
 
-### Samba AD  
+### Samba AD/RedHat10.  
+  
