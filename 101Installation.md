@@ -64,7 +64,7 @@ If it is not good, you will have to start the installation again.
 ```  
 pvdisplay  
  --- Physical volume ---  
-  PV Name               /dev/sda4  
+  PV Name               /dev/vda4  
   VG Name               vgl0  
   PV Size               34,90 GiB / not usable 2,00 MiB  
   Allocatable           yes   
