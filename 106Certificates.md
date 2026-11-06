@@ -23,7 +23,7 @@ Create a link for the private key folder.
 ### 6.2.1 RSA type.  
 #### 6.2.1.1  Create the  CA.  
   
-Generate private key (RSA type key.  
+Generate private key (RSA type key).  
 `openssl genrsa -out /etc/ssl/private/CA.key 4096`  
 
 Generate SSL certificate  self signed CA (RSA type key).  
