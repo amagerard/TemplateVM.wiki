@@ -9,14 +9,14 @@
 # 5.1 Configure rsyslog.  
 `systemctl status rsyslog`  
 As an example, I suggest you create a file to keep  
-the messages from the UFW firewall.  
+the messages from the ufw firewall.  
 Enable logging for “ufw”.  
 `ufw logging on`  
 or  
 `ufw logging medium`  
 View ufw log status.  
 `ufw status verbose`  
-You view messages from UFW: `journalctl –f`  
+You view messages from ufw: `journalctl –f`  
   
 Configure rsyslog.conf.  
 Add these lines after '#### RULES ####'.  
