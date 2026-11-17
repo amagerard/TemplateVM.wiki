@@ -1,3 +1,4 @@
+
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
   
@@ -11,7 +12,7 @@
 ## 1.1 Prerequisites.  
 - Good knowledge of the Redhat packages.  
 - Have a Red Hat developer account.  
-- Promox 9.1.4.  
+- Promox 9.2.26.  
 - Name : **TemplateVM**.  
 - Hardware:  
   Memory: 4G,  
@@ -21,10 +22,10 @@
   Machine q35,  
   SCSI Controller VirtIO SCSI single,  
   Hard Disk 40G Virtio,  
-  CD/DVD Drive (ide2) rhel-10.1-x86_64-boot.iso,  
+  CD/DVD Drive (ide2) rhel-10.3-x86_64-boot.iso,  
   Network Device VirtIO (paravirtualized),  
 - Options:  
-  OS Type Linux 6.x- 2.6 kernel  
+  OS Type Linux 7.x- 2.6 kernel  
   Boot order ide2.  
   
   
@@ -32,10 +33,10 @@
   
 ## 1.2 Installation Summary.  
 ### 1.2.1 Disk partition.  
-- System - Installation destination - Storage configuration - Choose custom.  
+- Installation Summary - Installation destination - Storage configuration - Choose custom. Done.  
 - Start the partitioning from top to bottom of the table.  
 - Choose for the LVM type: LVM (**IMPORTANT**).  
-- (*)Change rhel volume group to "vgl0" -Raid Level None- Size policy  Automatic.  
+- (*)Change rhel volume group to "vgl0" - Size policy  Automatic.  
 - (**)To end with "/home", change the Size policy of vgl0 to as large as possible.  
 - Click on “Done” to finish.  
   
@@ -54,7 +55,7 @@
  ### 1.2.2 Other settings.  
 Root account : enable root account. Allow root ssh with password.  
 User creation: require a password. No add administrative privileges.  
-Connect to Redhat. Give your Red Hat developer account.  
+Connect to Redhat. Give your Red Hat developer account. No Connect to Red Hat Insights.  
 Sofware Selection. Only Server.  
   
  ##  1.3 First start.  
@@ -76,8 +77,11 @@ vgdisplay vgl0
   
 ## 1.4  Configuration Red Hat 10.  
 ### 1.4.1 Installation of default packages.  
-Open a root ssh session.  
+Open a <user> ssh session.  
 If your network has a DHCP server and your virtual machine has recovered an IP address. Note the IP Virtual Machine address with `ip a`.  
+  
+Swith to a root session.  
+`su - root`  
   
 `subscription-manager repos --enable "rhel-10-for-x86_64-supplementary-rpms" --enable "codeready-builder-for-rhel-10-x86_64-rpms" --enable "rhel-10-for-x86_64-highavailability-rpms"`  
 `dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm`  
@@ -136,5 +140,12 @@ Example: Changing Time Zone.
 `timedatectl list-timezones`   
 `timedatectl set-timezone Australia/Sydney`  
   
+ ## 1.4.5 Vi editor.  
+ By default, it is the minimal version of vi.   
   
+Vi editor with syntax highlighting.  
   
+`vi  /etc/profile.d/custom_aliases.sh`  
+```  
+alias vi='vim'  
+```   
