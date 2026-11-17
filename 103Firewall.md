@@ -1,3 +1,4 @@
+  
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
   
@@ -14,14 +15,14 @@
   
 ## 3.2 Installer  ufw.  
 `dnf install ufw`  
-
+  
 Delete rules ipv6.  
 ` vi /etc/default/ufw`  
 ```  
-IPV6=no
+IPV6=no  
 ```  
 `systemctl restart ufw`  
-
+  
 Ufw command lines.  
 `ufw enable`     -> launches on startup.  
 `ufw status verbose` -> visualization of the rules.  
@@ -114,6 +115,18 @@ iptables -t mangle -X
 iptables -t raw -F  
 iptables -t raw -X  
 ```  
+Execute these commands all at once using copy and paste.   
+```  
+iptables -F  
+iptables -X  
+iptables -Z  
+iptables -t nat -F  
+iptables -t nat -X  
+iptables -t mangle -F  
+iptables -t mangle -X  
+iptables -t raw -F  
+iptables -t raw -X  
+```  
 iptables rules to open all ports.  
 ```  
 iptables -P INPUT ACCEPT  
@@ -122,14 +135,45 @@ iptables -P OUTPUT ACCEPT
 ```  
 See the rules with "iptables".  
 `iptables -L -n -v`  
+```  
+Chain INPUT (policy ACCEPT 484 packets, 53780 bytes)  
+ pkts bytes target     prot opt in     out     source               destination         
+  
+Chain FORWARD (policy ACCEPT 0 packets, 0 bytes)  
+ pkts bytes target     prot opt in     out     source               destination         
+  
+Chain OUTPUT (policy ACCEPT 478 packets, 42592 bytes)  
+ pkts bytes target     prot opt in     out     source               destination    
+ ```  
 ## 3.5 Cleaning up ufw default rules.  
 ufw is enable.  
+`ufw enable`  
 Delete all existing ufw rules.  
 `ufw status numbered`  
+```  
+Status: active  
+  
+     To                         Action      From  
+     --                         ------      ----  
+[ 1] SSH                        ALLOW IN    Anywhere                  
+[ 2] 224.0.0.251 mDNS           ALLOW IN    Anywhere                  
+  
+```  
+  
 `ufw delete [n]`  
 If all deletions of the rules have been done.  
 `ufw status numbered`  
+```  
+Status: active  
+```  
 `ufw status verbose`  
+  
+```  
+Status: active  
+Logging: on (low)  
+Default: deny (incoming), allow (outgoing), disabled (routed)  
+New profiles: skip  
+```  
 ## 3.6 Added ufw firewall rules.  
 We prohibit everything by default (deny) and then we open what is authorized.  
 Deny by default for all IN and OUT rules.  
@@ -139,7 +183,7 @@ Deny by default for all IN and OUT rules.
 ```  
 Default: deny (incoming), deny (outgoing), disabled (routed)  
 ```  
-Set up our default rules.  
+Configure our default rules.  
 Allow ssh from your server only to an IP pool.  
 `ufw allow IN from  <your IP> to any app ssh`  
 Authorized output from your server HTTP, HTTPs, DNS, NTP, SMPT(SSL TLS),IMAP(SSL TLS).  
@@ -147,7 +191,6 @@ Authorized output from your server HTTP, HTTPs, DNS, NTP, SMPT(SSL TLS),IMAP(SSL
 `ufw allow OUT 'WWW Full'`  
 `ufw allow OUT DNS`  
 `ufw allow OUT ntp`  
-`ufw allow OUT SMTP`  
 `ufw allow OUT 'SMTP SSL'`  
 `ufw allow OUT 'SMTP TLS'`  
 `ufw allow OUT 'IMAP TLS'`  
@@ -170,7 +213,6 @@ To                         Action      From
   
 53 (DNS)                   ALLOW OUT   Anywhere  
 123                        ALLOW OUT   Anywhere  
-25/tcp (SMTP)              ALLOW OUT   Anywhere  
 80,443/tcp (WWW Full)      ALLOW OUT   Anywhere  
 465/tcp (SMTP SSL)         ALLOW OUT   Anywhere  
 587/tcp (SMTP TLS)         ALLOW OUT   Anywhere  
