@@ -1,3 +1,5 @@
+
+  
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
 |[1- Installation](./101Installation)|[2- Network](./102Network)|[3- Firewall](./103Firewall)|[4- Selinux](./104Selinux)|  
@@ -8,3 +10,4 @@
   
   
 # 12. Troubleshoots.  
+  
