@@ -1,3 +1,5 @@
+
+  
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
   
@@ -36,23 +38,17 @@ If not present, it will have to be installed.
   
 ## 4.2 Manage selinux.  
 Selinux does not allow read or write access when starting services.  
-To do this, stop the services and restart them. Seleinux will display the restrictions on the services.  
+To do this, stop the services and restart them.   
+Selinux will display the restrictions on the services.  
   
 The command that displays the selinux messages is:  
 `journalctl -t setroubleshoot`  
   
- To redo a clean journalctl.  
+If you have granted SELinux permissions, the log will retain SELinux alerts.   
+To redo a clean journalctl.  
 `journalctl --user --flush --rotate --vacuum-time=1s`  
 `journalctl --flush --rotate --vacuum-time=1s`  
-
-To clean all journalctl -f.   
-`journalctl --vacuum-time=1s`   
   
-To temporarily disable dont audit rules, allowing all denials to be logged:  
-`semodule -DB`  
-  
-After re-running your denied scenario and finding denial messages using the previous steps,the following command enables dontaudit rules in the policy again:  
-`semodule -B`  
   
  ## 4.3 Troubleshooting alerts.  
  You will need two terminal consoles.  
@@ -127,16 +123,16 @@ you will have access to the administration of your machine.
 It's a good idea to create a folder in your user home and locate to it.  
 The ausearch commands generate my-xxx.pp or my-xxx.te files, or some other extensions.    
 This will make it easier to delete them.   
-
+  
 Otherwise to find these files.  
-
+  
 `cd /`  
-
+  
 `find . -name my-"*"`  
-
+  
 Only delete files ending with pp or te.  
 It is possible that there are other extensions with 2 letters.  
-
+  
 `find . -name my-"*".pp -exec rm {} \;`  
   
   
