@@ -1,3 +1,5 @@
+
+  
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
   
@@ -92,8 +94,60 @@ Restart the ssh service.
 To access the remote server (VM): ssh `<username>@<serveur distant>`.  
 Passphrase password `<mandatory>`.  
   
-### 7.5.2  Rejection of Connection.  
+### 7.5.2  Connection rejected.  
 The connection may be rejected and the solution is to empty the content `/home/<username>/.ssh/known_hosts`.  
 Clean  the known_hosts file.  
 `> /home/<username>/.ssh/known_hosts`  
   
+## 7.6 Generate  mldsa44-ed25519.  
+Prerequisites:  
+OpenSSH 10.6  (release date: October 2026).  
+That's not possible with Red Hat 10.3.  
+```  
+OpenSSH_9.9p1, OpenSSL 3.5.9 29 Sep 2026  
+```  
+`ssh-keygen -t mldsa44-ed25519 -C "computer-example"`  
+  
+  
+You can test with Debian 13.  
+  
+1- From debian.  
+`vi /etc/apt/sources.list`  
+Add this line.  
+```  
+deb http://deb.debian.org/debian sid main contrib non-free non-free-firmware  
+```  
+`apt-get update`  
+`apt-get install openssh-client`  
+`reboot`  
+`vi /etc/apt/sources.list`  
+Remove this line.  
+```  
+#deb http://deb.debian.org/debian sid main contrib non-free non-free-firmware  
+```  
+`apt-get update`  
+`sshd -V`  
+```  
+OpenSSH_10.6p2  
+```  
+User session.  
+`ssh-keygen -t mldsa44-ed25519 -C "my-debian-computer"`  
+`ssh -i /home/<username>/.ssh/id_mldsa44_ed25519  <username>@<ip address debian remote server>`  
+  
+  
+2- From  debian remote server.  
+`sshd -V`  
+```  
+OpenSSH_10.6p2  
+```  
+`vi /etc/ssh/sshd_config`  
+```  
+Port 22  
+StrictModes yes  
+PermitRootLogin no  
+AllowUsers <your username>  
+PubkeyAuthentication yes  
+PasswordAuthentication  no  
+PermitEmptyPasswords no  
+```  
+`systemctl restart sshd`  
