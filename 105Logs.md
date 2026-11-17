@@ -1,3 +1,4 @@
+
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
   
@@ -24,7 +25,7 @@ Add these lines after '#### RULES ####'.
 ```  
 #### RULES ####  
 # Log UFW.  
-:msg, contains, "UFW"              /var/log/ufw.log  
+:msg, contains, "[UFW "             /var/log/ufw.log  
 ```  
 Then restart rsyslog.  
 `systemctl restart rsyslog`  
