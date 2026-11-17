@@ -1,3 +1,5 @@
+
+  
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
   
@@ -41,7 +43,7 @@ HOSTNAME=srv1.local.domain
 `grubby --args ipv6.disable=1  --update-kernel DEFAULT`  
 `grubby   --update-kernel=ALL --args=net.ifnames=0`  
 `reboot`  
-After the reboot, the eth0 will be down.  
+After the reboot, the __eth0 will be down__.  
 The only solution to connect eth0 will be to use the nmcli commands.  
   
 ## 2.3 configure eth0 with keyfiles.  
@@ -56,8 +58,6 @@ The result of configuration in DHCP mode is in:
 This file cannot be edited or deleted.  
 You have to go through nmcli commands.  
 `ip a`  
-  
-  
   
 ### 2.3.2 Change in static mode.  
 This is for your information.  
