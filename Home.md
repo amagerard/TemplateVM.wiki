@@ -2,8 +2,8 @@
 # Welcome.   
 ## Home.  
 ### RedHat/TemplateVM.  
-|[RedHat 10](./101Installation)|        |  
-|:---|:---|  
+[RedHat 10](./101Installation)
+
   
 ### RedHat/Powerdns.  
 |[RedHat 10](./../../Powerdns/wiki/101Network)|[RedHat 9](./../../Powerdns/wiki/01Network)  
