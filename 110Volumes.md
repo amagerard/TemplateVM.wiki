@@ -1,3 +1,5 @@
+
+  
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
 |[1- Installation](./101Installation)|[2- Network](./102Network)|[3- Firewall](./103Firewall)|[4- Selinux](./104Selinux)|  
@@ -21,7 +23,7 @@ You have 12,90 G available for logical volumes.
   
 Example:  
 `/dev/vgl0/var`  needs +4G.  
-
+  
 `lvextend -L+4G /dev/vgl0/var`  
 `resize2fs /dev/vgl0/var`  
 `df -h `  
@@ -30,7 +32,7 @@ Example:
 ```  
   
 Refreshing the free space of the logical volume group.  
-
+  
 `vgdisplay`  
 ```  
 Alloc PE / Size       6656 / 26,00 GiB  
