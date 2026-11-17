@@ -2,34 +2,120 @@
   
 ### [Home](./home)  
 ### RedHat10/TemplateVM.  
-  
-  
 |[1- Installation](./101Installation)|[2- Network](./102Network)|[3- Firewall](./103Firewall)|[4- Selinux](./104Selinux)|  
 |:---|:---|:---|:---|  
-|[5- Logs](./105Logs)|[6- Certificates](./106Certificates)|[7- PassphraseSSH](./107PassphraseSSH)|8- Sudo|  
-|[9- GnomeShell](./109GnomeShell)|[10- Volumes](./110Volumes)|[11- Proxmox](./111Proxmox)|[12- Troubleshoots](./112Troubleshoots)|  
+|[5- Logs](./105Logs)|[6- Certificates](./106Certificates)|[7- PassphraseSSH](./107PassphraseSSH)|[8- Sudo](./108Sudo)|  
+|9- GnomeShell|[10- Volumes](./110Volumes)|[11- Proxmox](./111Proxmox)|[12- Troubleshoots](./112Troubleshoots)|  
   
-# 8. Sudo root.  
-## 8.1  Principle.  
-The user `<username>` does not know the root password.  
-The root password is in a safe.  
-## 8.2 Installation.  
-`sudo` is already installed with Red Hat.  
-`dnf install sudo`  if not installed.  
-User must not be in group wheel  —> `cat /etc/group| grep wheel`.  
-Open visudo.  
-`visudo`  
-On RedHat, it is the vim editor.  
-On Debian, it's the nano editor.  
-Add or modify User_Alias and SUPER_ROOT.  
-```  
-## User Aliases  
-User_Alias   SUPER_ROOT = <username>  
-#  
-#  
-## Allow SUPER_ROOT to run any commands anywhere  
-SUPER_ROOT  ALL=(ALL)NOPASSWD:     ALL  
-```  
-The user `<username>` no longer needs the root password.  
-It will type  `sudo su` to be root.  
+# 9.GnomeShell.  
+## 9.1 Information.  
+It is not recommended to install gnome-shell,  
+but it is very useful for checking localhost web pages with the Firefox browser.  
+  
+## 9.2 Installation.  
+List groups.  
+`dnf group list`  
+Installing GnomeShell.  
+`dnf groupinstall  "Minimal Install"`  
+`dnf groupinstall "Server with GUI"`  
+`dnf install gnome-tweak-tool`  
+`dnf remove firewalld`  
+  
+Start RedHat with GUI.  
+`systemctl set-default graphical.target`  
+`reboot`  
+  
+## 9.3 Improve Gnome Shell display.  
+  
+### 9.3.1 “Apps” and “Places” shortcuts.  
+Extensions are not installed by default on Redhat 10.  
+`dnf install gnome-shell-extension-desktop-icons`  
+`dnf install gnome-shell-extension-places-menu.noarch`  
+`dnf install gnome-shell-extension-apps-menu.noarch`  
+  
+- Click on Hat at the left top.  
+- Go to "software", "Explore" and install "Extensions".  
+  
+Log out of the user session and log back in.  
+  
+- Go to  "Extensions" and  accept :  
+  Apps Menu.  
+  Background Logo.  
+  Places Status Indicator.  
+  
+### 9.3.2 "minimize" and "maximize" buttons.  
+- Locate on Hat at the left top.  
+- Click "Apps".  
+- Go "Utilities" and "Tweaks".  
+- Go to "Windows".  
+- Activate the 2 buttons  "Maximize and Minimize" of the title bar Buttons.  
+  
+ ## 9.4 Uninstall Gnome-Shell.  
+  
+Start RedHat without GUI.  
+`systemctl set-default multi-user.target`  
+  
+`reboot`  
+  
+  
+Check if the Minimal Install  and Server  groups are installed.  
+  
+`dnf group list --installed`  
+If the groups are not installed, you must reinstall them.  
+`dnf groupinstall  "Minimal Install"`  
+`dnf groupinstall "Server"`  
+  
+Remove GnomeShell.  
+`dnf groupremove  'Server with GUI'`  
+  
+Disable web console.  
+`systemctl stop cockpit`  
+`systemctl disable --now  cockpit.socket`  
+`dnf remove  cockpit  cockpit-system cockpit-ws cockpit-storaged cockpit-podman `  
+  
+Remove firewalld if you use ufw.  
+`dnf remove firewalld`  
+  
+Reinstall the missing packages.  
+`dnf install setroubleshoot wget`  
+  
+`reboot`  
+  
+## 9.5 Display in French.  
+Find the icon `Settings`.  
+`System`.  
+`Region & language`.  
+`Your Account` and  `Language`.  
+`Login Screen`and `Language`.  
+Log out.  
+`Update names on login`.  
+  
+## 9.6 Start and stop GUI.  
+### 9.6.1  Enable GUI at startup.  
+`systemctl set-default graphical.target`  
+### 9.6.2 Return to boot without GUI.  
+`systemctl set-default multi-user.target`  
+  
+## 9.7 Stop automatic updates.  
+Delete software and PackageKit.  
+`dnf remove gnome-software`  
+`systemctl stop packagekit`  
+`systemctl mask packagekit`  
+`dnf remove PackageKit`  
+  
+Return for install.  
+`dnf install PackageKit`  
+`systemctl  unmask packagekit`  
+`systemctl start packagekit`  
+`systemctl status packagekit`  
+`dnf install gnome-software`  
+  
+## 9.8 Disable suspend or hibernate.  
+`systemctl mask sleep.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target`  
+  
+Return to enable.  
+`systemctl unmask sleep.target suspend.target hibernate.target hybrid-sleep.target suspend-then-hibernate.target`  
+  
+  
+  
   
