@@ -9,8 +9,7 @@
 [RedHat 10](./../../Powerdns/wiki/101Network)  
 
 ### RedHat/Mail.  
-|[RedHat 10](./../../Mail/wiki/101Network)|[RedHat 9](./../../Mail/wiki/01Network)  
- |:---|:---|  
+[RedHat 10](./../../Mail/wiki/101Network)
 
 ### RedHat/FreeRadius    
 |[RedHat 10](./../../Freeradius/wiki/401Freeradius)|[RedHat 9](./../../Freeradius/wiki/01FreeRadius)  
