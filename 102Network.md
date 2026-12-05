@@ -59,7 +59,7 @@ This file cannot be edited or deleted.
 You have to go through nmcli commands.  
 `ip a`  
   
-### 2.3.2 Change in static mode.  
+### 2.3.2 Modify in static mode.  
 This is for your information.  
 The templateVM is in dhcp.  
   
