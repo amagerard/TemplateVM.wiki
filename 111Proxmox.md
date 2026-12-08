@@ -16,7 +16,7 @@ __Warning__:
 Spice is  deprecated. with RedHat.  
 Red Hat recommends using alternate solutions for remote display streaming.  
 For remote console access, use the VNC protocol.  
-Please use Debian 13 to access the Proxmox administration interface.  
+Please use Debian to access the Proxmox administration interface.  
   
 __SPICE__ Simple Protocol for Independent Computing Environments.  
   
