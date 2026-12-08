@@ -2,17 +2,17 @@
 # Welcome.   
 ## Home.  
   
-[RedHat 10/TemplateVM](./101Installation)
+- 1 [RedHat 10/TemplateVM](./101Installation)
   
-[RedHat 10/Powerdns](./../../Powerdns/wiki/101Network)  
+- 2 [RedHat 10/Powerdns](./../../Powerdns/wiki/101Network)  
 
-[RedHat 10/Mail](./../../Mail/wiki/101Network)
+- 3 [RedHat 10/Mail](./../../Mail/wiki/101Network)
     
-[RedHat 10/Freeradius](./../../Freeradius/wiki/401Freeradius) 
+- 4 [RedHat 10/Freeradius](./../../Freeradius/wiki/401Freeradius) 
 
-[RedHat 10/Daloradius](./../../Freeradius/wiki/501Daloradius)  
+- 5 [RedHat 10/Daloradius](./../../Freeradius/wiki/501Daloradius)  
 
-[RedHat 10/Openldap](./../../Freeradius/wiki/6010penldap) 
+- 6 [RedHat 10/Openldap](./../../Freeradius/wiki/6010penldap) 
 
 
 
