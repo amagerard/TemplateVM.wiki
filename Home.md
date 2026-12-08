@@ -12,7 +12,7 @@
 
 - 5 [RedHat 10/Daloradius](./../../Freeradius/wiki/501Daloradius)  
 
-- 6 [RedHat 10/Openldap](./../../Freeradius/wiki/6010penldap) 
+- 6 [RedHat 10/Openldap](./../../Freeradius/wiki/601Openldap) 
 
 
 
