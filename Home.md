@@ -7,10 +7,13 @@
 [RedHat 10/Powerdns](./../../Powerdns/wiki/101Network)  
 
 [RedHat 10/Mail](./../../Mail/wiki/101Network)
+    
+[RedHat 10/Freeradius](./../../Freeradius/wiki/401Freeradius) 
 
-### RedHat/FreeRadius    
-|[RedHat 10](./../../Freeradius/wiki/401Freeradius)|[RedHat 9](./../../Freeradius/wiki/01FreeRadius)  
-|:---|:---|  
+[RedHat 10/Daloradius](./../../Freeradius/wiki/501Daloradius)  
+
+[RedHat 10/Openldap](./../../Freeradius/wiki/6010penldap) 
+
 
 
 ### RedHat10/WikiJs.  
