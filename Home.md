@@ -14,6 +14,8 @@
 
 - 6 [RedHat 10/Openldap](./../../Freeradius/wiki/601Openldap) 
 
+- 7 [RedHat 10/Samba-AD](./../../Samba-AD/wiki/01Network)
+
 
 
 ### RedHat10/WikiJs.  
