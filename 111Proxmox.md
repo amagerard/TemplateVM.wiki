@@ -45,7 +45,14 @@ Audio device: ich9-intel-hda SPICE
 Options:  
 QEMU Guest agent enabled.  
 SPICE Ehancements : Folder Sharing et all (root permission).  
-  
+
+GoogleChrome.  
 Start the VM and choose Spice console and click on the file that belonged to the screen.  
 You will have sound and usb mounts from your computer if you add it in the VM settings.  
+
+Firefox does not recognize the file.  
+With KDE 6, a popup appears in the notifications.  
+
+
+
   
