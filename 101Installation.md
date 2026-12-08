@@ -15,6 +15,7 @@
 - Promox 9.2.26.  
 - Name : **TemplateVM**.  
 - Hardware:  
+```  
   Memory: 4G,  
   Processor x86-64-v3,  
   Bios OVMF (UEFI),Pre-Enroll Keys no,  
@@ -24,9 +25,13 @@
   Hard Disk 40G Virtio,  
   CD/DVD Drive (ide2) rhel-10.3-x86_64-boot.iso,  
   Network Device VirtIO (paravirtualized),  
+```  
 - Options:  
+```  
   OS Type Linux 7.x- 2.6 kernel  
   Boot order ide2.  
+```  
+
   
   
   
