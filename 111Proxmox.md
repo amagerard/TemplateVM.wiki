@@ -37,7 +37,7 @@ virt-viewer   11.0-2 Displaying the graphical console of a virtual machine
   
 Go to VM settings.  
 Hardware:  
-Display: Choose SPICE memory 128M.  
+Display: VirtIO-GPU,memory 128M.  
 Add  
 USB device : Spice port  
 Audio device: ich9-intel-hda SPICE  
