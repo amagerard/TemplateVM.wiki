@@ -19,7 +19,7 @@
   Memory: 4G,  
   Processor x86-64-v3,  
   Bios OVMF (UEFI),Pre-Enroll Keys no,  
-  Display: VirtlIO-GPU(virtio,Memory 128M)  
+  Display: VirtIO-GPU(virtio,Memory 128M)  
   Machine q35,  
   SCSI Controller VirtIO SCSI single,  
   Hard Disk 40G Virtio,  
