@@ -11,7 +11,7 @@
 # 1. Installation RedHat 10.  
 ## 1.1 Prerequisites.  
 - Good knowledge of the Redhat packages.  
-- Have Red Hat developer account.  
+- Red Hat developer account.  
 - Promox 9.2.26.  
 - Name : **TemplateVM**.  
 - Hardware:  
