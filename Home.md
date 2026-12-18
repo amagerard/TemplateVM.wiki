@@ -18,11 +18,9 @@
 
 - [RedHat 10/wikijs V2 and V3](./../../Wiki/wiki/Home)  
 
-### Redhat10/Xwiki  
-|[1- Network](../../Wiki/wiki/101Network)|[2- Java](../../Wiki/wiki/102Java)|[3- Tomcat](../../Wiki/wiki/103Tomcat)|[4- Mariadb](../../Wiki/wiki/104Mariadb)|[5- Xwiki](../../Wiki/wiki/105Xwiki)|  
-|:---|:---|:---|:---|:---|  
-|[6- Nginx](../../Wiki/wiki/106Nginx)|[7- selinux](../../Wiki/wiki/107selinux)|[8- GnomeShell](../../Wiki/wiki/108GnomeShell)|[9 Troubleshoots](../../Wiki/wiki/109Troubleshoots)| |  
-  
+- [RedHat 10/xwiki](./../../Wiki/wiki/Home)  
+
+ 
 ### Docker/RedHat10.  
   
 |[1- Docker](../../Docker/wiki/101Docker)|[2- Firewall](../../Docker/wiki/102Firewall)|[3- Portainer](../../Docker/wiki/103Portainer)|[4- Drupal](../../Docker/wiki/104Drupal)|[5- Joomla](../../Docker/wiki/105Joomla)||  
